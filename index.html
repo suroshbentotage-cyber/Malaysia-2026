@@ -1,0 +1,1651 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Malaysia December 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Schibsted+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Righteous&display=swap">
+<style>
+/* Layout concept: a rail-timetable. Day cards read as departure boards, stops hang off a vertical line, legs between stops show which line to ride. */
+:root{
+  --bg:#F1F4F1; --surface:#FFFFFF; --ink:#10231F; --muted:#56665F; --line:#D3DAD5;
+  --accent:#0B6B57; --accent-ink:#FFFFFF; --signal:#E3B000; --warn-bg:#FFF4D6; --warn-ink:#5A4300;
+  --s1:#0B6B57; --s2:#B07A00; --s3:#3A5A8C; --on-s:#FFFFFF;
+  --kj:#C2185B; --ktm:#C62828; --erl:#37474F; --brt:#1565C0; --mono:#2E7D32; --bus:#6A4C93; --grab:#00875A; --walk:#6B7C75;
+  --f-display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
+  --f-body:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0D1816; --surface:#14241F; --ink:#E8F0EC; --muted:#9DB0A8; --line:#274038;
+  --accent:#4FC3A1; --accent-ink:#06201A; --signal:#F2C531; --warn-bg:#3A2F0B; --warn-ink:#F4DFA0;
+  --s1:#1E8F76; --s2:#C9962A; --s3:#5C80B8; --on-s:#FFFFFF; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D1816; --surface:#14241F; --ink:#E8F0EC; --muted:#9DB0A8; --line:#274038;
+  --accent:#4FC3A1; --accent-ink:#06201A; --signal:#F2C531; --warn-bg:#3A2F0B; --warn-ink:#F4DFA0;
+  --s1:#1E8F76; --s2:#C9962A; --s3:#5C80B8; --on-s:#FFFFFF; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.08}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line);margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:8px max(16px,env(safe-area-inset-left,0px))}
+nav .row{max-width:1040px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:6px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);white-space:nowrap}
+nav a.d{font-family:var(--f-mono);font-weight:500}
+nav a:hover{border-color:var(--accent);color:var(--accent)}
+nav .sep{flex:none;width:1px;background:var(--line);margin:2px 4px}
+
+/* hero */
+header.hero{padding:36px 0 24px;display:grid;gap:22px}
+.kicker{font-family:var(--f-mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(40px,8vw,84px);font-weight:800;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+.lede{max-width:62ch;color:var(--muted);font-size:18px;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px}
+.fact b{display:block;font-family:var(--f-mono);font-weight:500;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fact span{font-weight:600}
+.strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px}
+.strip a{display:block;text-decoration:none;color:var(--on-s);padding:8px 6px;border-radius:4px;min-width:0}
+.strip a b{display:block;font-family:var(--f-mono);font-weight:500;font-size:13px}
+.strip a small{display:block;font-size:11px;line-height:1.25;opacity:.95;overflow-wrap:anywhere}
+.s1{background:var(--s1)}.s2{background:var(--s2)}.s3{background:var(--s3)}.s0{background:var(--ink);color:var(--bg)!important}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:6px;padding:12px 14px;font-size:15px}
+
+/* days */
+section{padding-top:36px}
+.sec-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-h h2{font-size:clamp(26px,4vw,36px);font-weight:700}
+.sec-h p{margin:0;color:var(--muted)}
+.day{background:var(--surface);border:1px solid var(--line);border-radius:8px;margin-bottom:22px;overflow:hidden;scroll-margin-top:70px}
+.day>header{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}
+.dnum{font-family:var(--f-display);font-weight:800;font-size:56px;line-height:.9;grid-row:span 2}
+.dnum small{display:block;font-family:var(--f-mono);font-weight:500;font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-bottom:4px}
+.day h3{font-size:clamp(22px,3.2vw,28px);font-weight:700}
+.basepill{justify-self:start;font-size:13px;font-weight:600;color:var(--on-s);padding:3px 10px;border-radius:999px}
+.tl{list-style:none;margin:0;padding:6px 18px 10px}
+.tl>li{display:grid;grid-template-columns:62px 18px minmax(0,1fr);gap:0 10px}
+.tm{font-family:var(--f-mono);font-size:13px;color:var(--muted);padding-top:14px;text-align:right;font-variant-numeric:tabular-nums}
+.rail{position:relative}
+.rail::before{content:"";position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--line)}
+.rail::after{content:"";position:absolute;left:3px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
+li.leg-li .rail::after{display:none}
+li.leg-li .tm{padding-top:2px}
+.stop{padding:10px 0 12px;min-width:0}
+.stop h4{margin:0;font-size:18px;font-weight:600;font-family:var(--f-body)}
+.stop p{margin:3px 0 0;color:var(--muted);font-size:15px}
+.pins{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pin{font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--accent);color:var(--accent);padding:3px 10px;border-radius:999px}
+.pin:hover{background:var(--accent);color:var(--accent-ink)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:4px 0 6px;font-size:14px;color:var(--muted);min-width:0}
+.leg .t{min-width:0;flex:1 1 220px}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{font-family:var(--f-mono);font-size:11.5px;font-weight:500;color:#fff;padding:2px 7px;border-radius:3px;white-space:nowrap}
+.kj{background:var(--kj)}.ktm{background:var(--ktm)}.erl{background:var(--erl)}.brt{background:var(--brt)}.mono-l{background:var(--mono)}.bus{background:var(--bus)}.grab{background:var(--grab)}.walk{background:var(--walk)}
+.leg a{font-size:13px;font-weight:600}
+.tips{border-top:1px dashed var(--line);margin:0;padding:12px 18px 16px;list-style:none;display:grid;gap:6px;font-size:15px}
+.tips li{padding-left:16px;position:relative}
+.tips li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--signal);border-radius:1px}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+.card h3{font-size:20px;font-weight:700;margin-bottom:4px}
+.card p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.card .meta{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);margin-top:8px}
+.stay-top{height:6px;border-radius:3px;margin-bottom:12px}
+.tag{display:inline-block;font-family:var(--f-mono);font-size:11.5px;background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:1px 6px;margin-right:4px;color:var(--muted)}
+.tag.warn{background:var(--warn-bg);color:var(--warn-ink);border-color:transparent}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-mono);font-weight:500;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.check{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.check label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:10px 12px;cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent);flex:none}
+.check input:checked+span{text-decoration:line-through;color:var(--muted)}
+footer{margin-top:40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:560px){
+  .tl>li{grid-template-columns:48px 16px minmax(0,1fr)}
+  .tl{padding-inline:12px}
+  .dnum{font-size:44px}
+  .strip a small{font-size:10.5px}
+  .day>header{padding:14px 12px}
+}
+@media (prefers-reduced-motion:no-preference){.pin{transition:background .15s,color .15s}}
+</style>
+
+<style>
+/* pastel theme, one colour per day. Forced light so the pastels always read well. */
+html:root,html:root:not([data-theme="light"]),html[data-theme="dark"]{
+  color-scheme:light;
+  --bg:#FBF8FD; --surface:#FFFFFF; --ink:#2B2A3A; --muted:#6B6880; --line:#E6E0EE;
+  --accent:#5B4FA0; --accent-ink:#FFFFFF; --signal:#F7D774; --warn-bg:#FFF6D9; --warn-ink:#5A4300;
+  --s1:#BFE3D4; --s2:#FAD7A5; --s3:#C9D7F5; --on-s:#2B2A3A;
+}
+body{background:var(--bg)}
+.legend{display:none!important}
+.strip a{color:#2B2A3A!important}
+.basepill{background:rgba(255,255,255,.75)!important;color:var(--ink)!important;border:1px solid rgba(43,42,58,.12)}
+.day{border-left-width:6px}
+#d24{--dc:#F9C6D9;--dd:#A83A68}
+#d25{--dc:#FFD3B0;--dd:#9C4E12}
+#d26{--dc:#FFF0A6;--dd:#7A6200}
+#d27{--dc:#BDEBCB;--dd:#2E7048}
+#d28{--dc:#B3E6EE;--dd:#1F6F82}
+#d29{--dc:#C5CBF5;--dd:#3E49A0}
+#d30{--dc:#E2C6F2;--dd:#7A3B9A}
+#d31{--dc:#F5C9BE;--dd:#9C4636}
+.day{border-left-color:var(--dd)}
+.day>header{background:var(--dc)}
+.day .dnum{color:var(--dd)}
+.day .dnum small{color:var(--dd);opacity:.85}
+.day .rail::after{border-color:var(--dd)}
+.day .tips li::before{background:var(--dd)}
+.day .pin{border-color:var(--dd);color:var(--dd)}
+.day .pin.go{background:var(--dd);color:#fff}
+.day .pin:hover{background:var(--dd);color:#fff}
+.day .btn.pri{background:var(--dd);border-color:var(--dd);color:#fff}
+.day li.done .rail::after{background:var(--dd)}
+.strip a[href="#d24"],nav a[href="#d24"]{background:#F9C6D9}
+.strip a[href="#d25"],nav a[href="#d25"]{background:#FFD3B0}
+.strip a[href="#d26"],nav a[href="#d26"]{background:#FFF0A6}
+.strip a[href="#d27"],nav a[href="#d27"]{background:#BDEBCB}
+.strip a[href="#d28"],nav a[href="#d28"]{background:#B3E6EE}
+.strip a[href="#d29"],nav a[href="#d29"]{background:#C5CBF5}
+.strip a[href="#d30"],nav a[href="#d30"]{background:#E2C6F2}
+.strip a[href="#d31"],nav a[href="#d31"]{background:#F5C9BE}
+nav a[href^="#d"]{border-color:transparent}
+</style>
+<style>
+/* Songket & Jade theme (overrides the earlier pastel block) */
+html:root,html:root:not([data-theme="light"]),html[data-theme="dark"]{color-scheme:light;--bg:#FBF6E9;--surface:#FFFDF7;--ink:#1E2A2A;--muted:#5E6A66;--line:#E6DCC0;--accent:#0F6B5B;--accent-ink:#FFFFFF;--signal:#C9A227;--warn-bg:#FFF1CC;--warn-ink:#5A4300;--s1:#0F6B5B;--s2:#C9A227;--s3:#9C3B2E;--on-s:#FFFFFF}
+body{background-color:var(--bg);background-image:url(data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%2772%27%20height=%2772%27%3E%3Cg%20fill=%27none%27%20stroke=%27%23C9A227%27%20stroke-opacity=%27.2%27%20stroke-width=%271.2%27%3E%3Ccircle%20cx=%2718%27%20cy=%2718%27%20r=%279%27/%3E%3Ccircle%20cx=%2754%27%20cy=%2754%27%20r=%279%27/%3E%3Cpath%20d=%27M54%209l9%209-9%209-9-9zM18%2045l9%209-9%209-9-9z%27/%3E%3C/g%3E%3C/svg%3E)}
+.legend{display:none!important}
+.strip a{color:#fff!important}
+.basepill{background:rgba(255,255,255,.18)!important;color:#fff!important;border:1px solid rgba(255,255,255,.4)}
+.fact,.card,.tools{background:var(--surface)}
+.day{border-left:6px solid var(--dd);background:var(--surface)}
+#d24{--dd:#3F5F82}#d25{--dd:#9A6A0B}#d26{--dd:#9C3B2E}#d27{--dd:#2F7D5B}#d28{--dd:#1B7A7A}#d29{--dd:#B85A16}#d30{--dd:#3B4B8C}#d31{--dd:#C8102E}
+.day>header{background:var(--dd);color:#fff;position:relative;overflow:hidden;border-bottom:3px solid #C9A227}
+.day h3,.day .dnum,.day .dnum small{color:#fff}
+.day .dnum small{opacity:.85}
+.day .rail::after{border-color:var(--dd)}
+.day .tips li::before{background:#C9A227}
+.day .pin{border-color:var(--dd);color:var(--dd)}
+.day .pin.go{background:var(--dd);color:#fff}
+.day .pin:hover{background:var(--dd);color:#fff}
+.day .btn.pri{background:var(--dd);border-color:var(--dd);color:#fff}
+.day li.done .rail::after{background:var(--dd)}
+.day .stop{position:relative}
+.wm{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:104px;height:104px;color:#fff;opacity:.2;pointer-events:none}
+.swm{position:absolute;right:2px;top:8px;width:56px;height:56px;color:var(--dd);opacity:.12;pointer-events:none}
+.wm svg,.swm svg{width:100%;height:100%;display:block}
+.strip a[href="#d24"],nav a[href="#d24"]{background:#3F5F82}
+.strip a[href="#d25"],nav a[href="#d25"]{background:#9A6A0B}
+.strip a[href="#d26"],nav a[href="#d26"]{background:#9C3B2E}
+.strip a[href="#d27"],nav a[href="#d27"]{background:#2F7D5B}
+.strip a[href="#d28"],nav a[href="#d28"]{background:#1B7A7A}
+.strip a[href="#d29"],nav a[href="#d29"]{background:#B85A16}
+.strip a[href="#d30"],nav a[href="#d30"]{background:#3B4B8C}
+.strip a[href="#d31"],nav a[href="#d31"]{background:#C8102E}
+nav a[href^="#d"]{color:#fff;border-color:transparent}
+.todaytag{background:#C9A227;color:#1E2A2A}
+</style>
+<div class="wrap">
+<nav aria-label="Sections"><div class="row" id="navrow"></div></nav>
+
+<header class="hero">
+  <div class="kicker">Kuala Lumpur · Genting Highlands · 24 to 31 December 2026</div>
+  <h1>Malaysia, <span>eight days</span></h1>
+  
+  <div class="facts">
+    <div class="fact"><b>Arrive</b><span>Thu 24 Dec, 16:15 · KLIA (via Singapore)</span></div>
+    <div class="fact"><b>Depart</b><span>Thu 31 Dec, 11:05 · KLIA</span></div>
+    <div class="fact"><b>Genting</b><span>Sun 27 to Mon 28 Dec</span></div>
+    <div class="fact"><b>Pay and ride</b><span>Touch 'n Go eWallet · MyRapid PULSE</span></div>
+  </div>
+  <div>
+    <div class="strip" id="strip" role="list" aria-label="Where you sleep each night"></div>
+    <div class="legend" style="margin-top:10px"><span><i class="s1"></i>KLCC Sky Villa Suites The Mews</span><span><i class="s2"></i>Le Vert Boutique Hotel</span><span><i class="s3"></i>Societe Suites by iHost Global</span></div>
+  </div>
+  <div class="note"><b>Check before you go.</b> Opening hours, ticket prices and which cable car is running come from listings found on 28 Oct 2026. Treat them as a guide and confirm on the official sites linked below. Pictures are not embedded here, so use the pin buttons to see each place on Google Maps.</div>
+</header>
+
+<section id="days-sec" style="padding-top:8px">
+  <div class="sec-h"><h2>Day by day</h2><p>Tap a pin to open Google Maps. Tap "Transit route" for live directions from where you are.</p></div>
+  <div id="days"></div>
+  <div class="card" style="margin-bottom:8px">
+    <h3>Not scheduled: Jonker Street</h3>
+    <p>Your list had Jonker Street under Kuala Lumpur, but the famous Jonker Street night market is in Melaka, roughly two hours each way. It needs a full day, so use the free day on Wed 30 Dec. The night market itself runs on weekend evenings.</p>
+    <div class="pins"><a class="pin" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Jonker%20Street%20Melaka">Pin: Jonker Street, Melaka</a></div>
+  </div>
+</section>
+
+<section id="stays">
+  <div class="sec-h"><h2>Where you sleep</h2><p>All three confirmed on Booking.com.</p></div>
+  <div class="grid" id="staygrid"></div>
+</section>
+
+<section id="food">
+  <div class="sec-h"><h2>Michelin Bib Gourmand list</h2><p>Six places, each placed on a day.</p></div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Eatery</th><th>Known for</th><th>Where</th><th>Planned</th><th>Pin</th></tr></thead>
+    <tbody id="foodbody"></tbody>
+  </table></div>
+  <p style="color:var(--muted);font-size:14px;margin-top:10px">Also on the plan: Jalan Alor Food Street (Thu 24 Dec). Wikipedia's 2026 column marks Heun Kee as closed while Michelin's 2026 list still names it, so check it is open before you walk over. Lai Foong is also spelled Lai Fong in Michelin's own pages.</p>
+</section>
+
+<section id="shop">
+  <div class="sec-h"><h2>Shopping</h2><p>Cheap first, then the polished malls.</p></div>
+  <div class="grid">
+    <div class="card"><h3>Cheap and bulk</h3><p>Petaling Street (Sat 26), Plaza GM, Mydin, Ecoplus and Haniffa Department Store (Tue 29). Open each saved pin and group them by distance, then take one Grab between clusters.</p>
+      <div class="pins" id="pins-cheap"></div></div>
+    <div class="card"><h3>Higher end</h3><p>Pavilion Kuala Lumpur on Christmas evening (Fri 25) and Berjaya Times Square on Tue 29. Genting Highlands Premium Outlets sits at the Awana cable car station on Mon 28.</p>
+      <div class="pins" id="pins-fancy"></div></div>
+  </div>
+</section>
+
+<section id="move">
+  <div class="sec-h"><h2>Getting around</h2><p>Public transport first, Grab for the awkward legs.</p></div>
+  <div class="grid">
+    <div class="card"><h3>Apps to set up now</h3>
+      <p><b>Touch 'n Go eWallet</b> pays for trains, buses and most shops. Check what verification a foreign passport needs and set it up before you fly.</p>
+      <p><b>MyRapid PULSE</b> and <b>Moovit</b> show Rapid KL bus and rail times. <b>Grab</b> covers taxis.</p>
+      <div class="pins"><a class="pin" target="_blank" rel="noopener" href="https://myrapid.com.my">MyRapid</a><a class="pin" target="_blank" rel="noopener" href="https://www.kliaekspres.com">KLIA Ekspres</a><a class="pin" target="_blank" rel="noopener" href="https://www.ktmb.com.my">KTMB Komuter</a></div></div>
+    <div class="card"><h3>Lines you will use</h3>
+      <p><span class="chip kj">LRT Kelana Jaya</span> runs KLCC, Pasar Seni, KL Sentral, Masjid Jamek and ends at Gombak. It is your spine.</p>
+      <p><span class="chip erl">KLIA Ekspres</span> airport to KL Sentral in about 30 minutes.</p>
+      <p><span class="chip ktm">KTM Komuter</span> KL Sentral to Batu Caves and to Setia Jaya for Sunway.</p>
+      <p><span class="chip brt">BRT Sunway</span> Setia Jaya or USJ 7 to Sunway Lagoon.</p></div>
+    <div class="card"><h3>Genting: which cable car?</h3>
+      <p>Buses from Kuala Lumpur go to either the Awana terminal (Awana SkyWay) or the Gohtong Jaya complex (Genting SkyWay), depending on which one is running that day. You go up by Grab on 27 Dec, so this matters for 28 Dec. Read your skyway booking to see which one it names.</p>
+      <div class="pins"><a class="pin" target="_blank" rel="noopener" href="https://www.gentingskyworlds.com">Genting SkyWorlds</a><a class="pin" target="_blank" rel="noopener" href="https://easybook.com">Easybook buses</a></div></div>
+  </div>
+</section>
+
+<section id="list">
+  <div class="sec-h"><h2>Before you fly</h2><p>Ticks stay on this device.</p></div>
+  <ul class="check" id="checklist"></ul>
+</section>
+
+<footer>Built 28 Oct 2026 from your itinerary notes. Dates fall on Thu 24 Dec to Thu 31 Dec 2026. Fares, hours and ticket prices change, so confirm each on the official site.</footer>
+</div>
+
+<script>
+(function(){
+var MAP="https://www.google.com/maps/search/?api=1&query=";
+function pinUrl(q){return MAP+encodeURIComponent(q);}
+function dirUrl(a,b){return "https://www.google.com/maps/dir/?api=1&travelmode=transit&origin="+encodeURIComponent(a)+"&destination="+encodeURIComponent(b);}
+var LINES={kj:["LRT Kelana Jaya","kj"],ktm:["KTM Komuter","ktm"],erl:["KLIA Ekspres","erl"],brt:["BRT Sunway","brt"],bus:["Bus","bus"],grab:["Grab or taxi","grab"],walk:["Walk","walk"],mono:["Monorail","mono-l"]};
+var ASTERN="KLCC Sky Villa Suites The Mews", LEVERT="Le Vert Boutique Hotel", SOC="Societe Suites by iHost Global";
+
+var DAYS=[
+{id:"d24",n:24,dow:"Thu",stay:1,title:"Land, check in, KLCC and street food",stops:[
+ {t:"16:15",name:"Kuala Lumpur International Airport (KLIA)",q:"KLIA Terminal 1 Sepang",note:"Your flight from Singapore lands. Allow 60 to 90 minutes for immigration and bags."},
+ {leg:{lines:["erl","kj"],text:"KLIA Ekspres to KL Sentral (about 30 min), then LRT Kelana Jaya line to KLCC (about 15 min). The hotel is about an 8 minute walk from KLCC station, or a short Grab with bags.",dir:["KLIA Terminal 1","KLCC Kuala Lumpur"]}},
+ {t:"18:30",name:ASTERN,q:"The Mews Jalan Yap Kwan Seng Kuala Lumpur",note:"Check in and drop bags. The Mews is on Jalan Yap Kwan Seng, an easy walk from KLCC. Confirm the exact tower and address on your Booking.com page."},
+ {t:"19:30",name:"KLCC Park and Petronas Twin Towers",q:"KLCC Park Kuala Lumpur",note:"An easy first evening. The towers are lit at night and the park has a playground for your 8-year-old."},
+ {leg:{lines:["walk","grab"],text:"About 20 minutes on foot toward Bukit Bintang, or a short Grab."}},
+ {t:"20:30",name:"Jalan Alor Food Street",q:"Jalan Alor Food Street Kuala Lumpur",note:"Share a few dishes between three. It is busy and loud after dark."}
+],tips:["The towers and the park are about 10 minutes on foot from your hotel, so you can come back any evening.","Buy a local eSIM or confirm roaming before landing so Grab works straight away."]},
+
+{id:"d25",n:25,dow:"Fri",stay:1,title:"Batu Caves, bak kut teh, Thean Hou, Christmas lights",stops:[
+ {t:"08:30",name:"Batu Caves",q:"Batu Caves Temple Gombak",note:"272 steps to the main cave. Go early before the heat and the crowds. Keep snacks in a bag because the macaques grab food. Cover shoulders and knees.",leg:{lines:["kj","ktm"],text:"LRT Kelana Jaya line from KLCC to KL Sentral, then KTM Komuter to Batu Caves, the end of the line (about 30 min).",dir:["KLCC Kuala Lumpur","Batu Caves KTM Station"]}},
+ {leg:{lines:["grab"],text:"Grab to Kepong, about 20 to 30 minutes. There is no direct train."}},
+ {t:"12:30",name:"Hing Kee Bakuteh",q:"Hing Kee Bakuteh 121 Jalan Kepong Taman Usahawan Kuala Lumpur",note:"Michelin Bib Gourmand bak kut teh, 121 Jalan Kepong. Check opening hours first, it is a local favourite and fills up."},
+ {leg:{lines:["grab"],text:"Grab to Seputeh, about 30 to 40 minutes in traffic."}},
+ {t:"15:00",name:"Thean Hou Temple",q:"Thean Hou Temple Kuala Lumpur",note:"A six-tiered Chinese temple on a hill with city views. Good photos, easy walking."},
+ {leg:{lines:["grab","mono"],text:"Grab to Bukit Bintang, or Grab to a Monorail station then Monorail."}},
+ {t:"18:30",name:"Pavilion Kuala Lumpur",q:"Pavilion Kuala Lumpur Bukit Bintang",note:"Higher-end mall, usually decorated for Christmas in late December. Dinner here or nearby. Mon Chinese Roti @ Pavilion KL is a bakery in the mall (listed RM 1 to 20, 4.4 on Google) for a snack.",more:[{name:"Mon Chinese Roti @ Pavilion KL",q:"Mon Chinese Roti Pavilion KL"}]},
+ {leg:{lines:["walk"],text:"Short walk along Jalan Bukit Bintang."}},
+ {t:"20:00",name:"Bukit Bintang: KKV and Plaza Low Yat",q:"Bukit Bintang Kuala Lumpur",note:"KKV Bukit Bintang is a variety store and Plaza Low Yat is a big electronics mall. The strip is busy on Christmas night, so keep your child close.",more:[{name:"KKV Bukit Bintang",q:"KKV Bukit Bintang Kuala Lumpur"},{name:"Plaza Low Yat",q:"Plaza Low Yat Kuala Lumpur"}]}
+],tips:["This is the longest day on foot. If your 8-year-old tires, drop Thean Hou and go straight to Pavilion.","Christmas Day: some small eateries may be closed. Hing Kee is worth a quick check."]},
+
+{id:"d26",n:26,dow:"Sat",stay:1,title:"Bird Park to Chinatown",stops:[
+ {t:"09:00",name:"KL Bird Park",q:"KL Bird Park Jalan Cenderawasih Kuala Lumpur",note:"A walk-through aviary in the Lake Gardens. Birds are most active in the morning and it is shaded.",leg:{lines:["grab"],text:"Grab from the hotel, about 20 minutes. Return by Grab as well."}},
+ {t:"12:30",name:"Masjid Jamek",q:"Masjid Jamek Kuala Lumpur",note:"Where the Klang and Gombak rivers meet. You come back at 9 pm tonight for River of Life, when the fountains and lights are on.",leg:{lines:["grab","kj"],text:"Grab to Masjid Jamek LRT station, or LRT Kelana Jaya line via KL Sentral."}},
+ {t:"13:30",name:"Bangunan Sultan Abdul Samad",q:"Sultan Abdul Samad Building Kuala Lumpur",note:"Colonial-era building facing Merdeka Square. A photo stop, no need to go in.",leg:{lines:["walk"],text:"About 5 minutes on foot."}},
+ {t:"15:00",name:"Central Market",q:"Central Market Kuala Lumpur Pasar Seni",note:"Crafts and batik, air-conditioned. Cooler than the street in the afternoon.",leg:{lines:["kj"],text:"Masjid Jamek to Pasar Seni on the LRT, one stop, or walk 15 minutes."}},
+ {t:"16:30",name:"Petaling Street (Chinatown)",q:"Petaling Street Chinatown Kuala Lumpur",note:"Cheap shopping. Bargain politely and start at about half the first price.",leg:{lines:["walk"],text:"5 minutes on foot from Central Market."}},
+ {t:"19:00",name:"Nam Heong Chicken Rice",q:"Nam Heong Chicken Rice Kuala Lumpur city centre",note:"Michelin Bib Gourmand Hainanese chicken rice, listed under City Centre. Pick this or its neighbour.",more:[{name:"Sin Kiew Yee Shin Kee Beef Noodles",q:"Sin Kiew Yee Shin Kee Beef Noodles Kuala Lumpur"}]},
+ {leg:{lines:["grab","kj"],text:"Short Grab, or LRT Kelana Jaya line to Masjid Jamek."}},
+ {t:"21:00",name:"River of Life",q:"River of Life Kuala Lumpur",note:"Your 9 pm stop. The confluence is lit up and the fountains run in the evening. Take the LRT Kelana Jaya line straight back to KLCC afterwards."}
+],tips:["Saturday means crowds in Chinatown. Do Central Market first, then Petaling Street, and eat before the evening crush.","Jonker Street is in Melaka, not here. See the note below the days."]},
+
+{id:"d27",n:27,dow:"Sun",stay:2,title:"KL to Genting Highlands",stops:[
+ {t:"09:00",name:"Check out of "+ASTERN,q:"The Mews Jalan Yap Kwan Seng Kuala Lumpur",note:"Take all bags. You do not return to this hotel."},
+ {leg:{lines:["grab"],text:"Grab from KLCC up to Genting, about 1 to 1.5 hours in total. Choose Grab XL if your bags need it, set the drop-off to your hotel, and leave by 09:30 to 10:00 to beat the Sunday crowd. Check the fare in the app."}},
+ {t:"10:15",name:"Ninso Gombak",q:"Ninso Gombak",note:"A quick stop from your saved list, near the road toward Genting. Ask your driver to stop, or skip it if Sunday traffic is heavy."},
+ {t:"12:00",name:LEVERT,q:"Le Vert Boutique Hotel Genting Highlands",note:"Arrive by Grab with all your bags. Confirm the address on your Booking.com page. If check-in is not open yet, leave bags with the desk."},
+ {t:"15:30",name:"First World Plaza, Ripley's Adventureland, Genting Snow World",q:"First World Plaza Genting Highlands",note:"Indoor attractions that suit a crowded Sunday. Save the outdoor theme park for Monday.",more:[{name:"Ripley's Adventureland",q:"Ripley's Adventureland Genting Highlands"},{name:"Genting Snow World",q:"Genting Snow World Genting Highlands"}]},
+ {t:"17:30",name:"Chin Swee Caves Temple",q:"Chin Swee Caves Temple Genting Highlands",note:"A temple with a pagoda and views, cooler up here. Check closing time and go before dusk.",leg:{lines:["grab"],text:"Taxi or resort shuttle from the main resort area."}},
+ {t:"19:00",name:"Dinner at SkyAvenue or First World Plaza",q:"SkyAvenue Genting Highlands",note:"Plenty of food courts and restaurants at the resort."}
+],tips:["Sunday is a peak day at Genting, so leave KL early and keep the day to indoor stops.","It is much cooler on the mountain. Pack a light jacket for the evening.","With a Grab you can bring all your bags. Ask Le Vert to hold them if you arrive before check-in."]},
+
+{id:"d28",n:28,dow:"Mon",stay:3,title:"SkyWorlds, the booked skyway, back to KL",stops:[
+ {t:"08:30",name:"Breakfast and check out",q:"Le Vert Boutique Hotel Genting Highlands",note:"Check out and take bags with you or to the cable car station."},
+ {t:"10:00",name:"Genting SkyWorlds (booked)",q:"Genting SkyWorlds Theme Park",note:"Outdoor park, opens 10:00 and closes 18:00 on listed hours. A weekday should be lighter than Sunday. Tickets are priced by height, and a child above 110 cm needs an adult ticket, which an 8-year-old often is. Use the free virtual queue reservations in the app."},
+ {t:"14:00",name:"Genting Skytropolis (indoor)",q:"Genting Skytropolis Indoor Theme Park",note:"Open from 11:00 on listed hours. A good fallback in rain, or choose one park only if energy is low."},
+ {t:"16:00",name:"Your booked skyway down",q:"Awana SkyWay Genting Highlands",note:"Your 28 Dec booking is described as the skyway. Check whether it is Awana or Genting SkyWay and which station it uses, then plan your exit around its time."},
+ {t:"16:45",name:"Genting Highlands Premium Outlets",q:"Genting Highlands Premium Outlets",note:"Outlet shopping at the Awana station. Quick browse before the bus."},
+ {t:"18:00",name:"Bus to KL Sentral",q:"Awana Transport Hub Genting Highlands",note:"Express buses run back to Kuala Lumpur, about 1 to 1.5 hours.",leg:{lines:["bus"],text:"Bus from the Awana terminal, or from Gohtong Jaya if that is the cable car in use. With heavy bags, a Grab from the hotel straight to Societe Suites is simpler."}},
+ {t:"20:00",name:"Check in at "+SOC,q:"Societe Suites by iHost Global Kuala Lumpur",note:"Open your Booking.com confirmation for the exact address and nearest station.",leg:{lines:["kj","grab"],text:"From KL Sentral, Grab is the simplest with bags."}}
+],tips:["Skytropolis hours quoted: 11:00 to 21:00 Mon to Fri and Sun, 11:00 to 22:00 Sat. SkyWorlds: 10:00 to 18:00, closed Tuesdays except public and school holidays.","Ticket prices seen online: SkyWorlds about RM 168 online for non-Malaysians, Skytropolis about RM 84 unlimited. Confirm on the official site."]},
+
+{id:"d29",n:29,dow:"Tue",stay:3,title:"Immersify, Pudu food run and shopping",stops:[
+ {t:"08:45",name:"Hotel breakfast",q:"Societe Suites by iHost Global Kuala Lumpur",note:"Slow morning after a long Monday."},
+ {t:"10:00",name:"Immersify KL (booked)",q:"Immersify KL The Labs BBCC 2 Jalan Hang Tuah Kuala Lumpur",note:"Your timed entry, the first slot of the day. Plan about 2 hours. Have your voucher and confirmation open on your phone before you arrive.",leg:{lines:["grab"],text:"Grab to BBCC on Jalan Hang Tuah."}},
+ {t:"12:15",name:"Wong Mei Kee",q:"Wong Mei Kee 30 Jalan Nyonya Pudu Kuala Lumpur",note:"Michelin Bib Gourmand. Famous for crackling roast pork (siew yoke). Roast meats can sell out, so come straight after Immersify. 30 Jalan Nyonya, off Jalan Pudu. Kedai Kopi Pudu 168 Pan Mee is a hawker stall nearby, saved for its claypot chicken rice, if you want a second plate.",more:[{name:"Kedai Kopi Pudu 168",q:"Kedai Kopi Pudu 168 Pan Mee Kuala Lumpur"}],leg:{lines:["grab"],text:"Grab to Pudu."}},
+ {t:"14:00",name:"Berjaya Times Square",q:"Berjaya Times Square Kuala Lumpur",note:"Large mall with an indoor theme park for your 8-year-old. Jungle Gym Berjaya Times Square is the indoor playground there, rated 4.5 on Google.",more:[{name:"Jungle Gym Berjaya Times Square",q:"Jungle Gym Berjaya Times Square Kuala Lumpur"}],leg:{lines:["grab","mono"],text:"Short Grab or Monorail toward Imbi."}},
+ {t:"15:30",name:"Cheap shopping run",q:"Plaza GM Kuala Lumpur",note:"Plaza GM, Mydin, Ecoplus and Haniffa Department Store. Open each pin and visit the ones closest together. Take one Grab between clusters.",more:[{name:"Mydin",q:"Mydin Kuala Lumpur"},{name:"Ecoplus",q:"Ecoplus Kuala Lumpur"},{name:"Haniffa Department Store",q:"Haniffa Department Store Kuala Lumpur"}]},
+ {t:"17:30",name:"Changkat Bukit Bintang and 2 Tengkat Tong Shin",q:"Changkat Bukit Bintang Kuala Lumpur",note:"Cafes and old shophouses. With a child, stay early evening because the strip gets loud after dark.",more:[{name:"2 Tengkat Tong Shin",q:"2 Tengkat Tong Shin Kuala Lumpur"}]},
+ {t:"19:00",name:"Lai Foong Lala Noodles",q:"Lai Foong Lala Noodles Bukit Bintang Kuala Lumpur",note:"Michelin Bib Gourmand clam noodles (lala bihun) in a broth with Shaoxing wine and ginger. It has two floors."}
+],tips:["Heun Kee Claypot Chicken Rice (59 Jalan Yew, Pudu) is also close to the Wong Mei Kee street. Check it is open and when, then add it to lunch or dinner if you like.","This is a loose day. Cut anything that drags."]},
+
+{id:"d30",n:30,dow:"Wed",stay:3,title:"Free day, you choose",stops:[
+ {t:"09:00",name:"Option A: Melaka day trip",q:"Jonker Street Melaka",note:"About 2 hours each way by bus from TBS (Terminal Bersepadu Selatan). Book bus tickets ahead in holiday season. Jonker Street's night market runs on weekend evenings, so on a Wednesday expect the shops and cafes, not the market.",leg:{lines:["bus"],text:"Grab to TBS, then an express bus to Melaka Sentral."}},
+ {t:"10:30",name:"Option B: KLCC Aquaria and a slow day",q:"Aquaria KLCC Kuala Lumpur",note:"No booking needed. Easy on the legs after Genting. Add last-minute shopping at Pavilion or Berjaya Times Square.",more:[{name:"Pavilion KL",q:"Pavilion Kuala Lumpur Bukit Bintang"}]},
+ {t:"12:30",name:"EPL Cafe roti canai",q:"EPL Cafe roti canai Kuala Lumpur",note:"Casual roti canai lunch, listed RM 1 to 20 and rated 4.2 on Google. Option B only."},
+ {t:"14:00",name:"SuperPark Malaysia",q:"SuperPark Malaysia",note:"Indoor playground rated 4.9 on Google from over 13,000 reviews. A good energy-burner for your 8-year-old. Check hours and booking on their site.",leg:{lines:["grab"],text:"Grab to the playground, then on to TRX."}},
+ {t:"17:00",name:"TRX City Park and I'm Donut? TRX",q:"TRX City Park Kuala Lumpur",note:"The park at Tun Razak Exchange (4.5 on Google), then donuts in the TRX mall (listed RM 20 to 80).",more:[{name:"I'm Donut? TRX",q:"I'm Donut TRX Kuala Lumpur"}]},
+ {t:"19:30",name:"Back at "+SOC,q:"Societe Suites by iHost Global Kuala Lumpur",note:"Pack tonight. Your flight is at 11:05 tomorrow."}
+],tips:["Pick A or B the night before, depending on how tired everyone is.","Option B stacks four stops. Drop SuperPark or TRX if energy is low.","Sunway Lagoon is dropped from the plan."]},
+
+{id:"d31",n:31,dow:"Thu",stay:0,title:"Departure",stops:[
+ {t:"06:30",name:"Leave "+SOC,q:"Societe Suites by iHost Global Kuala Lumpur",note:"Check out and leave for KL Sentral. Confirm with your airline how early you must be at KLIA for the 11:05 flight, about three hours before is typical for an international departure."},
+ {leg:{lines:["grab","erl"],text:"Grab to KL Sentral, then KLIA Ekspres to KLIA (about 30 min). Check the first train time the night before.",dir:["KL Sentral","KLIA Terminal 1"]}},
+ {t:"08:00",name:"KLIA",q:"KLIA Terminal 1 Sepang",note:"Check in, drop bags, spend the last ringgit on snacks. Flight at 11:05."}
+],tips:["Keep passports and boarding passes in one pocket.","Your flight transits Singapore, so check onward baggage rules and any arrival card needs for the next leg."]}
+];
+
+var STAYS=[
+{cls:"s1",name:ASTERN,dates:"24 to 27 Dec · 3 nights",price:"Price: see your Booking.com confirmation",note:"Replaces Platinum Astern SUITES. The Mews, Jalan Yap Kwan Seng. About 560 m (8 min walk) to KLCC LRT and about 940 m to Persiaran KLCC MRT. Base for the Batu Caves, Bird Park and Chinatown days. Check out on Sun 27 Dec.",q:"The Mews Jalan Yap Kwan Seng Kuala Lumpur"},
+{cls:"s2",name:LEVERT,dates:"27 to 28 Dec · 1 night",price:"LKR 33,263",note:"Your Genting night. Confirm on Booking.com that the address is on the mountain and how far it is from the cable car and the parks.",q:"Le Vert Boutique Hotel Genting Highlands"},
+{cls:"s3",name:SOC,dates:"28 to 31 Dec · 3 nights",price:"LKR 103,937",note:"Base for the shopping, Sunway Lagoon and departure days. Check the nearest station from your confirmation.",q:"Societe Suites by iHost Global Kuala Lumpur"}
+];
+
+var FOOD=[
+["Wong Mei Kee","Roast pork, char siew","30 Jalan Nyonya, off Jalan Pudu","Tue 29 Dec, lunch after Immersify","Wong Mei Kee 30 Jalan Nyonya Pudu Kuala Lumpur"],
+["Heun Kee Claypot Chicken Rice","Claypot rice over charcoal","59 Jalan Yew, Pudu","Optional Tue 29 Dec. Check it is open","Heun Kee Claypot Chicken Rice 59 Jalan Yew Pudu Kuala Lumpur"],
+["Hing Kee Bakuteh","Bak kut teh, wet and dry","121 Jalan Kepong, Taman Usahawan","Fri 25 Dec, lunch","Hing Kee Bakuteh 121 Jalan Kepong Kuala Lumpur"],
+["Nam Heong Chicken Rice","Hainanese chicken rice","City Centre","Sat 26 Dec, dinner","Nam Heong Chicken Rice Kuala Lumpur"],
+["Sin Kiew Yee Shin Kee","Beef noodles","City Centre","Sat 26 Dec, dinner alternative","Sin Kiew Yee Shin Kee Beef Noodles Kuala Lumpur"],
+["Lai Foong Lala Noodles","Clam noodles (lala bihun)","Bukit Bintang","Tue 29 Dec, dinner","Lai Foong Lala Noodles Bukit Bintang Kuala Lumpur"]
+];
+
+var CHEAP=[["Petaling Street","Petaling Street Chinatown Kuala Lumpur"],["Plaza GM","Plaza GM Kuala Lumpur"],["Mydin","Mydin Kuala Lumpur"],["Ecoplus","Ecoplus Kuala Lumpur"],["Haniffa Department Store","Haniffa Department Store Kuala Lumpur"]];
+var FANCY=[["Pavilion KL","Pavilion Kuala Lumpur Bukit Bintang"],["Berjaya Times Square","Berjaya Times Square Kuala Lumpur"],["Genting Premium Outlets","Genting Highlands Premium Outlets"]];
+
+var CHECK=[
+"Passports valid for at least six months from 24 Dec, and visa rules checked for every traveller",
+"Submit the Malaysia Digital Arrival Card for each traveller if it applies to your passports. Check the official immigration site for the deadline",
+"Download Booking.com confirmations for all three hotels so they work offline",
+"Read the 28 Dec skyway booking: which cable car, which station, which time",
+"Set up Touch 'n Go eWallet, MyRapid PULSE, Moovit and Grab",
+"Keep your Immersify KL and SkyWorlds confirmations where you can open them offline",
+"Check the child's height for the SkyWorlds ticket tier, and set up the SkyWorlds virtual queue in the app",
+"Light jacket for Genting, modest clothes for Batu Caves, swimwear for Sunway Lagoon",
+"Travel insurance and some ringgit cash for small stalls",
+"Check KLIA Ekspres first train for 31 Dec and the airline's check-in cut-off"
+];
+
+function el(h){var d=document.createElement("div");d.innerHTML=h;return d.firstElementChild;}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");}
+function pinA(name,q,label){return '<a class="pin" target="_blank" rel="noopener" href="'+pinUrl(q)+'">'+esc(label||("Pin: "+name))+'</a>';}
+var STAYNAMES=[null,ASTERN,LEVERT,SOC];
+
+var daysEl=document.getElementById("days");
+DAYS.forEach(function(d){
+  var stayCls=d.stay?("s"+d.stay):"s3";
+  var html='<article class="day" id="'+d.id+'"><header><div class="dnum"><small>'+d.dow+' Dec</small>'+d.n+'</div><h3>'+esc(d.title)+'</h3>'+
+    '<span class="basepill '+stayCls+'">'+(d.stay?("Night: "+esc(STAYNAMES[d.stay])):"Departure day")+'</span></header><ol class="tl">';
+  d.stops.forEach(function(s){
+    if(s.leg){
+      var chips=s.leg.lines.map(function(k){return '<span class="chip '+LINES[k][1]+'">'+LINES[k][0]+'</span>';}).join("");
+      var dir=s.leg.dir?' <a target="_blank" rel="noopener" href="'+dirUrl(s.leg.dir[0],s.leg.dir[1])+'">Transit route</a>':"";
+      html+='<li class="leg-li"><span class="tm"></span><span class="rail"></span><div class="leg"><span class="chips">'+chips+'</span><span class="t">'+esc(s.leg.text)+dir+'</span></div></li>';
+    }
+    if(s.t){
+      if(s.leg&&!s.name){return;}
+      var pins=pinA(s.name,s.q);
+      (s.more||[]).forEach(function(m){pins+=pinA(m.name,m.q);});
+      html+='<li><span class="tm">'+esc(s.t)+'</span><span class="rail"></span><div class="stop"><h4>'+esc(s.name)+'</h4><p>'+esc(s.note)+'</p><div class="pins">'+pins+'</div></div></li>';
+    }
+  });
+  html+='</ol><ul class="tips">'+d.tips.map(function(t){return '<li>'+esc(t)+'</li>';}).join("")+'</ul></article>';
+  daysEl.appendChild(el(html));
+});
+
+var strip=document.getElementById("strip");
+DAYS.forEach(function(d){
+  strip.appendChild(el('<a role="listitem" class="'+(d.stay?("s"+d.stay):"s0")+'" href="#'+d.id+'"><b>'+d.n+' '+d.dow+'</b><small>'+(d.stay?(d.stay===1?"KLCC":d.stay===2?"Genting":"KL Societe"):"Fly home")+'</small></a>'));
+});
+
+var sg=document.getElementById("staygrid");
+STAYS.forEach(function(s){
+  sg.appendChild(el('<div class="card"><div class="stay-top '+s.cls+'"></div><h3>'+esc(s.name)+'</h3><div class="meta">'+esc(s.dates)+' · '+esc(s.price)+'</div><p>'+esc(s.note)+'</p><div class="pins">'+pinA(s.name,s.q,"Pin on map")+'<a class="pin" target="_blank" rel="noopener" href="https://www.booking.com">Booking.com</a></div></div>'));
+});
+
+var fb=document.getElementById("foodbody");
+FOOD.forEach(function(f){
+  var tr=document.createElement("tr");
+  tr.innerHTML='<td><b>'+esc(f[0])+'</b></td><td>'+esc(f[1])+'</td><td>'+esc(f[2])+'</td><td>'+esc(f[3])+'</td><td>'+pinA(f[0],f[4],"Pin")+'</td>';
+  fb.appendChild(tr);
+});
+CHEAP.forEach(function(c){document.getElementById("pins-cheap").insertAdjacentHTML("beforeend",pinA(c[0],c[1],c[0]));});
+FANCY.forEach(function(c){document.getElementById("pins-fancy").insertAdjacentHTML("beforeend",pinA(c[0],c[1],c[0]));});
+
+var nav=document.getElementById("navrow");
+DAYS.forEach(function(d){nav.insertAdjacentHTML("beforeend",'<a class="d" href="#'+d.id+'">'+d.n+'</a>');});
+nav.insertAdjacentHTML("beforeend",'<span class="sep"></span><a href="#stays">Stays</a><a href="#food">Food</a><a href="#shop">Shopping</a><a href="#move">Transport</a><a href="#list">Checklist</a>');
+
+var KEY="malaysia-dec-2026-checklist", saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){saved={};}
+var cl=document.getElementById("checklist");
+CHECK.forEach(function(t,i){
+  var li=document.createElement("li");
+  var id="chk"+i;
+  li.innerHTML='<label for="'+id+'"><input type="checkbox" id="'+id+'"'+(saved[id]?" checked":"")+'><span>'+esc(t)+'</span></label>';
+  li.querySelector("input").addEventListener("change",function(e){
+    saved[id]=e.target.checked;
+    try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(err){}
+  });
+  cl.appendChild(li);
+});
+
+/* ===== interactive layer: navigate, tick off, today mode, export ===== */
+var st=document.createElement('style');
+st.textContent=`.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.btn{font:600 14px var(--f-body);padding:9px 14px;border-radius:999px;border:1px solid var(--accent);background:var(--surface);color:var(--accent);cursor:pointer;text-decoration:none;display:inline-block}.btn.pri{background:var(--accent);color:var(--accent-ink)}.pin.go{background:var(--accent);color:var(--accent-ink)}.pin.dn{background:transparent;cursor:pointer;font-family:inherit}li.done .stop h4,li.done .stop p{text-decoration:line-through;opacity:.55}li.done .rail::after{background:var(--accent)}.dayact{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}.day.today{outline:3px solid var(--signal)}.todaytag{background:var(--signal);color:#10231F;font-family:var(--f-mono);font-size:12px;padding:2px 8px;border-radius:3px;margin-left:8px;vertical-align:middle}#nextbar{position:fixed;left:0;right:0;bottom:0;z-index:11;background:var(--ink);color:var(--bg);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:none;gap:10px;align-items:center;justify-content:space-between}#nextbar b{display:block}#nextbar a{background:var(--signal);color:#10231F;font-weight:700;text-decoration:none;padding:10px 16px;border-radius:999px;white-space:nowrap}.tools{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;display:grid;gap:10px}.tools p{margin:0;font-size:14px;color:var(--muted)}.trrow{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:13px;color:var(--muted)}.trrow .i{display:inline-flex;align-items:center;gap:6px}.ag{background:#E8710A}.mrt{background:#2E7D32}.mo{background:#6A9E1F}`;
+document.head.appendChild(st);
+
+var DKEY='malaysia-dec-2026-done', done={};
+var KIND={kj:['🚇 LRT','kj'],ag:['🚇 LRT','ag'],mrt:['🚇 MRT','mrt'],mo:['🚝 Mono','mo'],ktm:['🚆 KTM','ktm'],erl:['🚆 ERL','erl'],grab:['🚕 Grab','grab']};
+var TR={
+ 'Kuala Lumpur International Airport (KLIA)':[['erl','KLIA Ekspres at the terminal','']],
+ 'KLCC Sky Villa Suites The Mews':[['kj','KLCC','560 m'],['mrt','Persiaran KLCC','940 m']],
+ 'KLCC Park and Petronas Twin Towers':[['kj','KLCC','~400 m']],
+ 'Jalan Alor Food Street':[['mrt','Bukit Bintang','~450 m'],['mo','Bukit Bintang','~500 m']],
+ 'Batu Caves':[['ktm','Batu Caves','~100 m']],
+ 'Hing Kee Bakuteh':[['grab','No station within walking distance','']],
+ 'Thean Hou Temple':[['grab','No station within walking distance','']],
+ 'Pavilion Kuala Lumpur':[['mrt','Bukit Bintang','~300 m'],['mo','Bukit Bintang','~300 m']],
+ 'Bukit Bintang: KKV and Plaza Low Yat':[['mrt','Bukit Bintang','~400 m'],['mo','Bukit Bintang','~400 m']],
+ 'KL Bird Park':[['grab','No station within walking distance','']],
+ 'Masjid Jamek':[['kj','Masjid Jamek','at station'],['ag','Masjid Jamek','at station']],
+ 'Bangunan Sultan Abdul Samad':[['kj','Masjid Jamek','~400 m'],['ag','Masjid Jamek','~400 m']],
+ 'Central Market':[['kj','Pasar Seni','~150 m'],['mrt','Pasar Seni','~150 m']],
+ 'Petaling Street (Chinatown)':[['kj','Pasar Seni','~400 m'],['mrt','Pasar Seni','~400 m']],
+ 'River of Life':[['kj','Masjid Jamek','at station'],['ag','Masjid Jamek','at station']],
+ 'Le Vert Boutique Hotel':[['grab','No rail on the mountain. Grab or Genting bus','']],
+ 'Check in at Societe Suites by iHost Global':[['mrt','Sri Hartamas (per listings, confirm on Booking.com)','~1 km']],
+ 'Immersify KL (booked)':[['ag','Hang Tuah','~400 m'],['mo','Hang Tuah','~400 m']],
+ 'Wong Mei Kee':[['ag','Plaza Rakyat','~900 m']],
+ 'Berjaya Times Square':[['mo','Imbi','~250 m'],['mrt','Bukit Bintang','~600 m']],
+ 'Changkat Bukit Bintang and 2 Tengkat Tong Shin':[['mrt','Bukit Bintang','~450 m']],
+ 'Option B: KLCC Aquaria and a slow day':[['kj','KLCC','~450 m']],
+ 'TRX City Park and I\'m Donut? TRX':[['mrt','Tun Razak Exchange','~400 m']],
+ 'KLIA':[['erl','KLIA Ekspres at the terminal','']]
+};
+function trHtml(a){return '<div class=trrow>'+a.map(function(r){var k=KIND[r[0]];return `<span class=i><span class='chip ${k[1]}'>${k[0]}</span> ${esc(r[1])}${r[2]?' · 🚶 '+esc(r[2]):''}</span>`;}).join('')+'</div>';}
+try{done=JSON.parse(localStorage.getItem(DKEY)||'{}')||{};}catch(e){done={};}
+function saveDone(){try{localStorage.setItem(DKEY,JSON.stringify(done));}catch(e){}}
+function navUrl(q){return 'https://www.google.com/maps/dir/?api=1&travelmode=transit&destination='+encodeURIComponent(q);}
+
+var arts={};
+DAYS.forEach(function(d){
+  var art=document.getElementById(d.id); arts[d.id]=art;
+  var lis=art.querySelectorAll('ol.tl>li:not(.leg-li)');
+  var list=d.stops.filter(function(s){return s.t;});
+  list.forEach(function(s,i){
+    var li=lis[i]; if(!li)return;
+    var key=d.id+'-'+i; li.dataset.key=key; li.dataset.q=s.q||s.name; li.dataset.name=s.name; li.dataset.t=s.t;
+    if(done[key])li.classList.add('done');
+    var pins=li.querySelector('.pins');
+    var trd=TR[s.name]; if(trd){li.querySelector('.stop p').insertAdjacentHTML('afterend',trHtml(trd));}
+    pins.insertAdjacentHTML('afterbegin',`<a class='pin go' target='_blank' rel='noopener' href='${navUrl(s.q||s.name)}'>Navigate here</a>`+((i>0&&d.id!=='d30'&&list[i-1].q&&list[i-1].q!==s.q)?`<a class='pin' target='_blank' rel='noopener' href='${dirUrl(list[i-1].q,s.q||s.name)}'>🚇 Transit from previous stop</a>`:''));
+    var b=document.createElement('button'); b.type='button'; b.className='pin dn';
+    b.textContent=done[key]?'Done':'Mark done'; b.setAttribute('aria-pressed',done[key]?'true':'false');
+    b.addEventListener('click',function(){
+      var v=!li.classList.contains('done'); li.classList.toggle('done',v);
+      if(v)done[key]=1; else delete done[key];
+      saveDone(); b.textContent=v?'Done':'Mark done'; b.setAttribute('aria-pressed',v?'true':'false'); refresh();
+    });
+    pins.appendChild(b);
+  });
+  var qs=[]; list.forEach(function(s){if(s.q&&qs.indexOf(s.q)<0&&!/^(Check out|Hotel breakfast|Breakfast|Leave )/i.test(s.name))qs.push(s.q);});
+  qs=qs.slice(0,10);
+  var act=document.createElement('div'); act.className='dayact';
+  var route=(qs.length>1&&d.id!=='d30')?`<a class='btn pri' target='_blank' rel='noopener' href='https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(qs[0])}&destination=${encodeURIComponent(qs[qs.length-1])}&waypoints=${encodeURIComponent(qs.slice(1,-1).join('|'))}'>Full-day route in Google Maps</a>`:'';
+  act.innerHTML=route+'<span class=prog></span>';
+  art.querySelector('header').after(act);
+});
+
+var bar=document.createElement('div'); bar.id='nextbar'; document.body.appendChild(bar);
+var ymd=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kuala_Lumpur'});
+var todayId=null;
+DAYS.forEach(function(d){if(ymd==='2026-12-'+(d.n<10?'0'+d.n:d.n))todayId=d.id;});
+if(todayId){var ta=arts[todayId]; ta.classList.add('today'); ta.querySelector('h3').insertAdjacentHTML('beforeend','<span class=todaytag>TODAY</span>');}
+
+function updateNext(){
+  if(!todayId){bar.style.display='none';return;}
+  var nx=arts[todayId].querySelector('ol.tl>li[data-key]:not(.done)');
+  bar.style.display='flex'; document.body.style.paddingBottom='90px';
+  if(!nx){bar.innerHTML='<div><b>All stops done for today</b></div>';return;}
+  bar.innerHTML=`<div><b>Next: ${esc(nx.dataset.name)}</b><span>${esc(nx.dataset.t)}</span></div><a target='_blank' rel='noopener' href='${navUrl(nx.dataset.q)}'>Navigate</a>`;
+}
+function refresh(){
+  DAYS.forEach(function(d){
+    var a=arts[d.id]; var all=a.querySelectorAll('ol.tl>li[data-key]').length; var n=a.querySelectorAll('ol.tl>li.done').length;
+    a.querySelector('.prog').textContent=n+' of '+all+' stops done';
+  });
+  updateNext();
+}
+
+function csvText(){
+  var rows=[['Name','Search','Day','Time','Notes']];
+  STAYS.forEach(function(s){rows.push([s.name,s.q,s.dates,'','Hotel']);});
+  DAYS.forEach(function(d){d.stops.forEach(function(s){
+    if(!s.t||/^(Check out|Hotel breakfast|Breakfast|Leave )/i.test(s.name))return;
+    rows.push([s.name,s.q,d.dow+' '+d.n+' Dec',s.t,s.note]);
+    (s.more||[]).forEach(function(m){rows.push([m.name,m.q,d.dow+' '+d.n+' Dec',s.t,'Also on this stop']);});
+  });});
+  return rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"';}).join(',');}).join('\r\n');
+}
+
+var days2go='';
+if(!todayId){
+  var p=ymd.split('-').map(Number);
+  var diff=Math.ceil((Date.UTC(2026,11,24)-Date.UTC(p[0],p[1]-1,p[2]))/864e5);
+  days2go=diff>0?diff+' days to go until you land in Kuala Lumpur.':'Trip dates have passed.';
+} else {days2go='Today is a trip day. The Next stop bar is pinned at the bottom of the screen.';}
+
+var tb=document.createElement('div'); tb.className='tools';
+tb.innerHTML=`<b>${days2go}</b><p><b>Transport on each stop:</b> 🚇 LRT or MRT, 🚝 Monorail, 🚆 KTM or KLIA Ekspres, 🚕 Grab only, 🚶 walking distance to the nearest station. A tilde means a rounded estimate, so tap Navigate for the exact route.</p><div class=bar><button class='btn pri' id=tJump type=button>Jump to today</button><button class=btn id=tShare type=button>Share</button><button class=btn id=tCopy type=button>Copy places for Google My Maps</button><button class=btn id=tReset type=button>Reset ticks</button></div><p><b>Save on your phone:</b> open this page, then use your browser menu and choose Add to Home Screen. Your ticks are saved on that device.</p><p><b>All places inside Google Maps:</b> tap Copy places for Google My Maps and paste into a new Google Sheet, then open mymaps.google.com, create a map and import that sheet. Choose the Search column to place the pins and Name for titles. The map then shows in the Google Maps app under Saved, then Maps.</p><p id=tMsg></p>`;
+document.querySelector('.hero .note').insertAdjacentElement('beforebegin',tb);
+function msg(t){document.getElementById('tMsg').textContent=t;}
+document.getElementById('tJump').addEventListener('click',function(){
+  var t=todayId?arts[todayId]:arts.d24; t.scrollIntoView({behavior:'smooth'});
+  if(!todayId)msg('Not a trip day yet, so this goes to Day 1.');
+});
+document.getElementById('tShare').addEventListener('click',function(){
+  var url=location.href;
+  if(navigator.share){navigator.share({title:'Malaysia December 2026',url:url}).catch(function(){});}
+  else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){msg('Link copied.');},function(){msg('Copy the link from your browser bar.');});}
+  else msg('Copy the link from your browser bar.');
+});
+document.getElementById('tCopy').addEventListener('click',function(){
+  if(navigator.clipboard){navigator.clipboard.writeText(csvText()).then(function(){msg('Copied. Paste into cell A1 of a new Google Sheet, then import that sheet into My Maps.');},function(){msg('Copy is blocked here.');});}
+  else msg('Copy is blocked here.');
+});
+document.getElementById('tReset').addEventListener('click',function(){
+  done={}; saveDone();
+  document.querySelectorAll('li.done').forEach(function(l){l.classList.remove('done');});
+  document.querySelectorAll('.pin.dn').forEach(function(b){b.textContent='Mark done';b.setAttribute('aria-pressed','false');});
+  refresh(); msg('Ticks cleared.');
+});
+refresh();
+if(todayId){setTimeout(function(){arts[todayId].scrollIntoView({behavior:'smooth'});},400);}
+})();
+</script>
+
+<script>
+(function(){
+var T=Date.parse('2026-12-24T16:15:00+08:00'), E=Date.parse('2026-12-31T11:05:00+08:00');
+var tb=document.querySelector('.tools'); if(!tb)return;
+var old=tb.querySelector('b'); if(!old)return;
+var st=document.createElement('style');
+st.textContent=`#cdbox{text-align:center}.cdl{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}.cdr{display:flex;gap:8px;justify-content:center}.cdc{flex:1;max-width:96px;background:var(--accent);color:#fff;border-radius:8px;padding:8px 4px;border-bottom:3px solid #C9A227}.cdc b{display:block;font-family:var(--f-mono);font-size:clamp(24px,7vw,38px);font-weight:500;line-height:1.1;font-variant-numeric:tabular-nums}.cdc span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}.cdmsg{font-weight:700;font-size:18px}`;
+document.head.appendChild(st);
+var box=document.createElement('div'); box.id='cdbox'; old.replaceWith(box);
+function pad(n){return n<10?'0'+n:''+n;}
+function cell(v,l){return `<div class=cdc><b>${v}</b><span>${l}</span></div>`;}
+function tick(){
+  var now=Date.now(), d=T-now;
+  if(d<=0){box.innerHTML='<div class=cdmsg>'+(now<E?'You are in Malaysia. Enjoy the trip!':'Trip complete. Welcome home!')+'</div>';return;}
+  var s=Math.floor(d/1000), dd=Math.floor(s/86400), h=Math.floor(s%86400/3600), m=Math.floor(s%3600/60), ss=s%60;
+  box.innerHTML='<div class=cdl>Landing in Kuala Lumpur in</div><div class=cdr>'+cell(dd,'days')+cell(pad(h),'hours')+cell(pad(m),'min')+cell(pad(ss),'sec')+'</div>';
+}
+tick(); setInterval(tick,1000);
+})();
+(function(){
+var I={
+ tower:`<path d='M10 58V26l8-10V6m0 10l8 10v32M38 58V26l8-10V6m0 10l8 10v32M26 34h12M26 42h12'/>`,
+ tall:`<path d='M24 58V20l8-14 8 14v38M24 34h16M24 46h16'/>`,
+ steps:`<path d='M8 58V30a24 24 0 0 1 48 0v28M16 58l4-6h24l4 6M22 52l3-6h14l3 6M28 46l2-5h4l2 5'/>`,
+ clock:`<path d='M24 58V20h16v38M28 20v-6h8v6M32 14V6M10 58V38h10v20M44 58V38h10v20M10 38q5-8 10 0M44 38q5-8 10 0'/><circle cx='32' cy='30' r='4'/>`,
+ mountain:`<path d='M2 56l20-32 12 18 8-10 20 24z'/><path d='M44 12a6 6 0 0 1 12 0M40 12h18'/>`,
+ cablecar:`<path d='M4 54l20-26 12 14 10-12 14 24zM6 10l52 10M32 15v8'/><rect x='25' y='23' width='14' height='10' rx='2'/>`,
+ bowl:`<path d='M8 32c0 14 10 24 24 24s24-10 24-24zM22 8l14 22M30 6l14 24'/>`,
+ gate:`<path d='M6 58V26h14v-8h24v8h14v32M24 58V38a8 8 0 0 1 16 0v20'/>`,
+ hibiscus:`<circle cx='32' cy='16' r='11'/><circle cx='48' cy='28' r='11'/><circle cx='42' cy='46' r='11'/><circle cx='22' cy='46' r='11'/><circle cx='16' cy='28' r='11'/><path d='M32 32l10-20M32 32l8 14'/>`,
+ pagoda:`<path d='M32 4v8M12 20h40l-6-8H18zM16 36h32l-6-8H22zM10 52h44l-8-8H18zM14 52v8M50 52v8'/>`,
+ bag:`<path d='M12 22h40l4 36H8zM22 22v-4a10 10 0 0 1 20 0v4'/>`,
+ bird:`<ellipse cx='28' cy='36' rx='18' ry='12'/><circle cx='48' cy='26' r='7'/><path d='M55 26l7 3-7 2M10 32L2 24M12 40L2 44M28 48v10M22 48l-4 10'/>`,
+ ripples:`<path d='M4 22q7-6 14 0t14 0 14 0 14 0M4 34q7-6 14 0t14 0 14 0 14 0M4 46q7-6 14 0t14 0 14 0 14 0'/>`,
+ lantern:`<path d='M32 4v6M24 10h16M24 48h16M28 48v10M36 48v10'/><ellipse cx='32' cy='30' rx='16' ry='18'/>`,
+ snow:`<path d='M32 4v56M8 18l48 28M8 46l48-28M26 8l6 6 6-6M26 56l6-6 6 6'/>`,
+ ferris:`<circle cx='32' cy='28' r='22'/><circle cx='32' cy='28' r='3'/><path d='M32 6v44M10 28h44M16 12l32 32M16 44l32-32M20 60l12-32 12 32'/>`,
+ rays:`<circle cx='32' cy='32' r='12'/><path d='M32 4v8M32 52v8M4 32h8M52 32h8M12 12l6 6M46 46l6 6M12 52l6-6M46 18l6-6'/>`,
+ slide:`<path d='M8 10v48M8 14h14l22 36h14M8 58h48'/>`,
+ shops:`<path d='M4 58V26h18v32M22 58V18h20v40M42 58V28h18v30M8 34h10M8 44h10M26 26h12M26 36h12M26 46h12M46 36h10M46 46h10'/>`,
+ fish:`<path d='M6 32c10-16 26-16 38 0-12 16-28 16-38 0zM44 32l14-12v24z'/><circle cx='18' cy='29' r='2'/>`,
+ plane:`<path d='M8 34l48-6-8 8 8 6-12-2-8 12-4-12-24-6z'/>`,
+ pot:`<path d='M10 28h44l-4 24a8 8 0 0 1-8 6H22a8 8 0 0 1-8-6zM6 28h52M20 18c0-6 6-6 6-12M34 18c0-6 6-6 6-12'/>`
+};
+function svg(k){return `<svg viewBox='0 0 64 64' fill='none' stroke='currentColor' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'>${I[k]}</svg>`;}
+var HD={d24:'tower',d25:'steps',d26:'clock',d27:'mountain',d28:'cablecar',d29:'bowl',d30:'gate',d31:'hibiscus'};
+Object.keys(HD).forEach(function(id){var h=document.querySelector('#'+id+'>header'); if(h)h.insertAdjacentHTML('beforeend','<span class=wm>'+svg(HD[id])+'</span>');});
+var SM=[[/^KLCC Park/,'tower'],[/^Jalan Alor/,'bowl'],[/^Batu Caves/,'steps'],[/^Hing Kee/,'bowl'],[/^Thean Hou/,'pagoda'],[/^Pavilion/,'bag'],[/^Bukit Bintang: KKV/,'bag'],[/^KL Bird Park/,'bird'],[/^Masjid Jamek/,'ripples'],[/^River of Life/,'ripples'],[/^Bangunan Sultan/,'clock'],[/^Central Market/,'lantern'],[/^Petaling Street/,'lantern'],[/^Nam Heong/,'bowl'],[/^Ninso/,'bag'],[/^Chin Swee/,'pagoda'],[/^First World Plaza/,'snow'],[/^Genting SkyWorlds/,'ferris'],[/^Genting Skytropolis/,'ferris'],[/^Your booked skyway/,'cablecar'],[/^Immersify/,'rays'],[/^Wong Mei Kee/,'bowl'],[/^Berjaya Times Square/,'slide'],[/^Changkat/,'shops'],[/^Lai Foong/,'bowl'],[/^Option A/,'gate'],[/^Option B/,'fish'],[/^EPL Cafe/,'pot'],[/^SuperPark/,'slide'],[/^TRX City Park/,'tall'],[/^KLIA$/,'plane'],[/^Kuala Lumpur International Airport/,'plane']];
+document.querySelectorAll('.day .stop').forEach(function(st){var h=st.querySelector('h4'); var n=h?h.textContent:''; for(var i=0;i<SM.length;i++){if(SM[i][0].test(n)){st.insertAdjacentHTML('afterbegin','<span class=swm>'+svg(SM[i][1])+'</span>');break;}}});
+})();
+</script>
+<style id="s3d2">
+/* ===== tiger lane, hologram, itinerary clock ===== */
+
+
+/* itinerary clock */
+.tcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 16px;display:grid;gap:8px}
+.tcard .trow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tcard .trow b{font-size:15px}
+.tcard #tval{font:500 24px var(--f-mono);color:var(--accent)}
+.tcard input[type=range]{width:100%;accent-color:var(--accent)}
+.tcard #tinfo{font-size:14px;color:var(--muted)}
+.tcard .hint{font-size:12.5px;color:var(--muted)}
+.day.active{box-shadow:0 0 0 2px #C9A227,0 16px 40px rgba(30,42,42,.2)}
+.day .stop{cursor:pointer}
+li.tpast .stop{opacity:.5}
+li.tnow .stop{background:linear-gradient(90deg,rgba(201,162,39,.2),transparent 85%);border-radius:8px;box-shadow:inset 3px 0 0 var(--dd);padding-left:8px}
+li.tnow .tm{color:var(--dd);font-weight:700}
+li.tnow .rail::after{transform:scale(1.35)}
+
+/* hologram */
+#holo{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;justify-content:center;padding:0 10px calc(10px + env(safe-area-inset-bottom,0px));pointer-events:none}
+#holo.on{display:flex}
+#holo .hbox{pointer-events:auto;position:relative;max-width:480px;width:100%;display:grid;grid-template-columns:128px 1fr;gap:12px;align-items:center;padding:12px 14px;border-radius:16px;color:#D8F6FF;background:linear-gradient(160deg,rgba(5,30,38,.92),rgba(8,44,52,.88));border:1px solid rgba(110,231,255,.55);box-shadow:0 0 30px rgba(80,220,255,.35),inset 0 0 34px rgba(80,220,255,.12);backdrop-filter:blur(8px);overflow:hidden;animation:holoin .6s cubic-bezier(.2,.9,.2,1)}
+#holo .hbox::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(110,231,255,.07) 0 1px,transparent 1px 4px);pointer-events:none;animation:scan 6s linear infinite}
+@keyframes scan{to{background-position:0 80px}}
+@keyframes holoin{from{opacity:0;transform:translateY(40px) scale(.9);filter:brightness(2.2) blur(3px)}to{opacity:1;transform:none;filter:none}}
+#holo .hx{position:absolute;right:8px;top:6px;z-index:3;background:none;border:1px solid rgba(110,231,255,.5);color:#BDF3FF;border-radius:50%;width:28px;height:28px;font-size:16px;cursor:pointer}
+#holo .hstage{position:relative;width:128px;height:128px;perspective:520px}
+#holo .hbeam{position:absolute;left:14%;right:14%;bottom:14px;top:2px;background:linear-gradient(180deg,rgba(110,231,255,0),rgba(110,231,255,.28));clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)}
+#holo .hring{position:absolute;left:6%;right:6%;bottom:6px;height:22px;border-radius:50%;border:2px solid rgba(110,231,255,.85);box-shadow:0 0 14px rgba(110,231,255,.7),inset 0 0 12px rgba(110,231,255,.4);animation:ringp 2.2s ease-in-out infinite}
+@keyframes ringp{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.08);opacity:.55}}
+#holo .hicon{position:absolute;left:24px;top:8px;width:80px;height:84px;transform-style:preserve-3d;animation:hspin 8s linear infinite}
+@keyframes hspin{to{transform:rotateY(360deg)}}
+#holo .hl{position:absolute;inset:0;color:#7FEBFF;filter:drop-shadow(0 0 6px #6EE7FF);animation:holof 3s steps(1) infinite}
+#holo .hl svg{width:100%;height:100%;display:block}
+#holo .hl:nth-child(1){transform:translateZ(-14px);opacity:.55}
+#holo .hl:nth-child(2){transform:translateZ(0)}
+#holo .hl:nth-child(3){transform:translateZ(14px);opacity:.55}
+#holo .hk{font:500 10px var(--f-mono);letter-spacing:.18em;color:#7FEBFF}
+#holo h4{margin:2px 28px 2px 0;font:700 17px var(--f-body);color:#fff}
+#holo .hm{font:500 13px var(--f-mono);color:#FFE29A}
+#holo p{margin:6px 0 0;font-size:13px;line-height:1.4;color:#BFE8F2;max-height:5.6em;overflow:auto}
+#holo .hlinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+#holo .hlinks a{font-size:12.5px;font-weight:600;color:#06222A;background:#7FEBFF;border-radius:999px;padding:4px 11px;text-decoration:none}
+@media (prefers-reduced-motion:reduce){#holo .hicon,#holo .hbox::after,#holo .hring{animation:none!important}}
+</style>
+
+<script>
+(function(){
+  if(!document.getElementById('days-sec'))return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $=function(i){return document.getElementById(i);};
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+  function minutes(t){var m=/^(\d{1,2}):(\d{2})/.exec(t||''); return m?(+m[1])*60+(+m[2]):null;}
+  function hhmm(m){var h=Math.floor(m/60),mm=m%60;return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm;}
+  function allLis(id){return Array.prototype.slice.call(document.querySelectorAll('#'+id+' ol.tl>li[data-key]'));}
+  function dayColor(id){var a=document.getElementById(id);return a?(getComputedStyle(a).getPropertyValue('--dd').trim()||'#0F6B5B'):'#0F6B5B';}
+  if(!document.querySelector('.day ol.tl>li[data-key]'))return;
+
+  var activeDay=null, activeLi=null;
+  function focus(li,source){
+    var day=li.closest('.day'); if(!day)return; var id=day.id;
+    if(id!==activeDay){ activeDay=id; document.querySelectorAll('.day').forEach(function(d){d.classList.toggle('active',d.id===id);}); applyTime(); }
+    if(window.__vac) window.__vac.impress(li);
+  }
+  window.__focusStop=focus;
+  /* ---------- itinerary clock ---------- */
+  var head=document.querySelector('#days-sec .sec-h');
+  head.insertAdjacentHTML('afterend',"<div class='tcard' id='tcard'><div class='trow'><b>Itinerary clock</b><span id='tval'>10:00</span><button class='btn' id='tNow' type='button'>Live now</button></div><input type='range' id='trange' min='360' max='1380' step='5' value='600' aria-label='Time of day'><div id='tinfo'></div><div class='hint'>Tap any stop to jump the clock to its time, and project it as a hologram.</div></div>");
+  var T=600, live=false;
+  function klNow(){
+    try{var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kuala_Lumpur',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),h=0,m=0;p.forEach(function(x){if(x.type==='hour')h=+x.value%24;if(x.type==='minute')m=+x.value;});return h*60+m;}catch(e){return 600;}
+  }
+  function setT(m){T=Math.min(1380,Math.max(360,m)); $('trange').value=T; $('tval').textContent=hhmm(T);}
+  function applyTime(){
+    document.querySelectorAll('li.tpast,li.tnow').forEach(function(l){l.classList.remove('tpast','tnow');});
+    var info=$('tinfo'); if(!activeDay){info.textContent='Scroll or tap a day to start.';return;}
+    var lis=allLis(activeDay), now=null, next=null;
+    lis.forEach(function(li){var m=minutes(li.dataset.t); if(m===null)return; if(m<=T)now=li; else if(!next)next=li;});
+    lis.forEach(function(li){var m=minutes(li.dataset.t); if(m===null)return; if(li===now)li.classList.add('tnow'); else if(m<T)li.classList.add('tpast');});
+    info.innerHTML=(now?'At '+hhmm(T)+': <b>'+esc(now.dataset.name)+'</b>':'Before the first stop of the day')+(next?' &middot; next at '+esc(next.dataset.t)+': '+esc(next.dataset.name):' &middot; last stop of the day');
+  }
+  $('trange').addEventListener('input',function(){
+    live=false; setT(+this.value); applyTime();
+    var n=document.querySelector('li.tnow'); if(n){ activeLi=n; focus(n,'time'); }
+  });
+  $('tNow').addEventListener('click',function(){
+    var ymd=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kuala_Lumpur'}), m=/^2026-12-(2[4-9]|3[01])$/.exec(ymd);
+    live=true; setT(klNow());
+    if(m){ var li=allLis('d'+(+m[1].slice(-2)))[0]; if(li){ activeLi=li; focus(li,'time'); } }
+    else { $('tinfo').textContent='Live mode follows Kuala Lumpur time and starts on 24 Dec. Showing the current KL time on '+(activeDay?'the selected day':'Day 1')+' as a preview.'; if(!activeDay){var f=allLis('d24')[0]; if(f){activeLi=f;focus(f,'time');}} applyTime(); }
+    var n=document.querySelector('li.tnow'); if(n){ activeLi=n; focus(n,'time'); }
+  });
+  setInterval(function(){ if(live){setT(klNow()); applyTime();} },30000);
+  applyTime();
+
+  /* ---------- hologram of the location ---------- */
+  var PIN="<svg viewBox='0 0 64 64' fill='none' stroke='currentColor' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60S12 38 12 26a20 20 0 0 1 40 0c0 12-20 34-20 34z'/><circle cx='32' cy='26' r='7'/></svg>";
+  var holo=document.createElement('div'); holo.id='holo'; holo.setAttribute('role','dialog'); holo.setAttribute('aria-label','Location hologram');
+  holo.innerHTML="<div class='hbox'><button class='hx' type='button' aria-label='Close hologram'>&times;</button><div class='hstage'><div class='hbeam'></div><div class='hring'></div><div class='hicon' id='hicon'></div></div><div><div class='hk'>HOLOGRAM &middot; LOCATION</div><h4 id='hname'></h4><div class='hm' id='hmeta'></div><p id='hnote'></p><div class='hlinks' id='hlinks'></div></div></div>";
+  document.body.appendChild(holo);
+  var holoLi=null;
+  function closeHolo(){holo.classList.remove('on');holoLi=null;}
+  holo.querySelector('.hx').addEventListener('click',closeHolo);
+  addEventListener('keydown',function(e){if(e.key==='Escape')closeHolo();});
+  function openHolo(li){
+    var sv=li.querySelector('.swm svg'), inner=sv?sv.outerHTML:PIN;
+    $('hicon').innerHTML="<div class='hl'>"+inner+"</div><div class='hl'>"+inner+"</div><div class='hl'>"+inner+"</div>";
+    $('hname').textContent=li.dataset.name; var dn=li.closest('.day').querySelector('.dnum'); var dsm=dn&&dn.querySelector('small'); $('hmeta').textContent=li.dataset.t+' · '+(dsm?dsm.textContent:'')+' '+(dn&&dn.lastChild?dn.lastChild.textContent:'');
+    var p=li.querySelector('.stop p'); $('hnote').textContent=p?p.textContent:'';
+    var links=''; var nav=li.querySelector('a.pin.go'); if(nav)links+="<a href='"+nav.href+"' target='_blank' rel='noopener'>Navigate</a>";
+    li.querySelectorAll('.pins a.pin').forEach(function(a){ if(/Transit from previous/.test(a.textContent)) links+="<a href='"+a.href+"' target='_blank' rel='noopener'>Transit</a>"; });
+    $('hlinks').innerHTML=links;
+    holo.classList.remove('on'); void holo.offsetWidth; holo.classList.add('on'); holoLi=li;
+  }
+
+  /* tap a stop: clock and hologram follow */
+  document.addEventListener('click',function(e){
+    var st=e.target.closest&&e.target.closest('.day .stop'); if(!st||e.target.closest('a,button'))return;
+    var li=st.closest('li[data-key]'); if(!li)return;
+    if(holoLi===li){closeHolo();return;}
+    activeLi=li; focus(li,'click');
+    var m=minutes(li.dataset.t); if(m!==null){live=false; setT(m); applyTime();}
+    openHolo(li);
+  });
+  /* tapping a day pill or strip tile selects that day */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('nav a[href^="#d"],.strip a[href^="#d"]'); if(!a)return;
+    var id=a.getAttribute('href').slice(1), f=allLis(id)[0]; if(f){ activeLi=f; focus(f,'pill'); }
+  });
+})();
+</script>
+
+
+
+<style id="retro">
+/* ===== Jet-age retro: seen through an airline window ===== */
+:root:root:root{color-scheme:light;
+  --bg:#F3E6C8;--surface:#FFF9EA;--ink:#2A1D14;--muted:#6E5A47;--line:#DCC9A3;
+  --accent:#C94F18;--accent-ink:#FFF;--signal:#E8AE2D;
+  --s1:#1C7C7D;--s2:#D2551A;--s3:#2F5D8A;
+  --f-display:"Righteous","Futura","Trebuchet MS",system-ui,sans-serif}
+body,body.x{background-color:#F3E6C8!important;background-image:radial-gradient(rgba(139,94,52,.13) 1.2px,transparent 1.4px)!important;background-size:18px 18px!important;color:var(--ink)}
+body::before{background:#2A1D14!important}
+/* per-day colours: a retro airline livery */
+#d24{--dd:#C94F18!important}#d25{--dd:#1C7C7D!important}#d26{--dd:#B33A2A!important}#d27{--dd:#5F8233!important}
+#d28{--dd:#B97C0A!important}#d29{--dd:#2F5D8A!important}#d30{--dd:#84446F!important}#d31{--dd:#C94F18!important}
+nav a[href="#d24"],.strip a.s0[href="#d31"]{background:#C94F18!important;color:#fff!important}
+nav a[href="#d25"]{background:#1C7C7D!important;color:#fff!important}nav a[href="#d26"]{background:#B33A2A!important;color:#fff!important}
+nav a[href="#d27"]{background:#5F8233!important;color:#fff!important}nav a[href="#d28"]{background:#B97C0A!important;color:#fff!important}
+nav a[href="#d29"]{background:#2F5D8A!important;color:#fff!important}nav a[href="#d30"]{background:#84446F!important;color:#fff!important}
+nav a[href="#d31"]{background:#C94F18!important;color:#fff!important}
+nav a.d{border:2px solid #F3E6C8!important;font-family:var(--f-mono)}
+nav{background:#2A1D14!important;border-bottom:0!important;box-shadow:0 3px 0 #E8AE2D,0 6px 0 #C94F18,0 9px 0 #1C7C7D}
+nav a:not(.d){background:transparent!important;color:#F3E6C8!important;border-color:rgba(243,230,200,.4)!important}
+.strip a.s1{background:#1C7C7D}.strip a.s2{background:#C94F18}.strip a.s3{background:#2F5D8A}.strip a.s0{background:#2A1D14}
+.legend i.s1{background:#1C7C7D}.legend i.s2{background:#C94F18}.legend i.s3{background:#2F5D8A}
+/* cabin wall + window */
+.hero{text-align:center;position:relative}
+.hero .kicker{font:600 12px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:400 clamp(40px,12.5vw,66px)/.98 var(--f-display);letter-spacing:.01em;color:#C94F18;text-shadow:3px 3px 0 #E8AE2D;margin:10px 0 6px}
+.hero h1 span{display:block;color:#1C7C7D;text-shadow:3px 3px 0 #F3E6C8}
+.cab{position:relative;width:min(74vw,290px);aspect-ratio:3/4;margin:20px auto 26px}
+.cab::before{content:'';position:absolute;inset:-26px -34px;border-radius:48px;background:linear-gradient(90deg,#E8D7B2,#EFE0BE 50%,#E8D7B2);box-shadow:inset 0 0 0 3px #D7C49B,0 10px 0 -6px rgba(0,0,0,.08);z-index:-1}
+.bez{position:absolute;inset:0;border-radius:42% / 30%;background:linear-gradient(150deg,#FFF6DD,#E3CFA3);box-shadow:inset 0 0 0 6px #FAEDCB,inset 0 0 0 11px #D2BC8D,0 16px 26px rgba(70,40,10,.35)}
+.pane{position:absolute;inset:7.5%;border-radius:38% / 27%;overflow:hidden;background:linear-gradient(180deg,#1C6D7A 0%,#3E93A0 28%,#F2B36A 66%,#F8D58E 80%);box-shadow:inset 0 0 0 4px #A58F62,inset 0 10px 22px rgba(0,0,0,.4);isolation:isolate}
+.pane .sun{position:absolute;left:50%;bottom:20%;width:34%;aspect-ratio:1;margin-left:-17%;border-radius:50%;background:radial-gradient(circle,#FFF7D0 0 40%,#FFD05A 70%,rgba(255,170,60,0) 72%);box-shadow:0 0 50px 18px rgba(255,190,80,.55);animation:sunb 8s ease-in-out infinite}
+@keyframes sunb{50%{transform:translateY(-6px)}}
+.pane .cl{position:absolute;left:0;width:200%;height:30%;background-repeat:repeat-x;background-size:50% 100%;opacity:.9}
+.pane .c1{top:14%;animation:drift 38s linear infinite;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'%3E%3Cg fill='%23fff' fill-opacity='.55'%3E%3Cellipse cx='40' cy='30' rx='30' ry='8'/%3E%3Cellipse cx='62' cy='24' rx='18' ry='7'/%3E%3Cellipse cx='140' cy='40' rx='34' ry='7'/%3E%3Cellipse cx='160' cy='34' rx='18' ry='6'/%3E%3C/g%3E%3C/svg%3E")}
+.pane .c2{top:36%;animation:drift 22s linear infinite;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60'%3E%3Cg fill='%23fff' fill-opacity='.8'%3E%3Cellipse cx='90' cy='30' rx='40' ry='9'/%3E%3Cellipse cx='115' cy='22' rx='22' ry='8'/%3E%3Cellipse cx='25' cy='38' rx='24' ry='7'/%3E%3C/g%3E%3C/svg%3E")}
+@keyframes drift{to{transform:translateX(-50%)}}
+.pane .bank{position:absolute;left:-10%;right:-10%;bottom:-6%;height:34%;background:radial-gradient(60% 90% at 20% 100%,#fff 0 60%,transparent 61%),radial-gradient(50% 80% at 62% 100%,#FFF3DD 0 60%,transparent 61%),radial-gradient(45% 70% at 95% 100%,#fff 0 60%,transparent 61%);filter:drop-shadow(0 -4px 6px rgba(240,160,80,.4))}
+.pane .twr{position:absolute;left:14%;bottom:21%;width:26%;animation:twb 7s ease-in-out infinite}
+@keyframes twb{50%{transform:translateY(-3px)}}
+.pane .wing{position:absolute;right:-6%;bottom:-2%;width:86%;transform-origin:100% 100%;animation:wf 5s ease-in-out infinite}
+@keyframes wf{50%{transform:rotate(-1.2deg) translateY(-2px)}}
+.pane .lt{position:absolute;right:8%;bottom:19%;width:7px;height:7px;border-radius:50%;background:#ff3b2f;box-shadow:0 0 10px 4px rgba(255,60,40,.8);animation:blk 1.6s steps(1) infinite}
+@keyframes blk{50%{opacity:.1;box-shadow:none}}
+.shd{position:absolute;left:0;right:0;top:0;height:var(--h,0%);background:repeating-linear-gradient(180deg,#F6EAC9 0 9px,#E7D6AC 9px 11px);border-radius:0 0 18px 18px/0 0 14px 14px;box-shadow:0 6px 12px rgba(0,0,0,.35);transition:height .55s cubic-bezier(.3,.8,.3,1);touch-action:none;cursor:grab;z-index:3}
+.shd::after{content:'';position:absolute;left:50%;bottom:-1px;width:42%;height:15px;margin-left:-21%;border-radius:8px 8px 10px 10px;background:linear-gradient(#FBF2DA,#D9C79B);box-shadow:inset 0 -2px 0 rgba(0,0,0,.15)}
+.cab .hint{position:absolute;left:0;right:0;bottom:-24px;text-align:center;font:500 11px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.cab .scr{position:absolute;width:7px;height:7px;border-radius:50%;background:#C3AD7C;box-shadow:inset 1px 1px 1px rgba(0,0,0,.3)}
+/* facts as little tickets */
+.fact{position:relative;background:#FFF9EA!important;border:2px dashed #C9A56A!important;border-radius:14px!important;box-shadow:4px 4px 0 rgba(201,79,24,.18);text-align:left}
+.fact b{font-family:var(--f-mono)!important;letter-spacing:.14em;text-transform:uppercase;color:#C94F18!important}
+.strip a{border-radius:12px!important}
+/* headings and buttons */
+.sec-h h2,h2{font-family:var(--f-display)!important;font-weight:400!important;letter-spacing:.01em;color:#2A1D14}
+.sec-h{position:relative;padding-bottom:12px;margin-bottom:16px}
+.sec-h::after{content:'';position:absolute;left:0;right:0;bottom:0;height:12px;background:linear-gradient(180deg,#C94F18 0 4px,transparent 4px 6px,#E8AE2D 6px 9px,transparent 9px 10px,#1C7C7D 10px 12px);border-radius:3px;max-width:160px}
+.btn.pri,.btn{border-radius:999px!important}
+.btn.pri{background:#C94F18!important;border:2px solid #2A1D14!important;color:#fff!important;box-shadow:3px 3px 0 #2A1D14;font-weight:700}
+.btn.pri:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #2A1D14}
+.card,.stop{background:#FFF9EA!important}
+/* boarding-pass days */
+.day{background:#FFF9EA!important;border:2px solid #2A1D14!important;border-radius:18px!important;box-shadow:6px 6px 0 var(--dd);overflow:hidden;position:relative}
+.day>header{background:var(--dd)!important;border-bottom:0!important;padding:26px 96px 16px 16px!important;display:block!important}
+.day>header .wm{display:none!important}
+.day>header .bp{position:absolute;left:16px;top:8px;font:600 10px var(--f-mono);letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.day>header .dnum{display:inline-block;float:left;margin-right:12px;font-family:var(--f-display)!important;font-weight:400!important;line-height:.95}
+.day>header .dnum small{font-family:var(--f-mono)}
+.day>header h3{font-family:var(--f-display)!important;font-weight:400!important;letter-spacing:.01em}
+.mw{position:absolute;right:14px;top:50%;width:62px;height:80px;margin-top:-38px;border-radius:44% / 32%;background:linear-gradient(150deg,#FFF6DD,#E3CFA3);box-shadow:inset 0 0 0 3px #FAEDCB,inset 0 0 0 5px #C9B07F,0 3px 0 rgba(0,0,0,.25)}
+.mw .pn{position:absolute;inset:7px;border-radius:40% / 30%;overflow:hidden;background:var(--sky,linear-gradient(#4FA3C7,#BEE6F2));box-shadow:inset 0 4px 8px rgba(0,0,0,.35)}
+.mw .pn::before{content:'';position:absolute;left:-60%;width:200%;top:28%;height:18%;background:radial-gradient(ellipse at 20% 50%,rgba(255,255,255,.85) 0 30%,transparent 32%),radial-gradient(ellipse at 70% 50%,rgba(255,255,255,.7) 0 26%,transparent 28%);animation:mdrift 14s linear infinite}
+@keyframes mdrift{to{transform:translateX(50%)}}
+.mw svg{position:absolute;left:12%;right:12%;bottom:6%;width:76%;height:46%;fill:#fff;fill-opacity:.95}
+.mw .pl{animation:fly 9s ease-in-out infinite}
+@keyframes fly{0%,100%{transform:translateX(-4px)}50%{transform:translateX(6px) translateY(-2px)}}
+.dayact{position:relative;border-top:2px dashed rgba(42,29,20,.35);margin-top:0;padding-top:14px!important}
+.dayact::before,.dayact::after{content:'';position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:#F3E6C8;border:2px solid #2A1D14}
+.dayact::before{left:-12px;clip-path:inset(0 0 0 50%)}.dayact::after{right:-12px;clip-path:inset(0 50% 0 0)}
+.dayact .bc{margin-left:auto;width:74px;height:22px;opacity:.6;background:repeating-linear-gradient(90deg,#2A1D14 0 2px,transparent 2px 4px,#2A1D14 4px 5px,transparent 5px 8px,#2A1D14 8px 11px,transparent 11px 12px)}
+.stop{border-radius:12px!important}
+.tm{font-family:var(--f-mono)}
+.basepill{display:inline-block;margin-top:6px;border-radius:999px!important;background:rgba(255,255,255,.2)!important;border:1px solid rgba(255,255,255,.55)!important;color:#fff!important}
+#tcard{border:2px solid #2A1D14!important;border-radius:16px!important;box-shadow:4px 4px 0 #E8AE2D}
+footer{font-family:var(--f-mono)}
+@media (prefers-reduced-motion:reduce){.pane *,.mw *,.mw .pn::before{animation:none!important}.shd{transition:none}}
+</style>
+<script>
+(function(){
+  var hero=document.querySelector('header.hero'); if(!hero)return;
+  var h1=hero.querySelector('h1'); h1.innerHTML='Eight days<span>in Malaysia</span>';
+  /* a window in every day: boarding pass header */
+  var SKY={d24:'linear-gradient(#5B4B8A,#F08A4B 70%,#FFD08A)',d25:'linear-gradient(#3C97C7,#C4E8F3)',d26:'linear-gradient(#3C97C7,#C4E8F3)',d27:'linear-gradient(#5E8E95,#DCEBEA)',d28:'linear-gradient(#5E8E95,#DCEBEA)',d29:'linear-gradient(#3C97C7,#C4E8F3)',d30:'linear-gradient(#3C97C7,#C4E8F3)',d31:'linear-gradient(#E58BA0,#FFE2B8)'};
+  var ART={
+    plane:"<svg class='pl' viewBox='0 0 40 24'><path d='M2 12L16 10L26 2L30 2L24 10L36 11C39 11 39 13 36 13L24 14L30 22L26 22L16 14L2 12Z'/></svg>",
+    towers:"<svg viewBox='0 0 40 40'><rect x='6' y='10' width='10' height='30' rx='2'/><rect x='24' y='10' width='10' height='30' rx='2'/><rect x='16' y='22' width='8' height='3'/><path d='M9 10L11 1L13 10ZM27 10L29 1L31 10Z'/></svg>",
+    temple:"<svg viewBox='0 0 40 40'><path d='M4 40V22Q20 0 36 22V40H28V28H12V40Z'/></svg>",
+    bird:"<svg viewBox='0 0 40 30'><path d='M4 22Q10 4 20 14Q30 4 36 22Q28 14 20 22Q12 14 4 22Z'/></svg>",
+    mount:"<svg viewBox='0 0 40 30'><path d='M0 30L12 8L20 20L28 4L40 30Z'/></svg>"
+  };
+  var MAP={d24:'plane',d25:'temple',d26:'bird',d27:'mount',d28:'mount',d29:'towers',d30:'towers',d31:'plane'};
+  document.querySelectorAll('.day').forEach(function(d,i){
+    var hd=d.querySelector('header'); if(!hd)return;
+    var bp=document.createElement('span'); bp.className='bp'; bp.textContent='Boarding pass · leg '+(i+1)+' of 8'; hd.appendChild(bp);
+    var mw=document.createElement('span'); mw.className='mw'; mw.setAttribute('aria-hidden','true'); mw.style.setProperty('--sky',SKY[d.id]||''); mw.innerHTML="<span class='pn'>"+ART[MAP[d.id]||'plane']+"</span>"; hd.appendChild(mw);
+    var da=d.querySelector('.dayact'); if(da){ var bc=document.createElement('span'); bc.className='bc'; bc.setAttribute('aria-hidden','true'); da.appendChild(bc); }
+  });
+})();
+</script>
+
+<style id="drone">
+/* ===== mission control: mother drone + one scout per day ===== */
+.fleet{position:relative;margin:22px 0 26px;border-radius:20px;background:#15211F;color:#F3E6C8;border:2px solid #2A1D14;box-shadow:5px 5px 0 #E8AE2D;padding:18px 10px 18px;overflow:hidden;text-align:center}
+.fleet::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(155,246,200,.05) 0 1px,transparent 1px 4px),linear-gradient(rgba(155,246,200,.06) 1px,transparent 1px) 0 0/100% 34px,linear-gradient(90deg,rgba(155,246,200,.06) 1px,transparent 1px) 0 0/34px 100%;pointer-events:none}
+.fleet>*{position:relative}
+.fleet .k{font:600 11px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#8FD1C0}
+.fleet .tt{font:400 clamp(26px,8vw,34px)/1 var(--f-display);color:#F2C94C;margin:6px 0 4px;text-shadow:2px 2px 0 #0b1210}
+.fleet .sb{font-size:13px;color:#cfc3a6;max-width:30em;margin:0 auto}
+.fl-st{position:relative;margin-top:6px}
+.fl-tether{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.fl-tether line{stroke:#E8AE2D;stroke-width:1.4;stroke-dasharray:3 5;opacity:.65;animation:tdash 1.4s linear infinite}
+@keyframes tdash{to{stroke-dashoffset:-16}}
+.mother{width:min(66vw,230px);margin:4px auto 0;animation:mhov 4.5s ease-in-out infinite;filter:drop-shadow(0 12px 10px rgba(0,0,0,.5))}
+@keyframes mhov{50%{transform:translateY(-6px) rotate(-.6deg)}}
+.mother svg,.bb svg{display:block;width:100%;height:auto;overflow:visible}
+.rb{animation:rbl .09s steps(2) infinite}
+@keyframes rbl{0%{opacity:.25}100%{opacity:.6}}
+.led{animation:ledb 1.2s steps(1) infinite}
+@keyframes ledb{50%{opacity:.15}}
+.babies{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 4px;margin-top:34px}
+.bb{all:unset;box-sizing:border-box;cursor:pointer;display:grid;justify-items:center;gap:3px;padding:4px 0;-webkit-tap-highlight-color:transparent}
+.bb:focus-visible .dr{outline:2px solid #F2C94C;outline-offset:4px;border-radius:10px}
+.bb .dr{width:64px;animation:bhov 3.2s ease-in-out infinite;animation-delay:calc(var(--i)*-.45s);transition:transform .7s cubic-bezier(.3,0,.2,1),opacity .7s}
+@keyframes bhov{50%{transform:translateY(-5px)}}
+.bb b{font:400 20px var(--f-display);color:var(--c)}
+.bb small{font:600 10px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:#cfc3a6}
+.bb:hover .dr,.bb:focus-visible .dr{transform:translateY(-8px) scale(1.08)}
+.bb.lift .dr{animation:none;transform:translateY(-150px) scale(1.5);opacity:0}
+.bb.dock .dr{animation:dock .9s cubic-bezier(.2,.9,.3,1) both}
+@keyframes dock{from{transform:translateY(-120px) scale(1.4);opacity:0}to{transform:none;opacity:1}}
+.fleet .nt{margin-top:14px;font:500 11px var(--f-mono);color:#8FD1C0;letter-spacing:.06em}
+/* ===== the drone's-eye view ===== */
+.fpv{position:fixed;inset:0;z-index:300;background:linear-gradient(180deg,#050d14 0%,#0f2630 14%,#2f5a64 25%,#3d6d76 28%,#0f181c 29%);color:#CFF7E2;font-family:var(--f-mono);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.fpv[hidden]{display:none}
+.fpv .cam{position:absolute;left:-40%;right:-40%;top:-62%;bottom:0;transform-origin:50% 100%;will-change:transform}
+.fpv .fc{width:100%;height:100%;display:block}
+.fpv .hz{position:absolute;left:0;right:0;top:25%;height:14%;background:linear-gradient(180deg,rgba(61,109,118,.5),rgba(15,24,28,.0));pointer-events:none}
+.fpv .vg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,transparent 52%,rgba(0,0,0,.72) 100%);pointer-events:none}
+.fpv .sc{position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px);mix-blend-mode:overlay;pointer-events:none}
+.fpv .nz{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;opacity:0;pointer-events:none;mix-blend-mode:screen}
+.fpv .arm{position:absolute;width:30vmin;height:30vmin;pointer-events:none;opacity:.55;filter:blur(1.2px)}
+.fpv .arm.a1{left:-8vmin;bottom:-6vmin}.fpv .arm.a2{right:-8vmin;bottom:-6vmin;transform:scaleX(-1)}
+.fpv .arm svg{width:100%;height:100%}
+.hud{position:absolute;inset:0;pointer-events:none;padding:max(12px,env(safe-area-inset-top,0px)) 12px max(12px,env(safe-area-inset-bottom,0px))}
+.hud *{pointer-events:none}
+.hud .tp{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font-size:12px;letter-spacing:.08em;text-shadow:0 0 6px rgba(120,255,190,.6)}
+.hud .rec{color:#ff5a4d;animation:recb 1.4s steps(1) infinite}
+@keyframes recb{50%{opacity:.25}}
+.hud .tp b{font-weight:600;color:#fff}
+.hud .land{pointer-events:auto;font:600 12px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:8px 12px;border-radius:999px;border:1.5px solid #9BF6C8;background:rgba(5,15,12,.65);color:#9BF6C8;cursor:pointer}
+.hud .sig{display:inline-flex;gap:2px;align-items:flex-end;height:14px;margin-right:6px;vertical-align:middle}
+.hud .sig i{width:4px;background:#9BF6C8;border-radius:1px;opacity:.25}
+.hud .sig i.on{opacity:1}
+.hud .side{position:absolute;left:12px;top:42%;font-size:12px;line-height:1.7;letter-spacing:.06em;text-shadow:0 0 6px rgba(120,255,190,.6)}
+.hud .side b{color:#fff;font-weight:600}
+.hud .cmp{position:absolute;right:12px;top:42%;width:54px;height:54px;border-radius:50%;border:1.5px solid rgba(155,246,200,.7);display:grid;place-items:center;font-size:11px;color:#fff;background:rgba(5,15,12,.4)}
+.hud .cmp i{position:absolute;left:50%;top:3px;width:2px;height:12px;margin-left:-1px;background:#F2C94C;transform-origin:1px 24px}
+.hud .xh{position:absolute;left:50%;top:44%;width:46px;height:46px;margin:-23px 0 0 -23px;border:1.5px solid rgba(155,246,200,.7);border-radius:50%}
+.hud .xh::before,.hud .xh::after{content:'';position:absolute;background:rgba(155,246,200,.8)}
+.hud .xh::before{left:50%;top:-10px;bottom:-10px;width:1.5px;margin-left:-.75px;mask:linear-gradient(transparent 0 30%,#000 30% 70%,transparent 70%)}
+.hud .xh::after{top:50%;left:-10px;right:-10px;height:1.5px;margin-top:-.75px}
+.hud .br{position:absolute;width:26px;height:26px;border:2px solid rgba(155,246,200,.6)}
+.hud .br.b1{left:10px;top:54px;border-right:0;border-bottom:0}.hud .br.b2{right:10px;top:54px;border-left:0;border-bottom:0}
+.hud .msg{position:absolute;left:0;right:0;top:30%;text-align:center;font:600 14px var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#ff6b5e;text-shadow:0 0 8px rgba(255,80,60,.7);opacity:0}
+.hud .msg.on{opacity:1;animation:mb 1s steps(1) infinite}
+.hud .msg.ok{color:#9BF6C8;text-shadow:0 0 8px rgba(120,255,190,.7);animation:none}
+@keyframes mb{50%{opacity:.35}}
+.hud .bt{position:absolute;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom,0px))}
+.hud .chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none;pointer-events:auto}
+.hud .chips::-webkit-scrollbar{display:none}
+.hud .chips button{pointer-events:auto;flex:none;min-width:34px;height:34px;border-radius:10px;border:1.5px solid rgba(155,246,200,.6);background:rgba(5,15,12,.65);color:#9BF6C8;font:600 13px var(--f-mono);cursor:pointer}
+.hud .chips button.on{background:#F2C94C;border-color:#F2C94C;color:#10231F}
+.hud .scard{background:rgba(6,16,14,.82);border:1.5px solid rgba(155,246,200,.55);border-radius:14px;padding:12px 14px;backdrop-filter:blur(3px);box-shadow:0 0 18px rgba(80,255,170,.15)}
+.hud .scard .m{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8FD1C0}
+.hud .scard h4{margin:3px 0 4px;font:400 22px/1.1 var(--f-display);color:#fff;letter-spacing:.01em}
+.hud .scard p{margin:0;font:400 13px/1.45 var(--f-body);color:#CFE6DC;max-height:4.4em;overflow:hidden}
+.hud .row{display:flex;gap:8px;margin-top:10px;align-items:center}
+.hud .row button,.hud .row a{pointer-events:auto;font:600 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:9px 12px;border-radius:999px;border:1.5px solid #9BF6C8;background:transparent;color:#9BF6C8;cursor:pointer;text-decoration:none}
+.hud .row .go{background:#F2C94C;border-color:#F2C94C;color:#10231F}
+.hud .row .sp{flex:1}
+.fpv.boot .cam{filter:blur(3px) brightness(.7)}
+@media (prefers-reduced-motion:reduce){.fleet *,.hud .rec,.hud .msg.on{animation:none!important}}
+
+/* ===== space scene + satellite view ===== */
+.fleet{background:radial-gradient(130% 60% at 50% 100%,#0f3144 0%,#0a1822 42%,#060b12 100%);padding-bottom:0}
+.fleet::before{background:linear-gradient(rgba(155,246,200,.035) 1px,transparent 1px) 0 0/100% 34px,linear-gradient(90deg,rgba(155,246,200,.035) 1px,transparent 1px) 0 0/34px 100%}
+.fleet .stars{position:absolute!important;left:0;top:0;width:2px;height:2px;border-radius:50%;background:transparent;pointer-events:none;animation:twk 5s ease-in-out infinite}
+@keyframes twk{50%{opacity:.45}}
+.earth{position:relative;height:290px;margin:4px -10px 0;overflow:hidden}
+.earth canvas{position:absolute;display:block;opacity:0;transition:opacity 1.2s}
+.earth canvas.on{opacity:1}
+.eatm{position:absolute;border-radius:50%;pointer-events:none;box-shadow:0 0 34px 6px rgba(110,190,255,.38),inset 0 0 26px 4px rgba(130,205,255,.3);background:radial-gradient(circle at 50% 50%,rgba(8,30,52,.0) 60%,rgba(40,110,170,.0) 100%)}
+.earth .eatm{background:#0a2a45}
+.epin{position:absolute;transform:translate(-50%,-50%);pointer-events:none}
+.epin i{display:block;width:11px;height:11px;border-radius:50%;background:#F2C94C;box-shadow:0 0 0 3px rgba(242,201,76,.35),0 0 14px 4px rgba(242,201,76,.75);animation:epulse 1.9s ease-out infinite}
+@keyframes epulse{0%{box-shadow:0 0 0 0 rgba(242,201,76,.7),0 0 14px 4px rgba(242,201,76,.75)}100%{box-shadow:0 0 0 18px rgba(242,201,76,0),0 0 14px 4px rgba(242,201,76,.75)}}
+.epin b{position:absolute;left:17px;top:-4px;font:600 10px var(--f-mono);letter-spacing:.22em;color:#F2C94C;text-shadow:0 0 6px #000,0 0 3px #000;white-space:nowrap}
+.ecr{position:absolute;left:0;right:0;bottom:7px;text-align:center;font:500 9.5px var(--f-mono);letter-spacing:.05em;color:rgba(214,232,226,.75);text-shadow:0 0 4px #000}
+.fpv{background:linear-gradient(180deg,#050d14 0%,#0f2630 14%,#2f5a64 25%,#3d6d76 28%,#0f181c 29%)}
+.fpv .spc{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 115%,#0d3046 0%,#060e18 55%,#02050a 100%);overflow:hidden;z-index:1}
+.fpv .spc.off{display:none}
+.fpv .spc canvas#fstars{position:absolute;inset:0;width:100%;height:100%}
+.fpv .egw{position:absolute;inset:0;will-change:transform}
+.fpv .egw canvas{position:absolute;display:block}
+.fpv .egw .eatm{background:#0a2a45}
+.fpv .re{position:absolute;inset:0;opacity:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(ellipse at 50% 45%,transparent 32%,rgba(255,130,50,.55) 78%,rgba(255,70,25,.85) 100%)}
+.fpv .shipbig{position:absolute;left:50%;top:7%;width:min(82vw,330px);margin-left:calc(min(82vw,330px)/-2);will-change:transform;filter:drop-shadow(0 14px 14px rgba(0,0,0,.6))}
+.fpv .shipbig svg,.fpv .dro svg{display:block;width:100%;height:auto;overflow:visible}
+.fpv .shipbig .sl{transition:fill .15s}
+.fpv .shipbig .sl.rel{fill:#ff4b3b}
+.fpv .dro{position:absolute;left:50%;top:0;width:min(30vw,120px);margin-left:calc(min(30vw,120px)/-2);will-change:transform}
+.fpv .plume{position:absolute;left:50%;top:70%;width:46%;height:230%;margin-left:-23%;border-radius:50% 50% 50% 50%/10% 10% 90% 90%;background:linear-gradient(180deg,rgba(255,200,90,.9),rgba(255,110,40,.5) 40%,rgba(255,80,30,0));filter:blur(5px);opacity:0;transform-origin:50% 0}
+.fpv .cam{z-index:2;opacity:0;transition:none;overflow:hidden}
+.fpv .hz{top:0!important;height:38%!important;background:linear-gradient(180deg,rgba(47,90,100,0) 0%,rgba(47,90,100,0) 14%,rgba(55,100,110,1) 19.6%,rgba(61,109,118,.85) 28%,rgba(61,109,118,0) 100%)!important}
+.hud .xh{top:53%!important}
+#fmk{position:absolute;inset:0;z-index:50}
+.fpv .rt{z-index:40}
+.fpv .tmr{position:absolute;inset:0;transform-origin:50% 55%;will-change:transform}
+.fpv .tls{position:absolute;inset:0;overflow:visible}
+.fpv .lv{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;will-change:transform}
+.fpv .lv img{position:absolute;display:block;width:257px;height:257px;max-width:none;opacity:0;transition:opacity .35s;user-select:none;-webkit-user-drag:none}
+.fpv .lv img.ld{opacity:1}
+.fpv .rt{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.fpv .rt path{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.fpv .rt #frt1{stroke:rgba(0,0,0,.55);stroke-width:9}
+.fpv .rt #frt2{stroke:#FFC247;stroke-width:4;stroke-dasharray:14 11;animation:rdash 1s linear infinite}
+@keyframes rdash{to{stroke-dashoffset:-25}}
+.fpv .mk{position:absolute;left:0;top:0;width:0;height:0;will-change:transform}
+.fpv .mk .c{position:absolute;left:-15px;top:-15px;width:30px;height:30px;border-radius:50%;background:#F3E6C8;border:3px solid #10231F;color:#10231F;font:700 15px/24px var(--f-mono);text-align:center;box-shadow:0 0 0 6px rgba(255,255,255,.14),0 3px 8px rgba(0,0,0,.6)}
+.fpv .mk.cur .c{background:#F2C94C;box-shadow:0 0 0 9px rgba(242,201,76,.3),0 0 20px 4px rgba(242,201,76,.6);animation:mkp 1.2s ease-in-out infinite}
+@keyframes mkp{50%{transform:scale(1.18)}}
+.fpv .mk .l{position:absolute;left:0;top:19px;transform:translateX(-50%);white-space:nowrap;max-width:46vw;overflow:hidden;text-overflow:ellipsis;font:600 12px var(--f-mono);padding:3px 8px;border-radius:6px;background:rgba(8,16,14,.86);color:#d8efe5}
+.fpv .mk.cur .l{color:#F2C94C}
+.fpv .gb{position:absolute;left:0;right:0;height:46px;background:linear-gradient(180deg,transparent,rgba(255,255,255,.22),transparent);mix-blend-mode:overlay;opacity:0;pointer-events:none;z-index:6}
+.fpv .nz,.fpv .sc,.fpv .vg,.fpv .arm,.fpv .hz{z-index:5}
+.fpv .hud{z-index:7}
+.fpv.space .arm,.fpv.space .hz{opacity:0}
+.fpv.rel .bt{opacity:0;transform:translateY(24px);pointer-events:none}
+.fpv .bt{transition:opacity .6s,transform .6s}
+.fpv.rel .hud .side,.fpv.rel .hud .cmp,.fpv.rel .hud .xh{opacity:0}
+.hud .skip{pointer-events:auto;position:absolute;left:50%;bottom:max(22px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);font:600 12px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1.5px solid rgba(155,246,200,.7);background:rgba(5,15,12,.6);color:#9BF6C8;cursor:pointer;display:none}
+.fpv.rel .hud .skip{display:block}
+.hud .attr{position:absolute;left:12px;right:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;bottom:3px;font:500 9px var(--f-mono);letter-spacing:.04em;color:rgba(214,232,226,.6);display:none}
+.fpv:not(.rel) .hud .attr{display:block}
+.fpv:not(.rel) .hud .bt{bottom:max(18px,env(safe-area-inset-bottom,0px))}
+@media (prefers-reduced-motion:reduce){.fleet .stars,.fpv .rt #frt2,.fpv .mk.cur .c{animation:none!important}}
+
+.earth canvas#esat{opacity:1;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.esunfx{position:absolute;width:190px;height:190px;margin:-95px 0 0 -95px;border-radius:50%;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(circle,rgba(255,252,230,1) 0 5%,rgba(255,225,150,.6) 13%,rgba(255,170,70,.2) 36%,rgba(255,140,40,0) 66%)}
+.ecap{position:absolute;text-align:left;left:12px;top:6px;font:500 10px/1.55 var(--f-mono);letter-spacing:.04em;color:#cfe6dc;text-shadow:0 0 4px #000,0 0 2px #000;pointer-events:none}
+.ecap b{color:#F2C94C;font-weight:600}.ecap .dim{opacity:.65;font-size:9px}
+.hud .ggl{pointer-events:auto;margin-top:6px;font:600 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;border:1.5px solid rgba(155,246,200,.7);background:rgba(5,15,12,.65);color:#9BF6C8;cursor:pointer}
+.fpv.rel .hud .ggl{display:none}
+.fpv .gpan{position:absolute;inset:0;z-index:20;background:#0b1210;display:flex;flex-direction:column}
+.fpv .gpan[hidden]{display:none}
+.fpv .gh{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:max(10px,env(safe-area-inset-top,0px)) 12px 10px;font:600 12px var(--f-mono);color:#F2C94C}
+.fpv .gh b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fpv .gh button{flex:none;font:600 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:999px;border:1.5px solid #9BF6C8;background:transparent;color:#9BF6C8;cursor:pointer}
+.fpv .gpan iframe{flex:1;border:0;width:100%;background:#0b1210}
+.fpv .gf{padding:6px 12px max(8px,env(safe-area-inset-bottom,0px));font:500 10px var(--f-mono);color:#8FD1C0}
+
+</style>
+<script>(()=>{var C0=Math.PI,s=C0*2,g2=C0/180,Q2=180/C0,s2=1440,R2=398600.8,D0=6378.135,G0=60/Math.sqrt(D0*D0*D0/R2),S2=D0*G0/60,c2=1/G0,R0=.001082616,a1=-253881e-11,v1=-165597e-11,c0=a1/R0,l2=2/3;function o1(a,v){for(var n=[31,a%4===0?29:28,31,30,31,30,31,31,30,31,30,31],p=Math.floor(v),x=1,r=0;p>r+n[x-1]&&x<12;)r+=n[x-1],x+=1;var y=x,u=p-r,m=(v-p)*24,q=Math.floor(m);m=(m-q)*60;var g=Math.floor(m),M=(m-g)*60;return{mon:y,day:u,hr:q,minute:g,sec:M}}function I2(a,v,n,p,x,r){var y=arguments.length>6&&arguments[6]!==void 0?arguments[6]:0;return 367*a-Math.floor(7*(a+Math.floor((v+9)/12))*.25)+Math.floor(275*v/9)+n+17210135e-1+((y/6e4+r/60+x)/60+p)/24}function F2(a,v,n,p,x,r,y){if(a instanceof Date){var u=a;return I2(u.getUTCFullYear(),u.getUTCMonth()+1,u.getUTCDate(),u.getUTCHours(),u.getUTCMinutes(),u.getUTCSeconds(),u.getUTCMilliseconds())}return I2(a,v,n,p,x,r,y)}function k2(a,v){var n=a.e3,p=a.ee2,x=a.peo,r=a.pgho,y=a.pho,u=a.pinco,m=a.plo,q=a.se2,g=a.se3,M=a.sgh2,V=a.sgh3,F=a.sgh4,N=a.sh2,i0=a.sh3,W=a.si2,L=a.si3,R=a.sl2,P=a.sl3,H=a.sl4,I=a.t,h=a.xgh2,b=a.xgh3,_=a.xgh4,E=a.xh2,c=a.xh3,D=a.xi2,e=a.xi3,n0=a.xl2,X=a.xl3,a0=a.xl4,f=a.zmol,d0=a.zmos,$=v.init,Y=v.opsmode,m0=v.ep,v0=v.inclp,l=v.nodep,q0=v.argpp,x0=v.mp,d,i,J,T,G,Z,t0,o0,f0,w,S,Q,A,j,C,t,z,B,K,U,O,z0=119459e-10,g0=.01675,w0=.00015835218,u0=.0549;O=d0+z0*I,$==="y"&&(O=d0),U=O+2*g0*Math.sin(O),z=Math.sin(U),w=.5*z*z-.25,S=-.5*z*Math.cos(U);var j0=q*w+g*S,A0=W*w+L*S,p0=R*w+P*S+H*z,l0=M*w+V*S+F*z,M0=N*w+i0*S;O=f+w0*I,$==="y"&&(O=f),U=O+2*u0*Math.sin(O),z=Math.sin(U),w=.5*z*z-.25,S=-.5*z*Math.cos(U);var U0=p*w+n*S,F0=D*w+e*S,r0=n0*w+X*S+a0*z,e0=h*w+b*S+_*z,J0=E*w+c*S;return Q=j0+U0,C=A0+F0,t=p0+r0,A=l0+e0,j=M0+J0,$==="n"&&(Q-=x,C-=u,t-=m,A-=r,j-=y,v0+=C,m0+=Q,T=Math.sin(v0),J=Math.cos(v0),v0>=.2?(j/=T,A-=J*j,q0+=A,l+=j,x0+=t):(Z=Math.sin(l),G=Math.cos(l),d=T*Z,i=T*G,t0=j*G+C*J*Z,o0=-j*Z+C*J*G,d+=t0,i+=o0,l%=s,l<0&&Y==="a"&&(l+=s),B=x0+q0+J*l,f0=t+A-C*l*T,B+=f0,K=l,l=Math.atan2(d,i),l<0&&Y==="a"&&(l+=s),Math.abs(K-l)>C0&&(l<K?l+=s:l-=s),x0+=t,q0=B-x0-J*l)),{ep:m0,inclp:v0,nodep:l,argpp:q0,mp:x0}}function r1(a){var v=a.epoch,n=a.ep,p=a.argpp,x=a.tc,r=a.inclp,y=a.nodep,u=a.np,m,q,g,M,V,F,N,i0,W,L,R,P,H,I,h,b,_,E,c,D,e,n0,X,a0,f,d0,$,Y,m0,v0,l,q0,x0,d,i,J,T,G,Z,t0,o0,f0,w,S,Q,A,j,C,t,z,B,K,U,O,z0,g0,w0,u0,j0,A0,p0,l0,M0,U0=.01675,F0=.0549,r0=29864797e-13,e0=47968065e-14,J0=.39785416,I0=.91744867,y0=.1945905,$0=-.98088458,P0=u,V0=n,_0=Math.sin(y),Z0=Math.cos(y),T0=Math.sin(p),L0=Math.cos(p),O0=Math.sin(r),W0=Math.cos(r),o=V0*V0,H0=1-o,k0=Math.sqrt(H0),K0=0,k=0,a2=0,n2=0,d2=0,B0=v+18261.5+x/1440,X0=(4.523602-.00092422029*B0)%s,b0=Math.sin(X0),Y0=Math.cos(X0),v2=.91375164-.03568096*Y0,o2=Math.sqrt(1-v2*v2),E0=.089683511*b0/o2,S0=Math.sqrt(1-E0*E0),h0=5.8351514+.001944368*B0,N0=.39785416*b0/o2,z2=S0*Y0+.91744867*E0*b0;N0=Math.atan2(N0,z2),N0+=h0-X0;var p2=Math.cos(N0),M2=Math.sin(N0);D=y0,e=$0,a0=I0,f=J0,n0=Z0,X=_0,R=r0;for(var e2=1/P0,h2=0;h2<2;)h2+=1,m=D*n0+e*a0*X,g=-e*n0+D*a0*X,N=-D*X+e*a0*n0,i0=e*f,W=e*X+D*a0*n0,L=D*f,q=W0*N+O0*i0,M=W0*W+O0*L,V=-O0*N+W0*i0,F=-O0*W+W0*L,P=m*L0+q*T0,H=g*L0+M*T0,I=-m*T0+q*L0,h=-g*T0+M*L0,b=V*T0,_=F*T0,E=V*L0,c=F*L0,p0=12*P*P-3*I*I,l0=24*P*H-6*I*h,M0=12*H*H-3*h*h,K=3*(m*m+q*q)+p0*o,U=6*(m*g+q*M)+l0*o,O=3*(g*g+M*M)+M0*o,z0=-6*m*V+o*(-24*P*E-6*I*b),g0=-6*(m*F+g*V)+o*(-24*(H*E+P*c)+-6*(I*_+h*b)),w0=-6*g*F+o*(-24*H*c-6*h*_),u0=6*q*V+o*(24*P*b-6*I*E),j0=6*(M*V+q*F)+o*(24*(H*b+P*_)-6*(h*E+I*c)),A0=6*M*F+o*(24*H*_-6*h*c),K=K+K+H0*p0,U=U+U+H0*l0,O=O+O+H0*M0,j=R*e2,A=-.5*j/k0,C=j*k0,Q=-15*V0*C,t=P*I+H*h,z=H*I+P*h,B=H*h-P*I,h2===1&&(d0=Q,$=A,Y=j,m0=C,v0=t,l=z,q0=B,x0=K,d=U,i=O,J=z0,T=g0,G=w0,Z=u0,t0=j0,o0=A0,f0=p0,w=l0,S=M0,D=p2,e=M2,a0=v2,f=o2,n0=S0*Z0+E0*_0,X=_0*S0-Z0*E0,R=e0);var i2=(4.7199672+(.2299715*B0-h0))%s,y2=(6.2565837+.017201977*B0)%s,u2=2*d0*l,Q0=2*d0*q0,s0=2*$*T,b2=2*$*(G-J),q2=-2*Y*d,w2=-2*Y*(i-x0),t2=-2*Y*(-21-9*o)*U0,r2=2*m0*w,T2=2*m0*(S-f0),j2=-18*m0*U0,m2=-2*$*t0,f2=-2*$*(o0-Z),x2=2*Q*z,A2=2*Q*B,E2=2*A*g0,J2=2*A*(w0-z0),V2=-2*j*U,W2=-2*j*(O-K),X2=-2*j*(-21-9*o)*F0,$2=2*C*l0,B2=2*C*(M0-p0),G2=-18*C*F0,K2=-2*A*j0,N2=-2*A*(A0-u0);return{snodm:_0,cnodm:Z0,sinim:O0,cosim:W0,sinomm:T0,cosomm:L0,day:B0,e3:A2,ee2:x2,em:V0,emsq:o,gam:h0,peo:K0,pgho:n2,pho:d2,pinco:k,plo:a2,rtemsq:k0,se2:u2,se3:Q0,sgh2:r2,sgh3:T2,sgh4:j2,sh2:m2,sh3:f2,si2:s0,si3:b2,sl2:q2,sl3:w2,sl4:t2,s1:Q,s2:A,s3:j,s4:C,s5:t,s6:z,s7:B,ss1:d0,ss2:$,ss3:Y,ss4:m0,ss5:v0,ss6:l,ss7:q0,sz1:x0,sz2:d,sz3:i,sz11:J,sz12:T,sz13:G,sz21:Z,sz22:t0,sz23:o0,sz31:f0,sz32:w,sz33:S,xgh2:$2,xgh3:B2,xgh4:G2,xh2:K2,xh3:N2,xi2:E2,xi3:J2,xl2:V2,xl3:W2,xl4:X2,nm:P0,z1:K,z2:U,z3:O,z11:z0,z12:g0,z13:w0,z21:u0,z22:j0,z23:A0,z31:p0,z32:l0,z33:M0,zmol:i2,zmos:y2}}function n1(a){var v=a.cosim,n=a.argpo,p=a.s1,x=a.s2,r=a.s3,y=a.s4,u=a.s5,m=a.sinim,q=a.ss1,g=a.ss2,M=a.ss3,V=a.ss4,F=a.ss5,N=a.sz1,i0=a.sz3,W=a.sz11,L=a.sz13,R=a.sz21,P=a.sz23,H=a.sz31,I=a.sz33,h=a.t,b=a.tc,_=a.gsto,E=a.mo,c=a.mdot,D=a.no,e=a.nodeo,n0=a.nodedot,X=a.xpidot,a0=a.z1,f=a.z3,d0=a.z11,$=a.z13,Y=a.z21,m0=a.z23,v0=a.z31,l=a.z33,q0=a.ecco,x0=a.eccsq,d=a.emsq,i=a.em,J=a.argpm,T=a.inclm,G=a.mm,Z=a.nm,t0=a.nodem,o0=a.irez,f0=a.atime,w=a.d2201,S=a.d2211,Q=a.d3210,A=a.d3222,j=a.d4410,C=a.d4422,t=a.d5220,z=a.d5232,B=a.d5421,K=a.d5433,U=a.dedt,O=a.didt,z0=a.dmdt,g0=a.dnodt,w0=a.domdt,u0=a.del1,j0=a.del2,A0=a.del3,p0=a.xfact,l0=a.xlamo,M0=a.xli,U0=a.xni,F0,r0,e0,J0,I0,y0,$0,P0,V0,_0,Z0,T0,L0,O0,W0,o,H0,k0,K0,k,a2,n2,d2,B0,X0,b0,Y0,v2,o2,E0,S0,h0,N0=17891679e-13,z2=21460748e-13,p2=22123015e-14,M2=17891679e-13,e2=73636953e-16,h2=21765803e-16,i2=.0043752690880113,y2=37393792e-14,u2=11428639e-14,Q0=.00015835218,s0=119459e-10;o0=0,Z<.0052359877&&Z>.0034906585&&(o0=1),Z>=.00826&&Z<=.00924&&i>=.5&&(o0=2);var b2=q*s0*F,q2=g*s0*(W+L),w2=-s0*M*(N+i0-14-6*d),t2=V*s0*(H+I-6),r2=-s0*g*(R+P);(T<.052359877||T>C0-.052359877)&&(r2=0),m!==0&&(r2/=m);var T2=t2-v*r2;U=b2+p*Q0*u,O=q2+x*Q0*(d0+$),z0=w2-Q0*r*(a0+f-14-6*d);var j2=y*Q0*(v0+l-6),m2=-Q0*x*(Y+m0);(T<.052359877||T>C0-.052359877)&&(m2=0),w0=T2+j2,g0=r2,m!==0&&(w0-=v/m*m2,g0+=m2/m);var f2=0,x2=(_+b*i2)%s;if(i+=U*h,T+=O*h,J+=w0*h,t0+=g0*h,G+=z0*h,o0!==0){if(E0=Math.pow(Z/G0,l2),o0===2){S0=v*v;var A2=i;i=q0;var E2=d;d=x0,h0=i*d,O0=-.306-(i-.64)*.44,i<=.65?(W0=3.616-13.247*i+16.29*d,H0=-19.302+117.39*i-228.419*d+156.591*h0,k0=-18.9068+109.7927*i-214.6334*d+146.5816*h0,K0=-41.122+242.694*i-471.094*d+313.953*h0,k=-146.407+841.88*i-1629.014*d+1083.435*h0,a2=-532.114+3017.977*i-5740.032*d+3708.276*h0):(W0=-72.099+331.819*i-508.738*d+266.724*h0,H0=-346.844+1582.851*i-2415.925*d+1246.113*h0,k0=-342.585+1554.908*i-2366.899*d+1215.972*h0,K0=-1052.797+4758.686*i-7193.992*d+3651.957*h0,k=-3581.69+16178.11*i-24462.77*d+12422.52*h0,i>.715?a2=-5149.66+29936.92*i-54087.36*d+31324.56*h0:a2=1464.74-4664.75*i+3763.64*d),i<.7?(B0=-919.2277+4988.61*i-9064.77*d+5542.21*h0,n2=-822.71072+4568.6173*i-8491.4146*d+5337.524*h0,d2=-853.666+4690.25*i-8624.77*d+5341.4*h0):(B0=-37995.78+161616.52*i-229838.2*d+109377.94*h0,n2=-51752.104+218913.95*i-309468.16*d+146349.42*h0,d2=-40023.88+170470.89*i-242699.48*d+115605.82*h0),X0=m*m,F0=.75*(1+2*v+S0),r0=1.5*X0,J0=1.875*m*(1-2*v-3*S0),I0=-1.875*m*(1+2*v-3*S0),$0=35*X0*F0,P0=39.375*X0*X0,V0=9.84375*m*(X0*(1-2*v-5*S0)+.33333333*(-2+4*v+6*S0)),_0=m*(4.92187512*X0*(-2-4*v+10*S0)+6.56250012*(1+2*v-3*S0)),Z0=29.53125*m*(2-8*v+S0*(-12+8*v+10*S0)),T0=29.53125*m*(-2-8*v+S0*(12+8*v-10*S0)),v2=Z*Z,o2=E0*E0,Y0=3*v2*o2,b0=Y0*M2,w=b0*F0*O0,S=b0*r0*W0,Y0*=E0,b0=Y0*y2,Q=b0*J0*H0,A=b0*I0*k0,Y0*=E0,b0=2*Y0*e2,j=b0*$0*K0,C=b0*P0*k,Y0*=E0,b0=Y0*u2,t=b0*V0*a2,z=b0*_0*d2,b0=2*Y0*h2,B=b0*Z0*n2,K=b0*T0*B0,l0=(E+e+e-(x2+x2))%s,p0=c+z0+2*(n0+g0-i2)-D,i=A2,d=E2}o0===1&&(L0=1+d*(-2.5+.8125*d),H0=1+2*d,o=1+d*(-6+6.60937*d),F0=.75*(1+v)*(1+v),e0=.9375*m*m*(1+3*v)-.75*(1+v),y0=1+v,y0*=1.875*y0*y0,u0=3*Z*Z*E0*E0,j0=2*u0*F0*L0*N0,A0=3*u0*y0*o*p2*E0,u0=u0*e0*H0*z2*E0,l0=(E+e+n-x2)%s,p0=c+X+z0+w0+g0-(D+i2)),M0=l0,U0=D,f0=0,Z=D+f2}return{em:i,argpm:J,inclm:T,mm:G,nm:Z,nodem:t0,irez:o0,atime:f0,d2201:w,d2211:S,d3210:Q,d3222:A,d4410:j,d4422:C,d5220:t,d5232:z,d5421:B,d5433:K,dedt:U,didt:O,dmdt:z0,dndt:f2,dnodt:g0,domdt:w0,del1:u0,del2:j0,del3:A0,xfact:p0,xlamo:l0,xli:M0,xni:U0}}function U2(a){var v=(a-2451545)/36525,n=-62e-7*v*v*v+.093104*v*v+(876600*3600+8640184812866e-6)*v+67310.54841;return n=n*g2/240%s,n<0&&(n+=s),n}function L2(){return(arguments.length<=0?void 0:arguments[0])instanceof Date||arguments.length>1?U2(F2.apply(void 0,arguments)):U2.apply(void 0,arguments)}function d1(a){var v=a.ecco,n=a.epoch,p=a.inclo,x=a.opsmode,r=a.no,y=v*v,u=1-y,m=Math.sqrt(u),q=Math.cos(p),g=q*q,M=Math.pow(G0/r,l2),V=.75*R0*(3*g-1)/(m*u),F=V/(M*M),N=M*(1-F*F-F*(1/3+134*F*F/81));F=V/(N*N),r/=1+F;var i0=Math.pow(G0/r,l2),W=Math.sin(p),L=i0*u,R=1-5*g,P=-R-g-g,H=1/i0,I=L*L,h=i0*(1-v),b="n",_;if(x==="a"){var E=n-7305,c=Math.floor(E+1e-8),D=E-c,e=.017202791694070362,n0=1.7321343856509375,X=5075514194322695e-30,a0=e+s;_=(n0+e*c+a0*D+E*E*X)%s,_<0&&(_+=s)}else _=L2(n+24332815e-1);return{no:r,method:b,ainv:H,ao:i0,con41:P,con42:R,cosio:q,cosio2:g,eccsq:y,omeosq:u,posq:I,rp:h,rteosq:m,sinio:W,gsto:_}}function h1(a){var v=a.irez,n=a.d2201,p=a.d2211,x=a.d3210,r=a.d3222,y=a.d4410,u=a.d4422,m=a.d5220,q=a.d5232,g=a.d5421,M=a.d5433,V=a.dedt,F=a.del1,N=a.del2,i0=a.del3,W=a.didt,L=a.dmdt,R=a.dnodt,P=a.domdt,H=a.argpo,I=a.argpdot,h=a.t,b=a.tc,_=a.gsto,E=a.xfact,c=a.xlamo,D=a.no,e=a.atime,n0=a.em,X=a.argpm,a0=a.inclm,f=a.xli,d0=a.mm,$=a.xni,Y=a.nodem,m0=a.nm,v0=.13130908,l=2.8843198,q0=.37448087,x0=5.7686396,d=.95240898,i=1.8014998,J=1.050833,T=4.4108898,G=.0043752690880113,Z=720,t0=-720,o0=259200,f0,w,S,Q,A,j,C,t,z=0,B=0,K=(_+b*G)%s;if(n0+=V*h,a0+=W*h,X+=P*h,Y+=R*h,d0+=L*h,v!==0){(e===0||h*e<=0||Math.abs(h)<Math.abs(e))&&(e=0,$=D,f=c),h>0?f0=Z:f0=t0;for(var U=381;U===381;)v!==2?(C=F*Math.sin(f-v0)+N*Math.sin(2*(f-l))+i0*Math.sin(3*(f-q0)),A=$+E,j=F*Math.cos(f-v0)+2*N*Math.cos(2*(f-l))+3*i0*Math.cos(3*(f-q0)),j*=A):(t=H+I*e,S=t+t,w=f+f,C=n*Math.sin(S+f-x0)+p*Math.sin(f-x0)+x*Math.sin(t+f-d)+r*Math.sin(-t+f-d)+y*Math.sin(S+w-i)+u*Math.sin(w-i)+m*Math.sin(t+f-J)+q*Math.sin(-t+f-J)+g*Math.sin(t+w-T)+M*Math.sin(-t+w-T),A=$+E,j=n*Math.cos(S+f-x0)+p*Math.cos(f-x0)+x*Math.cos(t+f-d)+r*Math.cos(-t+f-d)+m*Math.cos(t+f-J)+q*Math.cos(-t+f-J)+2*(y*Math.cos(S+w-i)+u*Math.cos(w-i)+g*Math.cos(t+w-T)+M*Math.cos(-t+w-T)),j*=A),Math.abs(h-e)>=Z?U=381:(B=h-e,U=0),U===381&&(f+=A*f0+C*o0,$+=C*f0+j*o0,e+=f0);m0=$+C*B+j*B*B*.5,Q=f+A*B+C*B*B*.5,v!==1?(d0=Q-2*Y+2*K,z=m0-D):(d0=Q-Y-X+K,z=m0-D),m0=D+z}return{atime:e,em:n0,argpm:X,inclm:a0,xli:f,mm:d0,xni:$,nodem:Y,dndt:z,nm:m0}}function D2(a,v){var n,p,x,r,y,u,m,q,g,M,V,F,N,i0,W,L,R,P,H,I,h,b,_,E,c,D,e,n0=15e-13;a.t=v,a.error=0;var X=a.mo+a.mdot*a.t,a0=a.argpo+a.argpdot*a.t,f=a.nodeo+a.nodedot*a.t;g=a0,h=X;var d0=a.t*a.t;if(_=f+a.nodecf*d0,R=1-a.cc1*a.t,P=a.bstar*a.cc4*a.t,H=a.t2cof*d0,a.isimp!==1){m=a.omgcof*a.t;var $=1+a.eta*Math.cos(X);u=a.xmcof*($*$*$-a.delmo),L=m+u,h=X+L,g=a0-L,F=d0*a.t,N=F*a.t,R=R-a.d2*d0-a.d3*F-a.d4*N,P+=a.bstar*a.cc5*(Math.sin(h)-a.sinmao),H=H+a.t3cof*F+N*(a.t4cof+a.t*a.t5cof)}b=a.no;var Y=a.ecco;if(I=a.inclo,a.method==="d"){i0=a.t;var m0={irez:a.irez,d2201:a.d2201,d2211:a.d2211,d3210:a.d3210,d3222:a.d3222,d4410:a.d4410,d4422:a.d4422,d5220:a.d5220,d5232:a.d5232,d5421:a.d5421,d5433:a.d5433,dedt:a.dedt,del1:a.del1,del2:a.del2,del3:a.del3,didt:a.didt,dmdt:a.dmdt,dnodt:a.dnodt,domdt:a.domdt,argpo:a.argpo,argpdot:a.argpdot,t:a.t,tc:i0,gsto:a.gsto,xfact:a.xfact,xlamo:a.xlamo,no:a.no,atime:a.atime,em:Y,argpm:g,inclm:I,xli:a.xli,mm:h,xni:a.xni,nodem:_,nm:b},v0=h1(m0);Y=v0.em,g=v0.argpm,I=v0.inclm,h=v0.mm,_=v0.nodem,b=v0.nm}if(b<=0)return a.error=2,[!1,!1];var l=Math.pow(G0/b,l2)*R*R;if(b=G0/Math.pow(l,1.5),Y-=P,Y>=1||Y<-.001)return a.error=1,[!1,!1];Y<1e-6&&(Y=1e-6),h+=a.no*H,c=h+g+_,_%=s,g%=s,c%=s,h=(c-g-_)%s;var q0=Math.sin(I),x0=Math.cos(I),d=Y;if(E=I,M=g,e=_,D=h,r=q0,x=x0,a.method==="d"){var i={inclo:a.inclo,init:"n",ep:d,inclp:E,nodep:e,argpp:M,mp:D,opsmode:a.operationmode},J=k2(a,i);if(d=J.ep,e=J.nodep,M=J.argpp,D=J.mp,E=J.inclp,E<0&&(E=-E,e+=C0,M-=C0),d<0||d>1)return a.error=3,[!1,!1]}a.method==="d"&&(r=Math.sin(E),x=Math.cos(E),a.aycof=-.5*c0*r,Math.abs(x+1)>15e-13?a.xlcof=-.25*c0*r*(3+5*x)/(1+x):a.xlcof=-.25*c0*r*(3+5*x)/n0);var T=d*Math.cos(M);L=1/(l*(1-d*d));var G=d*Math.sin(M)+L*a.aycof,Z=D+M+e+L*a.xlcof*T,t0=(Z-e)%s;q=t0,W=9999.9;for(var o0=1;Math.abs(W)>=1e-12&&o0<=10;)p=Math.sin(q),n=Math.cos(q),W=1-n*T-p*G,W=(t0-G*n+T*p-q)/W,Math.abs(W)>=.95&&(W>0?W=.95:W=-.95),q+=W,o0+=1;var f0=T*n+G*p,w=T*p-G*n,S=T*T+G*G,Q=l*(1-S);if(Q<0)return a.error=4,[!1,!1];var A=l*(1-f0),j=Math.sqrt(l)*w/A,C=Math.sqrt(Q)/A,t=Math.sqrt(1-S);L=w/(1+t);var z=l/A*(p-G-T*L),B=l/A*(n-T+G*L);V=Math.atan2(z,B);var K=(B+B)*z,U=1-2*z*z;L=1/Q;var O=.5*R0*L,z0=O*L;a.method==="d"&&(y=x*x,a.con41=3*y-1,a.x1mth2=1-y,a.x7thm1=7*y-1);var g0=A*(1-1.5*z0*t*a.con41)+.5*O*a.x1mth2*U;if(g0<1)return a.error=6,{position:!1,velocity:!1};V-=.25*z0*a.x7thm1*K;var w0=e+1.5*z0*x*K,u0=E+1.5*z0*x*r*U,j0=j-b*O*a.x1mth2*K/G0,A0=C+b*O*(a.x1mth2*U+1.5*a.con41)/G0,p0=Math.sin(V),l0=Math.cos(V),M0=Math.sin(w0),U0=Math.cos(w0),F0=Math.sin(u0),r0=Math.cos(u0),e0=-M0*r0,J0=U0*r0,I0=e0*p0+U0*l0,y0=J0*p0+M0*l0,$0=F0*p0,P0=e0*l0-U0*p0,V0=J0*l0-M0*p0,_0=F0*l0,Z0={x:g0*I0*D0,y:g0*y0*D0,z:g0*$0*D0},T0={x:(j0*I0+A0*P0)*S2,y:(j0*y0+A0*V0)*S2,z:(j0*$0+A0*_0)*S2};return{position:Z0,velocity:T0}}function i1(a,v){var n=v.opsmode,p=v.satn,x=v.epoch,r=v.xbstar,y=v.xecco,u=v.xargpo,m=v.xinclo,q=v.xmo,g=v.xno,M=v.xnodeo,V,F,N,i0,W,L,R,P,H,I,h,b,_,E,c,D,e,n0,X,a0,f,d0,$,Y,m0,v0,l,q0,x0,d,i,J,T,G,Z,t0,o0,f0,w,S,Q,A,j,C,t,z,B,K,U,O,z0,g0,w0,u0,j0,A0,p0=15e-13;a.isimp=0,a.method="n",a.aycof=0,a.con41=0,a.cc1=0,a.cc4=0,a.cc5=0,a.d2=0,a.d3=0,a.d4=0,a.delmo=0,a.eta=0,a.argpdot=0,a.omgcof=0,a.sinmao=0,a.t=0,a.t2cof=0,a.t3cof=0,a.t4cof=0,a.t5cof=0,a.x1mth2=0,a.x7thm1=0,a.mdot=0,a.nodedot=0,a.xlcof=0,a.xmcof=0,a.nodecf=0,a.irez=0,a.d2201=0,a.d2211=0,a.d3210=0,a.d3222=0,a.d4410=0,a.d4422=0,a.d5220=0,a.d5232=0,a.d5421=0,a.d5433=0,a.dedt=0,a.del1=0,a.del2=0,a.del3=0,a.didt=0,a.dmdt=0,a.dnodt=0,a.domdt=0,a.e3=0,a.ee2=0,a.peo=0,a.pgho=0,a.pho=0,a.pinco=0,a.plo=0,a.se2=0,a.se3=0,a.sgh2=0,a.sgh3=0,a.sgh4=0,a.sh2=0,a.sh3=0,a.si2=0,a.si3=0,a.sl2=0,a.sl3=0,a.sl4=0,a.gsto=0,a.xfact=0,a.xgh2=0,a.xgh3=0,a.xgh4=0,a.xh2=0,a.xh3=0,a.xi2=0,a.xi3=0,a.xl2=0,a.xl3=0,a.xl4=0,a.xlamo=0,a.zmol=0,a.zmos=0,a.atime=0,a.xli=0,a.xni=0,a.bstar=r,a.ecco=y,a.argpo=u,a.inclo=m,a.mo=q,a.no=g,a.nodeo=M,a.operationmode=n;var l0=78/D0+1,M0=42/D0,U0=M0*M0*M0*M0;a.init="y",a.t=0;var F0={satn:p,ecco:a.ecco,epoch:x,inclo:a.inclo,no:a.no,method:a.method,opsmode:a.operationmode},r0=d1(F0),e0=r0.ao,J0=r0.con42,I0=r0.cosio,y0=r0.cosio2,$0=r0.eccsq,P0=r0.omeosq,V0=r0.posq,_0=r0.rp,Z0=r0.rteosq,T0=r0.sinio;if(a.no=r0.no,a.con41=r0.con41,a.gsto=r0.gsto,a.a=Math.pow(a.no*c2,-2/3),a.alta=a.a*(1+a.ecco)-1,a.altp=a.a*(1-a.ecco)-1,a.error=0,P0>=0||a.no>=0){if(a.isimp=0,_0<220/D0+1&&(a.isimp=1),l=l0,f=U0,n0=(_0-1)*D0,n0<156){l=n0-78,n0<98&&(l=20);var L0=(120-l)/D0;f=L0*L0*L0*L0,l=l/D0+1}X=1/V0,z=1/(e0-l),a.eta=e0*a.ecco*z,b=a.eta*a.eta,h=a.ecco*a.eta,a0=Math.abs(1-b),L=f*Math.pow(z,4),R=L/Math.pow(a0,3.5),i0=R*a.no*(e0*(1+1.5*b+h*(4+b))+.375*R0*z/a0*a.con41*(8+3*b*(8+b))),a.cc1=a.bstar*i0,W=0,a.ecco>1e-4&&(W=-2*L*z*c0*a.no*T0/a.ecco),a.x1mth2=1-y0,a.cc4=2*a.no*R*e0*P0*(a.eta*(2+.5*b)+a.ecco*(.5+2*b)-R0*z/(e0*a0)*(-3*a.con41*(1-2*h+b*(1.5-.5*h))+.75*a.x1mth2*(2*b-h*(1+b))*Math.cos(2*a.argpo))),a.cc5=2*R*e0*P0*(1+2.75*(b+h)+h*b),P=y0*y0,j=1.5*R0*X*a.no,C=.5*j*R0*X,t=-.46875*v1*X*X*a.no,a.mdot=a.no+.5*j*Z0*a.con41+.0625*C*Z0*(13-78*y0+137*P),a.argpdot=-.5*j*J0+.0625*C*(7-114*y0+395*P)+t*(3-36*y0+49*P),K=-j*I0,a.nodedot=K+(.5*C*(4-19*y0)+2*t*(3-7*y0))*I0,B=a.argpdot+a.nodedot,a.omgcof=a.bstar*W*Math.cos(a.argpo),a.xmcof=0,a.ecco>1e-4&&(a.xmcof=-l2*L*a.bstar/h),a.nodecf=3.5*P0*K*a.cc1,a.t2cof=1.5*a.cc1,Math.abs(I0+1)>15e-13?a.xlcof=-.25*c0*T0*(3+5*I0)/(1+I0):a.xlcof=-.25*c0*T0*(3+5*I0)/p0,a.aycof=-.5*c0*T0;var O0=1+a.eta*Math.cos(a.mo);if(a.delmo=O0*O0*O0,a.sinmao=Math.sin(a.mo),a.x7thm1=7*y0-1,2*C0/a.no>=225){a.method="d",a.isimp=1,Q=0,c=a.inclo;var W0={epoch:x,ep:a.ecco,argpp:a.argpo,tc:Q,inclp:a.inclo,nodep:a.nodeo,np:a.no,e3:a.e3,ee2:a.ee2,peo:a.peo,pgho:a.pgho,pho:a.pho,pinco:a.pinco,plo:a.plo,se2:a.se2,se3:a.se3,sgh2:a.sgh2,sgh3:a.sgh3,sgh4:a.sgh4,sh2:a.sh2,sh3:a.sh3,si2:a.si2,si3:a.si3,sl2:a.sl2,sl3:a.sl3,sl4:a.sl4,xgh2:a.xgh2,xgh3:a.xgh3,xgh4:a.xgh4,xh2:a.xh2,xh3:a.xh3,xi2:a.xi2,xi3:a.xi3,xl2:a.xl2,xl3:a.xl3,xl4:a.xl4,zmol:a.zmol,zmos:a.zmos},o=r1(W0);a.e3=o.e3,a.ee2=o.ee2,a.peo=o.peo,a.pgho=o.pgho,a.pho=o.pho,a.pinco=o.pinco,a.plo=o.plo,a.se2=o.se2,a.se3=o.se3,a.sgh2=o.sgh2,a.sgh3=o.sgh3,a.sgh4=o.sgh4,a.sh2=o.sh2,a.sh3=o.sh3,a.si2=o.si2,a.si3=o.si3,a.sl2=o.sl2,a.sl3=o.sl3,a.sl4=o.sl4,F=o.sinim,V=o.cosim,H=o.em,I=o.emsq,d0=o.s1,$=o.s2,Y=o.s3,m0=o.s4,v0=o.s5,q0=o.ss1,x0=o.ss2,d=o.ss3,i=o.ss4,J=o.ss5,T=o.sz1,G=o.sz3,Z=o.sz11,t0=o.sz13,o0=o.sz21,f0=o.sz23,w=o.sz31,S=o.sz33,a.xgh2=o.xgh2,a.xgh3=o.xgh3,a.xgh4=o.xgh4,a.xh2=o.xh2,a.xh3=o.xh3,a.xi2=o.xi2,a.xi3=o.xi3,a.xl2=o.xl2,a.xl3=o.xl3,a.xl4=o.xl4,a.zmol=o.zmol,a.zmos=o.zmos,e=o.nm,U=o.z1,O=o.z3,z0=o.z11,g0=o.z13,w0=o.z21,u0=o.z23,j0=o.z31,A0=o.z33;var H0={inclo:c,init:a.init,ep:a.ecco,inclp:a.inclo,nodep:a.nodeo,argpp:a.argpo,mp:a.mo,opsmode:a.operationmode},k0=k2(a,H0);a.ecco=k0.ep,a.inclo=k0.inclp,a.nodeo=k0.nodep,a.argpo=k0.argpp,a.mo=k0.mp,_=0,E=0,D=0;var K0={cosim:V,emsq:I,argpo:a.argpo,s1:d0,s2:$,s3:Y,s4:m0,s5:v0,sinim:F,ss1:q0,ss2:x0,ss3:d,ss4:i,ss5:J,sz1:T,sz3:G,sz11:Z,sz13:t0,sz21:o0,sz23:f0,sz31:w,sz33:S,t:a.t,tc:Q,gsto:a.gsto,mo:a.mo,mdot:a.mdot,no:a.no,nodeo:a.nodeo,nodedot:a.nodedot,xpidot:B,z1:U,z3:O,z11:z0,z13:g0,z21:w0,z23:u0,z31:j0,z33:A0,ecco:a.ecco,eccsq:$0,em:H,argpm:_,inclm:c,mm:D,nm:e,nodem:E,irez:a.irez,atime:a.atime,d2201:a.d2201,d2211:a.d2211,d3210:a.d3210,d3222:a.d3222,d4410:a.d4410,d4422:a.d4422,d5220:a.d5220,d5232:a.d5232,d5421:a.d5421,d5433:a.d5433,dedt:a.dedt,didt:a.didt,dmdt:a.dmdt,dnodt:a.dnodt,domdt:a.domdt,del1:a.del1,del2:a.del2,del3:a.del3,xfact:a.xfact,xlamo:a.xlamo,xli:a.xli,xni:a.xni},k=n1(K0);a.irez=k.irez,a.atime=k.atime,a.d2201=k.d2201,a.d2211=k.d2211,a.d3210=k.d3210,a.d3222=k.d3222,a.d4410=k.d4410,a.d4422=k.d4422,a.d5220=k.d5220,a.d5232=k.d5232,a.d5421=k.d5421,a.d5433=k.d5433,a.dedt=k.dedt,a.didt=k.didt,a.dmdt=k.dmdt,a.dnodt=k.dnodt,a.domdt=k.domdt,a.del1=k.del1,a.del2=k.del2,a.del3=k.del3,a.xfact=k.xfact,a.xlamo=k.xlamo,a.xli=k.xli,a.xni=k.xni}a.isimp!==1&&(N=a.cc1*a.cc1,a.d2=4*e0*z*N,A=a.d2*z*a.cc1/3,a.d3=(17*e0+l)*A,a.d4=.5*A*e0*z*(221*e0+31*l)*a.cc1,a.t3cof=a.d2+2*N,a.t4cof=.25*(3*a.d3+a.cc1*(12*a.d2+10*N)),a.t5cof=.2*(3*a.d4+12*a.cc1*a.d3+6*a.d2*a.d2+15*N*(2*a.d2+N)))}D2(a,0),a.init="n"}function P2(a,v){var n="i",p=1440/(2*C0),x=0,r={};r.error=0,r.satnum=a.substring(2,7),r.epochyr=parseInt(a.substring(18,20),10),r.epochdays=parseFloat(a.substring(20,32)),r.ndot=parseFloat(a.substring(33,43)),r.nddot=parseFloat(".".concat(parseInt(a.substring(44,50),10),"E").concat(a.substring(50,52))),r.bstar=parseFloat("".concat(a.substring(53,54),".").concat(parseInt(a.substring(54,59),10),"E").concat(a.substring(59,61))),r.inclo=parseFloat(v.substring(8,16)),r.nodeo=parseFloat(v.substring(17,25)),r.ecco=parseFloat(".".concat(v.substring(26,33))),r.argpo=parseFloat(v.substring(34,42)),r.mo=parseFloat(v.substring(43,51)),r.no=parseFloat(v.substring(52,63)),r.no/=p,r.inclo*=g2,r.nodeo*=g2,r.argpo*=g2,r.mo*=g2,r.epochyr<57?x=r.epochyr+2e3:x=r.epochyr+1900;var y=o1(x,r.epochdays),u=y.mon,m=y.day,q=y.hr,g=y.minute,M=y.sec;return r.jdsatepoch=F2(x,u,m,q,g,M),i1(r,{opsmode:n,satn:r.satnum,epoch:r.jdsatepoch-24332815e-1,xbstar:r.bstar,xecco:r.ecco,xargpo:r.argpo,xinclo:r.inclo,xmo:r.mo,xno:r.no,xnodeo:r.nodeo}),r}function m1(a){return x1(a)||g1(a)||l1(a)||f1()}function x1(a){if(Array.isArray(a))return C2(a)}function g1(a){if(typeof Symbol<"u"&&a[Symbol.iterator]!=null||a["@@iterator"]!=null)return Array.from(a)}function l1(a,v){if(a){if(typeof a=="string")return C2(a,v);var n=Object.prototype.toString.call(a).slice(8,-1);if(n==="Object"&&a.constructor&&(n=a.constructor.name),n==="Map"||n==="Set")return Array.from(a);if(n==="Arguments"||/^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(n))return C2(a,v)}}function C2(a,v){(v==null||v>a.length)&&(v=a.length);for(var n=0,p=new Array(v);n<v;n++)p[n]=a[n];return p}function f1(){throw new TypeError(`Invalid attempt to spread non-iterable instance.
+In order to be iterable, non-array objects must have a [Symbol.iterator]() method.`)}function _2(){for(var a=arguments.length,v=new Array(a),n=0;n<a;n++)v[n]=arguments[n];var p=v[0],x=Array.prototype.slice.call(v,1),r=F2.apply(void 0,m1(x)),y=(r-p.jdsatepoch)*s2;return D2(p,y)}function Z2(a){return a*Q2}function O2(a){if(a<-C0/2||a>C0/2)throw new RangeError("Latitude radians must be in range [-pi/2; pi/2].");return Z2(a)}function H2(a){if(a<-C0||a>C0)throw new RangeError("Longitude radians must be in range [-pi; pi].");return Z2(a)}function Y2(a,v){for(var n=6378.137,p=6356.7523142,x=Math.sqrt(a.x*a.x+a.y*a.y),r=(n-p)/n,y=2*r-r*r,u=Math.atan2(a.y,a.x)-v;u<-C0;)u+=s;for(;u>C0;)u-=s;for(var m=20,q=0,g=Math.atan2(a.z,Math.sqrt(a.x*a.x+a.y*a.y)),M;q<m;)M=1/Math.sqrt(1-y*(Math.sin(g)*Math.sin(g))),g=Math.atan2(a.z+n*M*y*Math.sin(g),x),q+=1;var V=x/Math.cos(g)-n*M;return{longitude:u,latitude:g,height:V}}window.SATJS={twoline2satrec:P2,propagate:_2,gstime:L2,eciToGeodetic:Y2,degreesLong:H2,degreesLat:O2};})();
+/*! Bundled license information:
+
+satellite.js/dist/satellite.es.js:
+  (*!
+   * satellite-js v5.0.0
+   * (c) 2013 Shashwat Kandadai and UCSC
+   * https://github.com/shashwatak/satellite-js
+   * License: MIT
+   *)
+*/
+</script>
+<script>
+(function(){
+  var hero=document.querySelector('header.hero'), h1=hero&&hero.querySelector('h1'); if(!h1||!document.getElementById('days-sec'))return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+  var DAYS=[['d24','24','Thu'],['d25','25','Fri'],['d26','26','Sat'],['d27','27','Sun'],['d28','28','Mon'],['d29','29','Tue'],['d30','30','Wed'],['d31','31','Thu']];
+  function dayColor(id){var el=document.getElementById(id); return el?getComputedStyle(el).getPropertyValue('--dd').trim()||'#C94F18':'#C94F18';}
+  /* ---- drones (drawn in SVG) ---- */
+  function rotor(x,y,rx){return "<g transform='translate("+x+" "+y+")'><ellipse class='rb' rx='"+rx+"' ry='"+(rx*.24)+"' fill='#fff'/><circle r='"+(rx*.12)+"' fill='#222'/></g>";}
+  function baby(c){
+    return "<svg viewBox='0 0 80 52' aria-hidden='true'><path d='M30 24L11 13M50 24L69 13M32 30L15 37M48 30L65 37' stroke='#33423f' stroke-width='3.4' stroke-linecap='round'/>"+rotor(10,11,11)+rotor(70,11,11)+rotor(14,36,10)+rotor(66,36,10)+
+    "<rect x='27' y='17' width='26' height='16' rx='6' fill='"+c+"' stroke='#1c2725' stroke-width='1.6'/><rect x='32' y='22' width='16' height='4' rx='2' fill='rgba(255,255,255,.35)'/><circle cx='40' cy='36' r='4.4' fill='#10201d' stroke='#9fb3ae' stroke-width='1'/><circle cx='40' cy='36' r='1.6' fill='#5ad0ff'/><circle class='led' cx='30' cy='20' r='1.6' fill='#ff4b3b'/><circle class='led' cx='50' cy='20' r='1.6' fill='#4bff8a' style='animation-delay:.6s'/></svg>";
+  }
+  var slots=''; for(var q=0;q<8;q++){ slots+="<circle class='sl' cx='"+(66+q*12.6)+"' cy='80' r='3.2' fill='#E8AE2D'/>"; }
+  var MOTHER="<svg viewBox='0 0 220 110' aria-label='Drone carrier'><path d='M72 40L28 24M148 40L192 24M76 62L48 78M144 62L172 78' stroke='#33423f' stroke-width='6' stroke-linecap='round'/>"+rotor(28,22,26)+rotor(192,22,26)+rotor(48,78,22)+rotor(172,78,22)+
+    "<defs><linearGradient id='mg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#5b6d69'/><stop offset='1' stop-color='#26322f'/></linearGradient></defs><rect x='62' y='32' width='96' height='42' rx='14' fill='url(#mg)' stroke='#10181a' stroke-width='2'/><rect x='62' y='50' width='96' height='7' fill='#E8AE2D'/><rect x='56' y='72' width='108' height='16' rx='8' fill='#1a2422' stroke='#10181a' stroke-width='1.6'/>"+slots+
+    "<path d='M100 32L100 20M120 32L120 20' stroke='#8a9a96' stroke-width='2'/><circle cx='100' cy='18' r='3' fill='#8a9a96'/><circle class='led' cx='70' cy='42' r='2.6' fill='#ff4b3b'/><circle class='led' cx='150' cy='42' r='2.6' fill='#4bff8a' style='animation-delay:.6s'/><circle cx='110' cy='96' r='6' fill='#10201d' stroke='#9fb3ae' stroke-width='1.2'/><circle cx='110' cy='96' r='2.2' fill='#5ad0ff'/></svg>";
+  var fleet=document.createElement('section'); fleet.className='fleet'; fleet.setAttribute('aria-label','Drone fleet: one scout for each day');
+  var bh=''; DAYS.forEach(function(d,i){ bh+="<button class='bb' type='button' data-day='"+d[0]+"' style='--c:"+dayColor(d[0])+";--i:"+i+"' aria-label='Launch the scout drone for day "+d[1]+", "+d[2]+"'><span class='dr'>"+baby('#F3E6C8')+"</span><b>"+d[1]+"</b><small>"+d[2]+"</small></button>"; });
+  fleet.innerHTML="<div class='k'>Mission control</div><div class='tt'>Launch a day</div><p class='sb'>Eight scouts ride the carrier. Tap one: it drops from the ship, dives to Malaysia and flies that day in satellite view.</p><div class='fl-st' id='flst'><svg class='fl-tether' id='fltt' aria-hidden='true'></svg><div class='mother' id='mom'>"+MOTHER+"</div><div class='babies' id='babs'>"+bh+"</div></div><div class='earth' id='earth'><div class='eatm' id='eatm'></div><div class='esunfx' id='esunfx'></div><canvas id='eglobe' width='1024' height='1024' aria-hidden='true'></canvas><canvas id='esat' aria-hidden='true'></canvas><div class='ecap' id='ecap'></div><div class='epin' id='epin'><i></i><b>MALAYSIA</b></div><span class='ecr'>Satellite imagery &copy; Esri &middot; positions approximate</span></div>";
+  h1.insertAdjacentElement('afterend',fleet);
+  function tether(){
+    var st=document.getElementById('flst'), sv=document.getElementById('fltt'), mom=document.getElementById('mom'); if(!st||!sv)return;
+    var sr=st.getBoundingClientRect(), mr=mom.getBoundingClientRect(), cx=mr.left+mr.width/2-sr.left, cy=mr.top+mr.height*.8-sr.top, h='';
+    document.querySelectorAll('#babs .bb .dr').forEach(function(el){ var r=el.getBoundingClientRect(); h+="<line x1='"+cx+"' y1='"+cy+"' x2='"+(r.left+r.width/2-sr.left)+"' y2='"+(r.top+6-sr.top)+"'/>"; });
+    sv.setAttribute('viewBox','0 0 '+sr.width+' '+sr.height); sv.innerHTML=h;
+  }
+  tether(); addEventListener('resize',tether); setTimeout(tether,400);
+  /* ---- space, then satellite ---- */
+  var PROVS=[
+   {id:'Esri',max:19,url:function(z,x,y){return 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/'+z+'/'+y+'/'+x;},credit:'Imagery © Esri, Maxar, Earthstar Geographics'},
+   {id:'EOX',max:13,url:function(z,x,y){return 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2020_3857/default/g/'+z+'/'+y+'/'+x+'.jpg';},credit:'Sentinel-2 cloudless © EOX, contains Copernicus data'},
+   {id:'OSM',max:19,url:function(z,x,y){return 'https://tile.openstreetmap.org/'+z+'/'+x+'/'+y+'.png';},credit:'Street map © OpenStreetMap contributors (satellite sources unreachable)'}];
+  var PX=0;
+  function setCredit(){ var t=PROVS[PX].credit+' · positions approximate', a=document.querySelector('.fpv .attr'), e=document.querySelector('.ecr'); if(a)a.textContent=t; if(e)e.textContent=t; }
+  var HZ=16.6, T_MAPIN=3.0, T_END=6.0, T_SPOFF=4.7, PI=Math.PI;
+  var COORDS=[
+   [/KLIA|Kuala Lumpur International Airport/,[101.7099,2.7456]],
+   [/The Mews|KLCC Sky Villa/,[101.7155,3.1560]],[/^KLCC Park/,[101.7117,3.1553]],[/^Jalan Alor/,[101.7090,3.1458]],
+   [/^Batu Caves/,[101.6840,3.2379]],[/^Hing Kee/,[101.6360,3.2080]],[/^Thean Hou/,[101.6873,3.1198]],
+   [/^Pavilion/,[101.7134,3.1490]],[/^Bukit Bintang: KKV/,[101.7108,3.1445]],[/^KL Bird Park/,[101.6885,3.1425]],
+   [/^Masjid Jamek/,[101.6965,3.1494]],[/^Bangunan Sultan/,[101.6944,3.1478]],[/^Central Market/,[101.6957,3.1450]],
+   [/^Petaling Street/,[101.6979,3.1433]],[/^Nam Heong/,[101.6985,3.1452]],[/^River of Life/,[101.6958,3.1491]],
+   [/^Ninso Gombak/,[101.7220,3.2350],1],
+   [/Le Vert|^Breakfast and check out/,[101.7930,3.4230]],[/^First World Plaza/,[101.7934,3.4233]],[/^Chin Swee/,[101.7889,3.4010]],
+   [/^Dinner at SkyAvenue/,[101.7940,3.4220]],[/^Genting SkyWorlds/,[101.7916,3.4224]],[/^Genting Skytropolis/,[101.7948,3.4235]],
+   [/skyway down/,[101.7775,3.3720],1],[/Premium Outlets/,[101.7740,3.3680],1],[/^Bus to KL Sentral/,[101.7745,3.3665],1],
+   [/Societe Suites|^Hotel breakfast/,[101.7140,3.1450],1],
+   [/^Immersify/,[101.7060,3.1425]],[/^Wong Mei Kee/,[101.7095,3.1385]],[/^Berjaya Times Square/,[101.7110,3.1425]],
+   [/^Cheap shopping/,[101.6975,3.1585],1],[/^Changkat/,[101.7120,3.1462]],[/^Lai Foong/,[101.7030,3.1470],1],
+   [/^Option A/,[102.2476,2.1957]],[/^Option B/,[101.7125,3.1530]],[/^EPL Cafe/,[101.7000,3.1300],1],
+   [/^SuperPark/,[101.7160,3.1440],1],[/^TRX City Park/,[101.7190,3.1420]]
+  ];
+  function coordOf(n){for(var i=0;i<COORDS.length;i++){if(COORDS[i][0].test(n))return COORDS[i];}return null;}
+  function clamp(v,a,b){return v<a?a:v>b?b:v;}
+  function wxy(lat,lng){var s=Math.sin(lat*PI/180); return {x:(lng+180)/360,y:.5-Math.log((1+s)/(1-s))/(4*PI)};}
+  function hav(a,b){var r=PI/180,dl=(b.lng-a.lng)*r,dn=(b.lat-a.lat)*r,x=Math.sin(dn/2)*Math.sin(dn/2)+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dl/2)*Math.sin(dl/2); return 12742000*Math.asin(Math.sqrt(x));}
+  function ease(t){return t<0?0:t>1?1:t*t*(3-2*t);}
+
+  /* ---- Earth from space (one texture of world tiles, drawn as a sphere) ---- */
+  var LAT0=-40*PI/180, LON0=104*PI/180, globe={ready:false,fail:false};
+  function gproj(latd,lngd){
+    var p=latd*PI/180, l=lngd*PI/180-LON0, cp=Math.cos(p);
+    return {x:cp*Math.sin(l), y:Math.cos(LAT0)*Math.sin(p)-Math.sin(LAT0)*cp*Math.cos(l)};
+  }
+  function sunSub(d){
+    var jd=d.getTime()/86400000+2440587.5, n=jd-2451545, L=(280.460+.9856474*n)%360, gg=((357.528+.9856003*n)%360)*PI/180;
+    var lam=(L+1.915*Math.sin(gg)+.02*Math.sin(2*gg))*PI/180, eps=(23.439-4e-7*n)*PI/180;
+    var dec=Math.asin(Math.sin(eps)*Math.sin(lam)), ra=Math.atan2(Math.cos(eps)*Math.sin(lam),Math.cos(lam));
+    var gm=((280.46061837+360.98564736629*n)%360)*PI/180, lon=ra-gm; lon=((lon+PI)%(2*PI)+2*PI)%(2*PI)-PI;
+    return {lat:dec*180/PI,lon:lon*180/PI};
+  }
+  function sunView(){ var s=sunSub(new Date()), p=s.lat*PI/180, l=s.lon*PI/180-LON0, cp=Math.cos(p);
+    return {x:cp*Math.sin(l), y:Math.cos(LAT0)*Math.sin(p)-Math.sin(LAT0)*cp*Math.cos(l), z:Math.sin(LAT0)*Math.sin(p)+Math.cos(LAT0)*cp*Math.cos(l), lat:s.lat, lon:s.lon}; }
+  var SV=sunView();
+  function shadeSphere(g,D){ /* terminator + limb darkening on top of a drawn disc */
+    var R=D/2-6, k=Math.max(0,1-SV.z)*.55+.1, gr=g.createRadialGradient(D/2+SV.x*R*k*1.6,D/2-SV.y*R*k*1.6,R*.1,D/2,D/2,R*1.45);
+    gr.addColorStop(0,'rgba(0,0,0,0)'); gr.addColorStop(.45,'rgba(0,8,20,.2)'); gr.addColorStop(.8,'rgba(0,4,12,.8)'); gr.addColorStop(1,'rgba(0,2,8,.94)');
+    g.save(); g.beginPath(); g.arc(D/2,D/2,R,0,7); g.clip(); g.fillStyle=gr; g.fillRect(0,0,D,D); g.restore();
+  }
+  function fallbackGlobe(g,D){
+    var R=D/2-6; g.clearRect(0,0,D,D); g.save(); g.beginPath(); g.arc(D/2,D/2,R,0,7); g.clip();
+    var og=g.createRadialGradient(D*.42,D*.32,R*.1,D/2,D/2,R); og.addColorStop(0,'#1d6aa3'); og.addColorStop(1,'#08213a'); g.fillStyle=og; g.fillRect(0,0,D,D);
+    g.strokeStyle='rgba(160,220,255,.16)'; g.lineWidth=2;
+    for(var la=-60;la<=60;la+=20){ g.beginPath(); for(var lo=-180;lo<=180;lo+=6){ var q=gproj(la,lo), cz=Math.sin(LAT0)*Math.sin(la*PI/180)+Math.cos(LAT0)*Math.cos(la*PI/180)*Math.cos(lo*PI/180-LON0); if(cz<0){g.moveTo(-9,-9);continue;} g.lineTo(D/2+q.x*R,D/2-q.y*R); } g.stroke(); }
+    for(var lo2=-180;lo2<180;lo2+=20){ g.beginPath(); for(var la2=-85;la2<=85;la2+=5){ var q2=gproj(la2,lo2), cz2=Math.sin(LAT0)*Math.sin(la2*PI/180)+Math.cos(LAT0)*Math.cos(la2*PI/180)*Math.cos(lo2*PI/180-LON0); if(cz2<0){g.moveTo(-9,-9);continue;} g.lineTo(D/2+q2.x*R,D/2-q2.y*R); } g.stroke(); }
+    g.restore(); shadeSphere(g,D);
+  }
+  function renderGlobe(tex,ok){
+    var D=1024, R=D/2-6, c=document.getElementById('eglobe'), g=c.getContext('2d'), T=tex.width;
+    if(!ok){ fallbackGlobe(g,D); globe.ready=true; globe.fail=true; return; }
+    try{
+      var td=tex.getContext('2d').getImageData(0,0,T,T).data, out=g.createImageData(D,D), od=out.data, sp=Math.sin(LAT0), cp=Math.cos(LAT0);
+      for(var py=0;py<D;py++){ for(var px=0;px<D;px++){
+        var x=(px+.5-D/2)/R, y=(D/2-py-.5)/R, r2=x*x+y*y; if(r2>1)continue;
+        var z=Math.sqrt(1-r2), sl=z*sp+y*cp, lat=Math.asin(sl), lon=LON0+Math.atan2(x,z*cp-y*sp);
+        var u=((lon+PI)/(2*PI)); u-=Math.floor(u); var tx=Math.min(T-1,u*T|0);
+        var v=(1-Math.log(Math.tan(PI/4+Math.max(-1.4835,Math.min(1.4835,lat))/2))/PI)/2, ty=Math.min(T-1,Math.max(0,v*T|0));
+        var ti=(ty*T+tx)*4, lam=x*SV.x+y*SV.y+z*SV.z, dd=lam<-.05?0:lam>.2?1:((lam+.05)/.25)*((lam+.05)/.25)*(3-2*((lam+.05)/.25)), k=.05+1.0*dd, tw=Math.exp(-Math.pow((lam-.03)/.06,2))*.55, e=Math.min(1,(1-Math.sqrt(r2))*R/1.6), oi=(py*D+px)*4;
+        od[oi]=Math.min(255,td[ti]*k+tw*90); od[oi+1]=Math.min(255,td[ti+1]*k+tw*38); od[oi+2]=Math.min(255,td[ti+2]*k+(1-dd)*9+tw*8); od[oi+3]=255*e;
+      } }
+      g.putImageData(out,0,0);
+    }catch(err){
+      /* the tile server would not allow reading pixels: draw the flat mosaic inside the disc instead */
+      g.clearRect(0,0,D,D); g.save(); g.beginPath(); g.arc(D/2,D/2,R,0,7); g.clip(); var sc=D*1.5/T*1.3; g.drawImage(tex,D/2-(.78*T)*sc*.92,D/2-(.49*T)*sc*.95,T*sc,T*sc); g.restore(); shadeSphere(g,D);
+    }
+    globe.ready=true;
+  }
+  function buildGlobe(){
+    var N=8, T=256*N, tex=document.createElement('canvas'); tex.width=tex.height=T; var tg=tex.getContext('2d'); tg.fillStyle='#0a2a45'; tg.fillRect(0,0,T,T);
+    var left=N*N, ok=0;
+    function one(x,y){ var im=new Image(); im.crossOrigin='anonymous'; im.onload=function(){ tg.drawImage(im,x*256,y*256); ok++; fin(); }; im.onerror=fin; im.src=PROVS[PX].url(3,x,y); }
+    function fin(){ if(--left===0){ if(!ok&&PX<PROVS.length-1){ PX++; setCredit(); buildGlobe(); } else renderGlobe(tex,ok); } }
+    for(var y=0;y<N;y++)for(var x=0;x<N;x++)one(x,y);
+  }
+  var earth=document.getElementById('earth'), eg=document.getElementById('eglobe'), eatm=document.getElementById('eatm'), epin=document.getElementById('epin');
+  var KLP=gproj(3.14,101.69), esat=document.getElementById('esat'), sunfx=document.getElementById('esunfx'), ecap=document.getElementById('ecap'), EG=null;
+  function gsize(cw){return Math.min(Math.max(cw*1.5,540),780);}
+  function layoutEarth(){
+    var cw=earth.clientWidth||400, sz=gsize(cw), left=(cw-sz)/2, top=50, fx=(512+KLP.x*(512-6))/1024, fy=(512-KLP.y*(512-6))/1024;
+    eg.style.cssText='left:'+left+'px;top:'+top+'px;width:'+sz+'px;height:'+sz+'px';
+    var rr=sz/2*(1-12/1024);
+    eatm.style.cssText='left:'+(left+sz/2-rr)+'px;top:'+(top+sz/2-rr)+'px;width:'+(rr*2)+'px;height:'+(rr*2)+'px';
+    epin.style.left=(left+fx*sz)+'px'; epin.style.top=(top+fy*sz)+'px';
+    var dpr=Math.min(2,devicePixelRatio||1), ch=earth.clientHeight||250; esat.width=Math.round(cw*dpr); esat.height=Math.round(ch*dpr); EG={cx:left+sz/2,cy:top+sz/2,R:rr,cw:cw,ch:ch,dpr:dpr};
+    var mg=Math.hypot(SV.x,SV.y)||1, dx=mg<.12?-.7:SV.x/mg, dy=mg<.12?.7:SV.y/mg, off=rr*(1.04+.0*SV.z);
+    var sx=Math.max(24,Math.min(cw-24,EG.cx+dx*off)), sy=Math.max(24,Math.min(ch-34,EG.cy-dy*off)); sunfx.style.left=sx+'px'; sunfx.style.top=sy+'px'; sunfx.style.opacity=SV.z<.3?1:.6;
+  }
+  setCredit(); layoutEarth(); addEventListener('resize',layoutEarth);
+  (function(){ var st=document.createElement('i'), sh=[]; st.className='stars'; for(var q=0;q<90;q++){ var a=.35+Math.random()*.65; sh.push((Math.random()*460|0)+'px '+(Math.random()*780|0)+'px 0 '+(Math.random()<.2?'.4px':'0')+' rgba(255,255,255,'+a.toFixed(2)+')'); } st.style.boxShadow=sh.join(','); fleet.insertBefore(st,fleet.firstChild); })();
+  function startGlobe(){ buildGlobe(); var iv=setInterval(function(){ if(globe.ready){ clearInterval(iv); eg.classList.add('on'); copyGlobe(); } },250); }
+  if(document.readyState==='complete')setTimeout(startGlobe,200); else addEventListener('load',function(){setTimeout(startGlobe,200);});
+
+
+  /* ---- the ISS and satellites above the Earth ---- */
+  var SATURL='https://celestrak.org/NORAD/elements/gp.php?GROUP=visual&FORMAT=tle', sats=[], satMode='sim', issApi=[], EXAG=2.2;
+  /* illustrative fallback satellites */
+  var SIMS=[]; (function(){ for(var i=0;i<46;i++){ var iss=(i===0); SIMS.push({name:iss?'ISS':'SAT',iss:iss,inc:iss?51.64:(53+Math.random()*45)*1,per:iss?92.9:(95+Math.random()*10),ra:Math.random()*360,ph:Math.random()*360,alt:iss?420:(480+Math.random()*320)}); } })();
+  function simPos(s,t){ var u=(s.ph*PI/180)+2*PI*(t/60000)/s.per, i=s.inc*PI/180, lat=Math.asin(Math.sin(i)*Math.sin(u)), lon=(s.ra*PI/180)+Math.atan2(Math.cos(i)*Math.sin(u),Math.cos(u))-7.2921e-5*(t/1000); lon=((lon+PI)%(2*PI)+2*PI)%(2*PI)-PI; return {lat:lat*180/PI,lon:lon*180/PI,alt:s.alt,v:27600}; }
+  function parseTLE(txt){ var L=txt.trim().split(/\r?\n/), out=[]; for(var i=0;i+2<L.length;i+=3){ var l1=L[i+1], l2=L[i+2]; if(!l1||!l2||l1[0]!=='1'||l2[0]!=='2')continue; try{ var rec=window.SATJS.twoline2satrec(l1,l2); if(rec.error)continue; out.push({name:L[i].trim(),rec:rec,iss:l1.indexOf('25544')===2}); }catch(e){} } out.sort(function(a,b){return (b.iss?1:0)-(a.iss?1:0);}); return out; }
+  function useTLE(txt,age){ if(!window.SATJS)return false; var l=parseTLE(txt); if(l.length<5)return false; sats=l.slice(0,170); satMode=age<3?'live':'cached'; return true; }
+  function loadSats(){
+    var key='myr-tle2', c=null; try{ c=JSON.parse(localStorage.getItem(key)||'null'); }catch(e){}
+    var age=c?(Date.now()-c.t)/864e5:99;
+    if(c&&age<.25&&useTLE(c.d,age))return;
+    if(!window.fetch){ if(!(c&&age<20&&useTLE(c.d,age)))issPoll(); return; }
+    fetch(SATURL).then(function(r){ if(!r.ok)throw 0; return r.text(); }).then(function(txt){ if(!useTLE(txt,0))throw 0; try{ localStorage.setItem(key,JSON.stringify({t:Date.now(),d:txt})); }catch(e){} })
+    .catch(function(){ if(c&&age<20&&useTLE(c.d,age))return; issPoll(); });
+  }
+  function issPoll(){
+    function go(){ fetch('https://api.wheretheiss.at/v1/satellites/25544').then(function(r){ if(!r.ok)throw 0; return r.json(); }).then(function(j){ issApi.push({t:Date.now(),lat:j.latitude,lon:j.longitude,alt:j.altitude,v:j.velocity}); if(issApi.length>3)issApi.shift(); if(satMode==='sim')satMode='api'; }).catch(function(){}); }
+    go(); setInterval(function(){ if(satMode!=='live'&&satMode!=='cached'&&!document.hidden)go(); },6000);
+  }
+  function apiPos(t){ var a=issApi[issApi.length-1], b=issApi[issApi.length-2]; if(!a)return null; var dt=(t-a.t)/1000, r={lat:a.lat,lon:a.lon,alt:a.alt,v:a.v}; if(b&&a.t>b.t){ var k=dt/((a.t-b.t)/1000), dl=a.lon-b.lon; if(dl>180)dl-=360; if(dl<-180)dl+=360; r.lat=a.lat+(a.lat-b.lat)*k; r.lon=a.lon+dl*k; } return r; }
+  function vproj(lat,lon,alt){ var p=lat*PI/180, l=lon*PI/180-LON0, cp=Math.cos(p), x=cp*Math.sin(l), y=Math.cos(LAT0)*Math.sin(p)-Math.sin(LAT0)*cp*Math.cos(l), z=Math.sin(LAT0)*Math.sin(p)+Math.cos(LAT0)*cp*Math.cos(l), r=1+alt*EXAG/6371; return {x:x*r,y:y*r,z:z*r,vis:(z>0)||(Math.hypot(x,y)*r>1)}; }
+  function satPos(s,date,gm){ var pv=window.SATJS.propagate(s.rec,date); if(!pv||!pv.position||pv.position===false)return null; var g=window.SATJS.eciToGeodetic(pv.position,gm), v=pv.velocity?Math.sqrt(pv.velocity.x*pv.velocity.x+pv.velocity.y*pv.velocity.y+pv.velocity.z*pv.velocity.z)*3600:27600; return {lat:window.SATJS.degreesLat(g.latitude),lon:window.SATJS.degreesLong(g.longitude),alt:g.height,v:v}; }
+  var sctx2=null, satLast=0, capLast=0, issTrack=null, trackAt=0;
+  function fmtLL(la,lo){ return Math.abs(la).toFixed(1)+'°'+(la<0?'S':'N')+' '+Math.abs(lo).toFixed(1)+'°'+(lo<0?'W':'E'); }
+  function satFrame(now){
+    requestAnimationFrame(satFrame);
+    if(!EG||document.hidden||!document.body.classList.contains('lander')||S||now-satLast<33)return; satLast=now;
+    var g=sctx2||(sctx2=esat.getContext('2d')), d=EG.dpr, t=Date.now(), date=new Date(t), live=(satMode==='live'||satMode==='cached'), gm=live?window.SATJS.gstime(date):0, issP=null, i;
+    g.setTransform(d,0,0,d,0,0); g.clearRect(0,0,EG.cw,EG.ch);
+    var list=live?sats:SIMS;
+    for(i=list.length-1;i>=0;i--){
+      var s=list[i], p=live?satPos(s,date,gm):simPos(s,t); if(!p)continue;
+      if(s.iss){ if(satMode==='api'){ var q=apiPos(t); if(q)p=q; } issP=p; continue; }
+      var v=vproj(p.lat,p.lon,p.alt); if(!v.vis)continue;
+      g.fillStyle='rgba(255,255,255,'+(v.z<0?.4:.85)+')'; g.fillRect(EG.cx+v.x*EG.R-.8,EG.cy-v.y*EG.R-.8,1.7,1.7);
+    }
+    if(!issP&&satMode==='api'){ issP=apiPos(t); }
+    if(issP){
+      /* orbit track, recomputed every few seconds */
+      if(live&&now-trackAt>4000){ trackAt=now; issTrack=[]; var is=sats[0]; if(is&&is.iss){ for(var m=-6;m<=94;m+=2){ var dt=new Date(t+m*60000), pp=satPos(is,dt,window.SATJS.gstime(dt)); if(pp)issTrack.push(pp); } } }
+      if(!live&&now-trackAt>4000){ trackAt=now; issTrack=[]; for(var m2=-6;m2<=94;m2+=2){ issTrack.push(simPos(SIMS[0],t+m2*60000)); } }
+      if(issTrack&&issTrack.length&&satMode!=='api'){ g.lineWidth=1.2; g.strokeStyle='rgba(242,201,76,.5)'; g.setLineDash([3,4]); g.beginPath(); var pen=false; issTrack.forEach(function(pp){ var v=vproj(pp.lat,pp.lon,pp.alt); if(!v.vis){pen=false;return;} var x=EG.cx+v.x*EG.R,y=EG.cy-v.y*EG.R; if(pen)g.lineTo(x,y); else g.moveTo(x,y); pen=true; }); g.stroke(); g.setLineDash([]); }
+      var iv=vproj(issP.lat,issP.lon,issP.alt);
+      if(iv.vis){ var ix=EG.cx+iv.x*EG.R, iy=EG.cy-iv.y*EG.R;
+        g.fillStyle='rgba(242,201,76,.25)'; g.beginPath(); g.arc(ix,iy,8,0,7); g.fill();
+        g.strokeStyle='#F2C94C'; g.lineWidth=2; g.beginPath(); g.moveTo(ix-6,iy); g.lineTo(ix+6,iy); g.stroke(); g.lineWidth=3; g.beginPath(); g.moveTo(ix-4,iy-3); g.lineTo(ix-4,iy+3); g.moveTo(ix+4,iy-3); g.lineTo(ix+4,iy+3); g.stroke();
+        g.fillStyle='#fff'; g.fillRect(ix-1.5,iy-1.5,3,3);
+        g.font='600 10px "IBM Plex Mono",monospace'; g.fillStyle='#F2C94C'; g.textBaseline='middle'; var lx=ix+(ix>EG.cw-60?-30:12); g.fillText('ISS',lx,iy-1); }
+      if(now-capLast>700){ capLast=now; var tag=satMode==='live'?'LIVE':satMode==='cached'?'LIVE*':satMode==='api'?'LIVE (API)':'SIMULATED';
+        ecap.innerHTML="<div><b>&#9679; ISS</b> "+tag+" &middot; "+Math.round(issP.alt)+" km &middot; "+Math.round(issP.v/100)*100+" km/h</div><div>over "+fmtLL(issP.lat,issP.lon)+"</div><div><b>&#9728; SUN</b> overhead "+fmtLL(SV.lat,SV.lon)+"</div>"+(satMode==='sim'?"<div class='dim'>satellite tracks illustrative</div>":(live?"<div class='dim'>+"+(sats.length-1)+" satellites</div>":"<div class='dim'>other satellites illustrative</div>")); }
+    } else if(now-capLast>700){ capLast=now; ecap.innerHTML="<div><b>&#9728; SUN</b> overhead "+fmtLL(SV.lat,SV.lon)+"</div>"; }
+  }
+  loadSats(); requestAnimationFrame(satFrame); setInterval(function(){ SV=sunView(); if(EG)layoutEarth(); },300000);
+
+  /* ---- the overlay ---- */
+  var fpv=document.createElement('div'); fpv.className='fpv rel space'; fpv.hidden=true; fpv.setAttribute('role','dialog'); fpv.setAttribute('aria-modal','true'); fpv.setAttribute('aria-label','Drone view of the day');
+  var ARM="<svg viewBox='0 0 100 100'><path d='M0 100L60 40' stroke='#222' stroke-width='9' stroke-linecap='round'/><ellipse class='rb' cx='64' cy='36' rx='34' ry='9' fill='#fff' transform='rotate(-24 64 36)'/></svg>";
+  var MOTHER2=MOTHER.replace(/id='mg'/g,"id='mg2'").replace(/url\(#mg\)/g,'url(#mg2)');
+  fpv.innerHTML="<svg width='0' height='0' style='position:absolute' aria-hidden='true'><filter id='fgf' color-interpolation-filters='sRGB' x='-4%' y='0' width='108%' height='100%'><feTurbulence id='fgt' type='fractalNoise' baseFrequency='0.003 0.085' numOctaves='1' seed='3' result='n'/><feDisplacementMap id='fgd' in='SourceGraphic' in2='n' scale='0' xChannelSelector='R' yChannelSelector='B' result='d'/><feColorMatrix in='d' type='matrix' values='1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0' result='r'/><feOffset id='fgr' in='r' dx='0' result='ro'/><feColorMatrix in='d' type='matrix' values='0 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 1 0' result='b'/><feOffset id='fgb' in='b' dx='0' result='bo'/><feBlend in='ro' in2='bo' mode='screen'/></filter></svg>"+
+   "<div class='spc' id='fsp'><canvas id='fstars'></canvas><div class='egw' id='fegw'><div class='eatm' id='fatm'></div><canvas id='fgl' width='1024' height='1024'></canvas></div><div class='re' id='fre'></div><div class='shipbig' id='fship'>"+MOTHER2+"</div><div class='dro' id='fdro'><div class='plume' id='fplume'></div><div id='fdsvg'></div></div></div>"+
+   "<div class='cam' id='fcam'><div class='tmr' id='ftmr'><div class='tls' id='ftl'></div><svg class='rt' id='frt' aria-hidden='true'><path id='frt1'/><path id='frt2'/></svg><div id='fmk'></div></div></div><div class='hz'></div><div class='vg'></div><span class='arm a1'>"+ARM+"</span><span class='arm a2'>"+ARM+"</span><canvas class='nz' id='fnz' width='120' height='160'></canvas><div class='gb' id='fgb2'></div><div class='sc'></div><div class='gpan' id='fgp' hidden><div class='gh'><b id='fgpt'></b><button type='button' id='fgpc'>Back to flight &#10005;</button></div><iframe id='fgif' title='Google Maps satellite view' allowfullscreen referrerpolicy='no-referrer-when-downgrade'></iframe><div class='gf'>Google Maps satellite &middot; needs internet</div></div>"+
+   "<div class='hud'><div class='tp'><div><span class='rec'>&#9679; REC</span> <b id='ftc'>00:00</b><br><span id='fday'></span><br><button class='ggl' id='fggl' type='button'>Google satellite</button></div><div style='text-align:right'><span class='sig' id='fsig'><i style='height:4px'></i><i style='height:7px'></i><i style='height:10px'></i><i style='height:14px'></i></span><span id='fbat'>BAT 94%</span><br><button class='land' id='fland' type='button'>Land &#10005;</button></div></div>"+
+   "<span class='br b1'></span><span class='br b2'></span><div class='xh'></div><div class='side' aria-hidden='true'>ALT <b id='falt'>0</b><br>SPD <b id='fspd'>0</b> km/h<br>HDG <b id='fhdg'>000</b>&deg;</div><div class='cmp' aria-hidden='true'><i id='fneedle'></i>N</div><div class='msg' id='fmsg'></div><button class='skip' id='fskip' type='button'>Skip intro &rsaquo;</button><span class='attr'>Imagery &copy; Esri, Maxar, Earthstar Geographics &middot; positions approximate</span>"+
+   "<div class='bt'><div class='chips' id='fchips'></div><div class='scard' aria-live='polite'><div class='m' id='fmeta'></div><h4 id='ftitle'></h4><p id='fdesc'></p><div class='row'><button type='button' id='fprev'>&lsaquo; Prev</button><button type='button' id='fauto'>Pause</button><button type='button' id='fnext'>Next &rsaquo;</button><span class='sp'></span><a class='go' id='fgo' target='_blank' rel='noopener'>Navigate</a></div></div></div></div>";
+  document.body.appendChild(fpv);
+  setCredit();
+  var $=function(id){return document.getElementById(id);};
+  var cam=$('fcam'), tmr=$('ftmr'), tl=$('ftl'), nz=$('fnz'), nzc=nz.getContext('2d'), sp=$('fsp'), stars=$('fstars'), sctx=stars.getContext('2d'), fgl=$('fgl'), egw=$('fegw'), fatm=$('fatm'), fre=$('fre'), ship=$('fship'), dro=$('fdro'), plume=$('fplume'), rt1=$('frt1'), rt2=$('frt2'), mkh=$('fmk');
+  var S=null, raf=0, lastT=0, LV={}, tstat={ok:0,err:0}, SP=[], GLM={};
+  function copyGlobe(){ try{ if(globe.ready){ var g=fgl.getContext('2d'); g.clearRect(0,0,1024,1024); g.drawImage(eg,0,0); fgl.dataset.ok='1'; } }catch(e){} }
+  for(var si=0;si<170;si++)SP.push({x:Math.random(),y:Math.random(),z:.25+Math.random()*.75});
+
+  /* ---- satellite tiles: one container per zoom level, so a frame only moves a few layers ---- */
+  function lvl(z){ var o=LV[z]; if(!o){ var el=document.createElement('div'); el.className='lv'; el.style.zIndex=z; tl.appendChild(el); o=LV[z]={z:z,el:el,imgs:{},ox:0,oy:0,init:false,seen:0}; } return o; }
+  function clearLvl(o){ for(var k in o.imgs){ var im=o.imgs[k]; im.onload=im.onerror=null; if(im.parentNode)im.parentNode.removeChild(im); } o.imgs={}; }
+  function dropLvl(z){ var o=LV[z]; if(!o)return; clearLvl(o); if(o.el.parentNode)o.el.parentNode.removeChild(o.el); delete LV[z]; }
+  function drawLvl(z,cxw,cyw,zf,aX,aY,rad){
+    var o=lvl(z), n=Math.pow(2,z), T=256, sc=Math.pow(2,zf-z), cx=cxw*n*T, cy=cyw*n*T, tcx=cx/T, tcy=cy/T;
+    if(!o.init||Math.abs(tcx-o.ox)>6||Math.abs(tcy-o.oy)>6){ clearLvl(o); o.ox=Math.floor(tcx); o.oy=Math.floor(tcy); o.init=true; }
+    var r=rad/(T*sc), x0=Math.max(0,Math.floor(tcx-r)), x1=Math.min(n-1,Math.floor(tcx+r)), y0=Math.max(0,Math.floor(tcy-r)), y1=Math.min(n-1,Math.floor(tcy+r)), need={};
+    for(var y=y0;y<=y1;y++)for(var x=x0;x<=x1;x++){
+      var key=x+'_'+y; need[key]=1;
+      if(!o.imgs[key]){
+        var im=new Image(); im.decoding='async'; im.draggable=false; im.alt=''; im.style.left=((x-o.ox)*T)+'px'; im.style.top=((y-o.oy)*T)+'px';
+        im.onload=(function(i){return function(){ i.classList.add('ld'); tstat.ok++; };})(im);
+        im.onerror=(function(i,k){return function(){ tstat.err++; if(i.parentNode)i.parentNode.removeChild(i); delete o.imgs[k]; };})(im,key);
+        im.src=PROVS[PX].url(z,x,y); o.el.appendChild(im); o.imgs[key]=im;
+      }
+    }
+    for(var k in o.imgs){ if(!need[k]){ var p=k.split('_'), ex=+p[0], ey=+p[1]; if(ex<x0-1||ex>x1+1||ey<y0-1||ey>y1+1){ var old=o.imgs[k]; old.onload=old.onerror=null; if(old.parentNode)old.parentNode.removeChild(old); delete o.imgs[k]; } } }
+    o.el.style.transform='translate('+aX+'px,'+aY+'px) scale('+sc+') translate('+(-(cx-o.ox*T))+'px,'+(-(cy-o.oy*T))+'px)';
+  }
+  var lastZi=0, prevZi=0, prevUntil=0;
+  function drawMap(now){
+    var zf=S.z, aX=S.aX, aY=S.aY, rad=Math.min(740,Math.hypot(Math.max(aX,S.cw-aX),Math.max(aY,S.ch-aY)));
+    var zi=2*Math.round((zf-1)/2)+1; zi=clamp(zi,3,PROVS[PX].max);
+    for(var g=0;g<3;g++){ var sc=Math.pow(2,zf-zi), cnt=Math.pow(2*rad/(256*sc)+2,2); if(cnt>120&&zi>3)zi-=2; else break; }
+    if(zi!==lastZi){ if(lastZi){ prevZi=lastZi; prevUntil=now+900; } lastZi=zi; }
+    var bg=Math.max(2,zi-4), use={}; use[zi]=1; use[bg]=1; if(prevZi&&now<prevUntil&&prevZi!==zi)use[prevZi]=1;
+    for(var z in LV){ if(!use[z])dropLvl(+z); }
+    drawLvl(bg,S.wx,S.wy,zf,aX,aY,rad); if(use[prevZi]&&prevZi&&prevZi!==bg)drawLvl(prevZi,S.wx,S.wy,zf,aX,aY,rad); drawLvl(zi,S.wx,S.wy,zf,aX,aY,rad);
+  }
+  function placeMarks(){
+    var n=256*Math.pow(2,S.z), cx=S.wx*n, cy=S.wy*n, d='', i, cur=(S.phase==='fly'?S.target:S.idx);
+    for(i=0;i<S.pts.length;i++){
+      var p=S.pts[i], x=S.aX+p.wx*n-cx, y=S.aY+p.wy*n-cy;
+      d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);
+      var m=S.mk[i]; m.style.transform='translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px) rotate('+S.yaw+'rad)';
+      var c=(i===cur); if(c!==m._c){ m._c=c; m.classList.toggle('cur',c); }
+    }
+    rt1.setAttribute('d',d); rt2.setAttribute('d',d);
+  }
+  function stopsOf(day){
+    var last=null;
+    return Array.prototype.map.call(document.querySelectorAll('#'+day+' ol.tl>li[data-key]'),function(li){
+      var p=li.querySelector('.stop p'), a=li.querySelector('a.pin.go'), name=li.dataset.name||'Stop', c=coordOf(name), ap=false, lng, lat;
+      if(c){ lng=c[1][0]; lat=c[1][1]; ap=!!c[2]; } else { lng=last?last.lng+.0006:101.7099; lat=last?last.lat+.0004:3.15; ap=true; }
+      var o={name:name,t:li.dataset.t||'',desc:p?p.textContent.trim():'',href:a?a.getAttribute('href'):'',lat:lat,lng:lng,ap:ap}; last=o; return o;
+    });
+  }
+  var gl={until:0,next:0,kind:'',restoreUntil:0};
+  function msg(t,cls){ var m=$('fmsg'); m.textContent=t; m.className='msg'+(cls?' '+cls:''); }
+  function card(i){
+    var s=S.stops[i]; S.idx=i;
+    $('fmeta').textContent='Stop '+(i+1)+' of '+S.stops.length+(s.t?' · '+s.t:'')+(s.ap?' · approx. position':'');
+    $('ftitle').textContent=s.name;
+    $('fdesc').textContent=s.desc.length>170?s.desc.slice(0,167)+'…':s.desc;
+    var a=$('fgo'); if(s.href){a.href=s.href; a.style.display='';} else a.style.display='none';
+    Array.prototype.forEach.call($('fchips').children,function(b,k){b.classList.toggle('on',k===i);});
+    var ch=$('fchips').children[i]; if(ch){ var box=$('fchips'); box.scrollLeft=ch.offsetLeft-box.clientWidth/2+ch.clientWidth/2; }
+  }
+  function layoutSpace(){
+    var vw=innerWidth, vh=innerHeight, sz=Math.min(Math.max(vw*1.5,540),Math.max(780,vh*1.1)), fx=(512+KLP.x*506)/1024, fy=(512-KLP.y*506)/1024;
+    var kx=vw/2+(vw<600?0:0), ky=vh*.64, left=kx-fx*sz, top=ky-fy*sz, rr=sz/2*(1-12/1024);
+    fgl.style.cssText='left:'+left+'px;top:'+top+'px;width:'+sz+'px;height:'+sz+'px';
+    fatm.style.cssText='left:'+(left+sz/2-rr)+'px;top:'+(top+sz/2-rr)+'px;width:'+(rr*2)+'px;height:'+(rr*2)+'px';
+    egw.style.transformOrigin=kx+'px '+ky+'px'; GLM={kx:kx,ky:ky,vw:vw,vh:vh};
+    stars.width=vw; stars.height=vh;
+  }
+  function dayIdx(day){ for(var i=0;i<DAYS.length;i++)if(DAYS[i][0]===day)return i; return 0; }
+  function open(day,btn){
+    var stops=stopsOf(day); if(!stops.length)return;
+    var dn=DAYS[dayIdx(day)], pts=stops.map(function(s){var w=wxy(s.lat,s.lng); return {wx:w.x,wy:w.y};}), col=dayColor(day);
+    fpv.hidden=false; document.documentElement.style.overflow='hidden'; document.body.style.overflow='hidden';
+    S={day:day,stops:stops,pts:pts,idx:0,phase:'intro',t:0,wx:pts[0].wx,wy:pts[0].wy,z:8,yaw:0,tyaw:0,alt:0,spd:0,auto:true,rec:0,bank:0,btn:btn,color:col,cw:cam.clientWidth,ch:cam.clientHeight,aX:cam.clientWidth/2,aY:cam.clientHeight*.55,mk:[],dropDone:false,lastMsg:''};
+    tl.innerHTML=''; LV={}; lastZi=0; prevZi=0; tstat.ok=0; tstat.err=0;
+    mkh.innerHTML=''; stops.forEach(function(s,i){ var m=document.createElement('div'); m.className='mk'; m.innerHTML="<div class='c'>"+(i+1)+"</div><div class='l'>"+esc(s.name.length>26?s.name.slice(0,25)+'…':s.name)+"</div>"; mkh.appendChild(m); S.mk.push(m); });
+    $('fday').textContent='DAY '+dn[1]+' · '+dn[2].toUpperCase();
+    $('fchips').innerHTML=stops.map(function(s,i){return "<button type='button' data-i='"+i+"' aria-label='Fly to stop "+(i+1)+": "+esc(s.name)+"'>"+(i+1)+"</button>";}).join('');
+    $('fauto').textContent='Pause';
+    $('fdsvg').innerHTML=baby(col);
+    Array.prototype.forEach.call(ship.querySelectorAll('.sl'),function(c,k){c.classList.toggle('rel',false);});
+    layoutSpace(); copyGlobe(); S.cw=cam.clientWidth; S.ch=cam.clientHeight; S.aX=S.cw/2; S.aY=S.ch*.55;
+    fpv.classList.add('rel','space'); sp.classList.remove('off'); cam.style.opacity=0; card(0);
+    gl.kind=''; gl.next=1e12; gl.restoreUntil=0;
+    if(reduce){ S.t=T_END; }
+    lastT=performance.now(); msg('RELEASE SEQUENCE · SCOUT '+(dayIdx(day)+1),'ok'); S.bay=dayIdx(day);
+    cancelAnimationFrame(raf); raf=requestAnimationFrame(loop);
+    setTimeout(function(){$('fland').focus({preventScroll:true});},50);
+  }
+  function close(){
+    if(!S)return; cancelAnimationFrame(raf); fpv.hidden=true; gclose(); document.documentElement.style.overflow=''; document.body.style.overflow='';
+    tl.innerHTML=''; LV={}; tmr.style.filter=''; sp.style.filter='';
+    var b=S.btn; S=null; if(b){ b.classList.remove('lift'); b.classList.add('dock'); setTimeout(function(){b.classList.remove('dock');},950); b.focus({preventScroll:true}); }
+  }
+  function headTo(i,j){ var a=S.pts[i],b=S.pts[j]; return Math.atan2(b.wx-a.wx,-(b.wy-a.wy)); }
+  function flyTo(i){
+    if(!S||i<0||i>=S.stops.length||S.phase==='intro')return; var p=S.pts[i], A=S.stops[S.idx], B=S.stops[i];
+    var from={wx:S.wx,wy:S.wy}, d=hav(ll2(from),B);
+    S.target=i; S.from=from; S.dur=clamp(1.8+Math.log2(1+d/500)*.75,1.8,7); S.zlow=clamp(Math.log2(Math.max(1,d)/700)*.85,0,4.6); S.t=0; S.phase='fly';
+    S.tyaw=Math.atan2(p.wx-from.wx,-(p.wy-from.wy)); card(i);
+  }
+  function ll2(w){ var n=PI*(1-2*w.wy); return {lat:180/PI*Math.atan(.5*(Math.exp(n)-Math.exp(-n))),lng:w.wx*360-180}; }
+  function pause(){ S.auto=false; $('fauto').textContent='Autopilot'; }
+  $('fchips').addEventListener('click',function(e){ var b=e.target.closest('button[data-i]'); if(b&&S&&S.phase!=='intro'){ pause(); flyTo(+b.dataset.i);} });
+  $('fprev').addEventListener('click',function(){ if(S&&S.phase!=='intro'){ pause(); flyTo(Math.max(0,(S.phase==='fly'?S.target:S.idx)-1)); } });
+  $('fnext').addEventListener('click',function(){ if(S&&S.phase!=='intro'){ pause(); flyTo(Math.min(S.stops.length-1,(S.phase==='fly'?S.target:S.idx)+1)); } });
+  $('fauto').addEventListener('click',function(){ if(!S)return; S.auto=!S.auto; this.textContent=S.auto?'Pause':'Autopilot'; if(S.auto&&S.phase==='hover')S.t=Math.max(S.t,3); });
+  $('fskip').addEventListener('click',function(){ if(S&&S.phase==='intro'&&S.t<T_END){ S.t=T_END; gl.kind=''; msg('',''); } });
+  function gq(s){ var m=/destination=([^&]+)/.exec(s.href||''); var q=m?decodeURIComponent(m[1]):''; return q||(s.lat+','+s.lng); }
+  function gopen(){ if(!S||S.phase==='intro')return; pause(); var s=S.stops[S.phase==='fly'?S.target:S.idx]; $('fgpt').textContent=s.name; $('fgif').src='https://www.google.com/maps?q='+encodeURIComponent(gq(s))+'&t=k&z=18&output=embed'; $('fgp').hidden=false; $('fgpc').focus({preventScroll:true}); }
+  function gclose(){ $('fgp').hidden=true; $('fgif').src='about:blank'; }
+  $('fggl').addEventListener('click',gopen); $('fgpc').addEventListener('click',gclose);
+  $('fland').addEventListener('click',close);
+  addEventListener('keydown',function(e){ if(S&&e.key==='Escape'){ if(!$('fgp').hidden)gclose(); else close(); } });
+  addEventListener('resize',function(){ if(S&&!fpv.hidden){ S.cw=cam.clientWidth; S.ch=cam.clientHeight; S.aX=S.cw/2; S.aY=S.ch*.55; layoutSpace(); copyGlobe(); } });
+  $('babs').addEventListener('click',function(e){
+    var b=e.target.closest('.bb'); if(!b||S)return; b.classList.add('lift'); open(b.dataset.day,b);
+  });
+  /* ---- signal breakup ---- */
+  function glitchStep(now){
+    if(S.phase==='intro')return;
+    if(!gl.kind&&now>gl.next){
+      if(Math.random()<.28){ gl.kind='drop'; gl.until=now+1700+Math.random()*700; msg('LINK LOST · REACQUIRING','on'); }
+      else { gl.kind='slice'; gl.until=now+350+Math.random()*500; msg('SIGNAL WEAK','on'); }
+    }
+    if(gl.kind&&now>gl.until){ var wasDrop=gl.kind==='drop'; gl.kind=''; gl.next=now+4500+Math.random()*4500; if(wasDrop){ msg('LINK RESTORED','ok'); gl.restoreUntil=now+900; } else msg('',''); }
+    if(gl.restoreUntil&&now>gl.restoreUntil){ gl.restoreUntil=0; msg('',''); }
+  }
+  function sigBars(now){
+    var lvl2=gl.kind==='drop'?0:gl.kind==='slice'?1:(S.phase==='intro'&&S.t<T_MAPIN)?2:(3+(Math.sin(now/1700)>.55?0:1));
+    Array.prototype.forEach.call($('fsig').children,function(el,k){el.classList.toggle('on',k<lvl2);});
+  }
+  var gT=$('fgt'), gD=$('fgd'), gR=$('fgr'), gB=$('fgb'), gBar=$('fgb2');
+  function glitchFx(now){
+    var strong=gl.kind==='drop', on=!!gl.kind&&!reduce;
+    nz.style.opacity=gl.kind?(strong?.5:.28):0;
+    if(gl.kind){ var id=nzc.createImageData(120,160), d=id.data; for(var i=0;i<d.length;i+=4){ var v=Math.random()*255|0; d[i]=d[i+1]=d[i+2]=v; d[i+3]=255; } nzc.putImageData(id,0,0); }
+    if(on){
+      var sc=strong?70:34, sh=(strong?14:7)*(Math.random()<.5?1:-1);
+      gT.setAttribute('seed',String(Math.floor(Math.random()*90))); gD.setAttribute('scale',String(sc*(.5+Math.random()))); gR.setAttribute('dx',String(sh)); gB.setAttribute('dx',String(-sh));
+      var f='url(#fgf)'; if(tmr.style.filter!==f)tmr.style.filter=f; if(!sp.classList.contains('off')&&sp.style.filter!==f)sp.style.filter=f;
+      gBar.style.opacity=.9; gBar.style.top=(Math.random()*100)+'%';
+    } else { if(tmr.style.filter)tmr.style.filter=''; if(sp.style.filter)sp.style.filter=''; gBar.style.opacity=0; }
+  }
+  function drawStars(v){
+    var w=stars.width,h=stars.height; sctx.clearRect(0,0,w,h); sctx.strokeStyle='rgba(255,255,255,.85)'; sctx.lineCap='round';
+    for(var i=0;i<SP.length;i++){ var s=SP[i]; s.y+=v*s.z*.012; if(s.y>1){s.y-=1;s.x=Math.random();} var x=s.x*w, y=s.y*h, len=2+v*s.z*46; sctx.globalAlpha=.35+.65*s.z; sctx.lineWidth=.6+s.z*1.1; sctx.beginPath(); sctx.moveTo(x,y); sctx.lineTo(x,y-len); sctx.stroke(); }
+    sctx.globalAlpha=1;
+  }
+  /* the release sequence, driven by time t (seconds) */
+  function introFrame(t,now){
+    var vw=GLM.vw, vh=GLM.vh, k;
+    /* Earth swells, then rushes up at us */
+    var es=t<2.3?1+.9*Math.pow(t/2.3,2):1.9*Math.pow(16/1.9,clamp((t-2.3)/2.4,0,1)), em=ease(t/4.4);
+    egw.style.transform='translate('+((vw/2-GLM.kx)*em)+'px,'+((vh*.42-GLM.ky)*em)+'px) scale('+es.toFixed(3)+')';
+    egw.style.opacity=t<3.9?1:clamp(1-(t-3.9)/.8,0,1);
+    var v=t<.9?.06:t<2.4?.06+(t-.9)/1.5*1.3:Math.max(.3,1.36-(t-2.4)*.5); drawStars(v);
+    /* the carrier sails off the top once the scout is away */
+    var up=Math.max(0,t-.9); ship.style.transform='translateY('+(-up*up*170+Math.sin(t*3)*(t<.9?3:0))+'px)'; ship.style.opacity=t<2.5?1:0;
+    var bay=ship.querySelectorAll('.sl'); for(k=0;k<bay.length;k++)bay[k].classList.toggle('rel',k===S.bay&&t>.25&&t<2);
+    /* the scout drops out of its bay */
+    var sr=ship.getBoundingClientRect?{top:vh*.07,h:Math.min(vw*.82,330)*.5}:{top:0,h:0}, y0=sr.top+sr.h*.74, y1=vh*.5, f=ease((t-.65)/1.3), dy=t<.65?y0+Math.sin(t*3)*3:y0+(y1-y0)*f+(t>1.95?Math.sin(t*5)*2:0);
+    var dsc=t<.65?1.15:1.15-.5*f-(t>2.4?Math.min(.18,(t-2.4)*.1):0);
+    dro.style.transform='translate(0,'+dy.toFixed(1)+'px) scale('+dsc.toFixed(3)+')'; dro.style.opacity=t<4.0?1:clamp(1-(t-4.0)/.6,0,1);
+    plume.style.opacity=t<.8?0:clamp((t-.8)/.6,0,1)*(t<4.1?1:clamp(1-(t-4.1)/.4,0,1)); plume.style.transform='scaleY('+(.8+.35*Math.sin(now/55))+')';
+    /* re-entry glow */
+    fre.style.opacity=t<2.3?0:t<3.1?(t-2.3)/.8:t<4.4?1-(t-3.1)/1.3*.6:Math.max(0,.4-(t-4.4)/1.1*.4);
+    /* messages */
+    var m=t<.7?'RELEASE SEQUENCE · SCOUT '+(S.bay+1):t<2.3?'CLAMPS OPEN · DROPPING':t<3.2?'ENTERING ATMOSPHERE':t<T_MAPIN+1.3?'':t<T_END-.2?'SATELLITE LOCK · DAY '+DAYS[S.bay][1]:'';
+    if(S.lastMsg!==m&&!gl.kind){ S.lastMsg=m; if(m)msg(m,'ok'); else msg('',''); }
+    /* the satellite map takes over */
+    var mo=ease((t-T_MAPIN)/1.1); cam.style.opacity=mo;
+    var p=clamp((t-T_MAPIN)/(T_END-T_MAPIN),0,1), e=ease(p), a=wxy(3.9,102.0), b=S.pts[0], w=ease(Math.min(1,p*1.3));
+    S.z=8+(HZ-8)*e; S.wx=a.x+(b.wx-a.x)*w; S.wy=a.y+(b.wy-a.y)*w;
+    var hd=S.stops.length>1?headTo(0,1):0; S.yaw=hd*e; S.tyaw=hd;
+    S.alt=Math.round(400000*Math.pow(2,-(t/T_END)*9.2)+120); S.spd=Math.round(clamp(t/2.4,0,1)*4200*(t<T_END-1?1:Math.max(.02,T_END-t)));
+    if(t>T_SPOFF&&!sp.classList.contains('off')){ sp.classList.add('off'); sp.style.filter=''; }
+    fpv.classList.toggle('space',t<T_SPOFF+.5);
+    /* forced signal loss while the scout burns through the atmosphere */
+    if(!S.dropDone&&t>3.5&&!reduce){ S.dropDone=true; gl.kind='drop'; gl.until=now+1150; msg('LINK LOST · REACQUIRING','on'); }
+    if(gl.kind==='drop'&&now>gl.until&&S.dropDone&&t<T_END){ gl.kind=''; msg('LINK RESTORED','ok'); gl.restoreUntil=now+900; S.lastMsg='x'; }
+    if(gl.restoreUntil&&now>gl.restoreUntil){ gl.restoreUntil=0; msg('',''); S.lastMsg=''; }
+  }
+  function loop(now){
+    if(!S)return; raf=requestAnimationFrame(loop);
+    var dt=Math.min(.05,(now-lastT)/1000); lastT=now; S.rec+=dt;
+    glitchStep(now);
+    var frozen=gl.kind==='drop';
+    if(!frozen){
+      S.t+=dt;
+      if(S.phase==='intro'){
+        if(S.t>=T_END){
+          S.phase='hover'; S.t=0; S.z=HZ; S.wx=S.pts[0].wx; S.wy=S.pts[0].wy; S.yaw=S.stops.length>1?headTo(0,1):0; S.tyaw=S.yaw; cam.style.opacity=1; sp.classList.add('off'); sp.style.filter=''; fpv.classList.remove('rel','space'); msg('',''); gl.kind=''; gl.next=now+5000+Math.random()*3000; card(0);
+        }
+      }
+      if(S.phase==='hover'){ S.spd=0; S.alt=120+Math.round(Math.sin(now/900)*2); S.z=HZ+(reduce?0:Math.sin(now/1500)*.03);
+        if(S.t>4.4&&S.auto){ if(S.idx<S.stops.length-1)flyTo(S.idx+1); else { S.auto=false; $('fauto').textContent='Autopilot'; } } }
+      else if(S.phase==='fly'){
+        var u=clamp(S.t/S.dur,0,1), eu=ease(u), p=S.pts[S.target];
+        S.wx=S.from.wx+(p.wx-S.from.wx)*eu; S.wy=S.from.wy+(p.wy-S.from.wy)*eu;
+        S.z=HZ-S.zlow*Math.sin(PI*eu); S.spd=Math.round(42*Math.sin(PI*u)+3); S.alt=Math.round(120*Math.pow(2,HZ-S.z));
+        if(u>=1){ S.phase='hover'; S.t=0; S.idx=S.target; }
+      }
+      if(S.phase!=='intro'){ var dy=S.tyaw-S.yaw; while(dy>PI)dy-=2*PI; while(dy<-PI)dy+=2*PI; S.yaw+=dy*Math.min(1,dt*2.2); S.bank+=((dy*18)-S.bank)*Math.min(1,dt*3); S.bank=clamp(S.bank,-7,7); }
+      else S.bank*=.9;
+      if(S.phase==='intro')introFrame(S.t,now);
+    }
+    if(S.phase==='intro'&&frozen)introFrame(S.t,now);
+    if(S.phase!=='intro'||S.t>T_MAPIN){ drawMap(now); placeMarks(); }
+    tmr.style.transform='rotate('+(-S.yaw)+'rad)';
+    var jit=(gl.kind&&!reduce)?(Math.random()-.5)*(gl.kind==='drop'?16:8):0;
+    cam.style.transform='perspective(1100px) rotateX(32deg) rotateZ('+(reduce?0:S.bank*.6)+'deg) translateX('+jit+'px)';
+    glitchFx(now);
+    var alt=S.alt; $('falt').textContent=alt>=2000?Math.round(alt/1000)+' km':alt+' m'; $('fspd').textContent=S.spd;
+    var hd2=((S.yaw*180/PI)%360+360)%360; $('fhdg').textContent=('00'+Math.round(hd2)).slice(-3); $('fneedle').style.transform='rotate('+(-hd2)+'deg)';
+    var sec=Math.floor(S.rec); $('ftc').textContent=('0'+Math.floor(sec/60)).slice(-2)+':'+('0'+(sec%60)).slice(-2);
+    $('fbat').textContent='BAT '+Math.max(61,94-Math.floor(S.rec/12))+'%';
+    if(S.phase!=='intro'&&tstat.err>14&&!tstat.ok){
+      if(PX<PROVS.length-1){ PX++; setCredit(); for(var zz in LV)dropLvl(+zz); lastZi=0; prevZi=0; tstat.ok=0; tstat.err=0; msg('SWITCHING IMAGERY SOURCE · '+PROVS[PX].id,'on'); setTimeout(function(){ if(S)msg('',''); },1800); }
+      else if(!S.warned){ S.warned=true; msg('IMAGERY UNAVAILABLE · CHECK CONNECTION','on'); } }
+    sigBars(now);
+  }
+
+})();
+</script>
+
+<style id="dark">
+/* ===== one dark control-screen look, all the way down ===== */
+:root:root:root{color-scheme:dark;--bg:#101A18;--surface:#172321;--ink:#EAF1EC;--muted:#9FB3AB;--line:#2B403B;--accent:#F2C94C;--accent-ink:#10231F;--signal:#F2C94C;--warn-bg:#3A2F0B;--warn-ink:#F4DFA0}
+html{background:#101A18}
+body,body.x{background-color:#101A18!important;background-image:linear-gradient(rgba(155,246,200,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(155,246,200,.045) 1px,transparent 1px)!important;background-size:34px 34px!important;color:var(--ink)!important}
+body::before{background:#0B1210!important}
+.hero .kicker{color:#8FD1C0}
+.hero h1{color:#F2C94C;text-shadow:3px 3px 0 #C94F18}
+.hero h1 span{color:#9BF6C8;text-shadow:3px 3px 0 #0B1210}
+.sec-h h2,h2{color:#F2C94C!important}
+.sec-h p{color:var(--muted)}
+.fact{background:#172321!important;border:2px dashed rgba(242,201,76,.45)!important;box-shadow:4px 4px 0 rgba(0,0,0,.35)}
+.fact b{color:#F2C94C!important}
+.card,.stop{background:#1A2A28!important;color:var(--ink)}
+.card{border-color:var(--line)!important}
+.day{background:#172321!important;border:2px solid #3B524C!important;box-shadow:6px 6px 0 var(--dd)}
+.dayact{border-top:2px dashed rgba(243,230,200,.25)}
+.dayact::before,.dayact::after{background:#101A18;border-color:#3B524C}
+.dayact .bc{background:repeating-linear-gradient(90deg,#9FB3AB 0 2px,transparent 2px 4px,#9FB3AB 4px 5px,transparent 5px 8px,#9FB3AB 8px 11px,transparent 11px 12px)}
+.btn.pri{background:#C94F18!important;border:2px solid #F3E6C8!important;color:#fff!important;box-shadow:3px 3px 0 #000}
+.btn:not(.pri){background:#1A2A28!important;color:var(--accent)!important;border-color:var(--line)!important}
+.pin{background:transparent;color:var(--accent);border-color:rgba(242,201,76,.5)}
+.day .pin:not(.go){color:#F3E6C8!important;border-color:rgba(243,230,200,.45)!important}
+.pin.go{background:#F2C94C!important;color:#10231F!important;border-color:#F2C94C!important}
+#tcard{background:#172321!important;border:2px solid #3B524C!important;box-shadow:4px 4px 0 #E8AE2D}
+.legend span{color:var(--ink)}
+.sec-h::after{opacity:.95}
+footer{color:var(--muted)}
+table,th,td{border-color:var(--line)!important}
+th{background:#1F302D!important;color:#F2C94C!important}
+td{background:transparent!important;color:var(--ink)}
+tr:nth-child(even) td{background:rgba(255,255,255,.03)!important}
+a{color:#9BF6C8}
+nav a.d{border-color:#101A18!important}
+::selection{background:#F2C94C;color:#10231F}
+/* ===== launch screen first; the full itinerary opens with its own button ===== */
+body.lander .wrap>*:not(header.hero){display:none!important}
+body.lander .hero>*:not(.kicker):not(h1):not(.fleet):not(.fullbtn){display:none!important}
+body.lander .hero{min-height:calc(100vh - 40px);min-height:calc(100dvh - 40px);display:flex;flex-direction:column;justify-content:center;padding-top:6px}
+body.full .fleet,body.full .fullbtn{display:none!important}
+.fullbtn{margin:4px 0 22px;text-align:center}
+.fullbtn button{font:400 20px var(--f-display);letter-spacing:.02em;padding:15px 26px;border-radius:999px;border:2px solid #F3E6C8;background:#F2C94C;color:#10231F;cursor:pointer;box-shadow:4px 4px 0 #C94F18;min-width:min(100%,320px)}
+.fullbtn button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #C94F18}
+.fullbtn small{display:block;margin-top:10px;font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8FD1C0}
+.fleet{margin-bottom:14px}
+body.lander .babies{margin-top:24px;gap:12px 4px}
+body.lander .hero h1{margin:6px 0 2px}
+nav a.back{border-color:#F2C94C!important;color:#F2C94C!important;font-family:var(--f-mono);font-weight:600}
+</style>
+<script>
+(function(){
+  var hero=document.querySelector('header.hero'), fleet=document.querySelector('.fleet'); if(!hero||!fleet)return;
+  var b=document.createElement('div'); b.className='fullbtn';
+  b.innerHTML="<button type='button' id='openfull'>Open the full itinerary</button><small>All eight days, stays, food and tips on one page</small>";
+  fleet.insertAdjacentElement('afterend',b);
+  var row=document.getElementById('navrow'); if(row){ var a=document.createElement('a'); a.href='#top'; a.className='back'; a.id='tolaunch'; a.textContent='◂ Drones'; row.insertBefore(a,row.firstChild); }
+  function full(){ document.body.classList.remove('lander'); document.body.classList.add('full'); window.scrollTo(0,0); }
+  function launch(){ document.body.classList.remove('full'); document.body.classList.add('lander'); window.scrollTo(0,0); }
+  document.getElementById('openfull').addEventListener('click',full);
+  document.getElementById('tolaunch').addEventListener('click',function(e){e.preventDefault(); launch();});
+  if(location.hash&&location.hash.length>1&&document.querySelector(location.hash)){ full(); setTimeout(function(){var t=document.querySelector(location.hash); if(t)t.scrollIntoView();},50); } else launch();
+})();
+</script>
+
+<style id="here">
+.day .pin.here:not(.go){color:#9BF6C8!important;border-color:rgba(155,246,200,.65)!important;background:transparent}
+.stop{position:relative}
+li.here .stop{box-shadow:inset 0 0 0 2px #9BF6C8,0 0 20px rgba(155,246,200,.25)}
+li.here .stop::after{content:'YOU ARE HERE';position:absolute;right:10px;top:-9px;font:700 10px var(--f-mono);letter-spacing:.14em;background:#9BF6C8;color:#10231F;padding:3px 8px;border-radius:999px}
+#hereBtn{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;display:none;align-items:center;gap:8px;font:400 17px var(--f-display);letter-spacing:.02em;padding:13px 18px;border-radius:999px;border:2px solid #F3E6C8;background:#9BF6C8;color:#10231F;cursor:pointer;box-shadow:3px 3px 0 #000}
+body.full #hereBtn{display:inline-flex}
+#hereBtn.up{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+#hereBtn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+#hereBtn.busy{opacity:.7}
+#hereBtn svg{width:18px;height:18px}
+#heretoast{position:fixed;left:12px;right:12px;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:41;display:none;max-width:460px;margin:0 auto;background:#10231F;color:#EAF1EC;border:2px solid #9BF6C8;border-radius:14px;padding:11px 14px;font:500 14px/1.4 var(--f-body);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#heretoast.on{display:flex;gap:12px;align-items:center}
+#heretoast span{flex:1}
+#heretoast button{font:700 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#F2C94C;border:1.5px solid #F2C94C;border-radius:999px;padding:7px 11px;cursor:pointer}
+</style>
+<script>
+(function(){
+  if(!document.getElementById('days-sec'))return;
+  var COORDS=[
+   [/KLCC Sky Villa/,[101.7200,3.1610]],[/^KLCC Park/,[101.7125,3.1553]],[/^Jalan Alor/,[101.7092,3.1457]],
+   [/^Batu Caves/,[101.6840,3.2379]],[/^Hing Kee/,[101.6360,3.2080]],[/^Thean Hou/,[101.6873,3.1198]],
+   [/^Pavilion/,[101.7134,3.1490]],[/^Bukit Bintang: KKV/,[101.7108,3.1445]],[/^KL Bird Park/,[101.6885,3.1425]],
+   [/^Masjid Jamek/,[101.6965,3.1494]],[/^Bangunan Sultan/,[101.6944,3.1478]],[/^Central Market/,[101.6957,3.1450]],
+   [/^Petaling Street/,[101.6979,3.1433]],[/^Nam Heong/,[101.6985,3.1452]],[/^River of Life/,[101.6958,3.1491]],
+   [/^Le Vert/,[101.7930,3.4230]],[/^First World Plaza/,[101.7934,3.4233]],[/^Chin Swee/,[101.7889,3.4010]],
+   [/^Dinner at SkyAvenue/,[101.7940,3.4220]],[/^Genting SkyWorlds/,[101.7916,3.4224]],[/^Genting Skytropolis/,[101.7948,3.4235]],
+   [/^Immersify/,[101.7060,3.1425]],[/^Wong Mei Kee/,[101.7095,3.1385]],[/^Berjaya Times Square/,[101.7110,3.1425]],
+   [/^Changkat/,[101.7120,3.1462]],[/^Option B/,[101.7120,3.1535]],[/^TRX City Park/,[101.7190,3.1420]],
+   [/Kuala Lumpur International Airport|^KLIA/,[101.7099,2.7456]]
+  ];
+  function coordOf(n){for(var i=0;i<COORDS.length;i++){if(COORDS[i][0].test(n))return COORDS[i][1];}return null;}
+  function km(a,b){var R=6371,r=Math.PI/180,dl=(b[1]-a[1])*r,dn=(b[0]-a[0])*r,x=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(a[1]*r)*Math.cos(b[1]*r)*Math.sin(dn/2)*Math.sin(dn/2);return 2*R*Math.asin(Math.sqrt(x));}
+  var HK='myr-here-key', undo=[];
+  var btn=document.createElement('button'); btn.id='hereBtn'; btn.type='button';
+  btn.innerHTML="<svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z'/><circle cx='12' cy='10' r='2.6'/></svg><span>I am here</span>";
+  document.body.appendChild(btn);
+  var toast=document.createElement('div'); toast.id='heretoast'; toast.setAttribute('role','status'); toast.setAttribute('aria-live','polite'); toast.innerHTML="<span id='htx'></span><button type='button' id='hundo'>Undo</button>"; document.body.appendChild(toast);
+  var tt=0; function say(t,withUndo){ document.getElementById('htx').textContent=t; document.getElementById('hundo').style.display=withUndo?'':'none'; toast.classList.add('on'); clearTimeout(tt); tt=setTimeout(function(){toast.classList.remove('on');},withUndo?9000:6000); }
+  function lisOf(day){return Array.prototype.slice.call(day.querySelectorAll('ol.tl>li[data-key]'));}
+  function setHere(li,quiet){
+    document.querySelectorAll('li.here').forEach(function(l){l.classList.remove('here');});
+    if(li){ li.classList.add('here'); try{localStorage.setItem(HK,li.dataset.key);}catch(e){} }
+  }
+  /* mark everything before this stop as done, and point at this stop */
+  function arrive(li,how){
+    var day=li.closest('.day'); if(!day)return; var lis=lisOf(day), idx=lis.indexOf(li); undo=[];
+    lis.forEach(function(l,i){ var b=l.querySelector('.pin.dn'); if(b&&i<idx&&b.getAttribute('aria-pressed')!=='true'){ b.click(); undo.push(b); } });
+    var prev=document.querySelector('li.here'); undo.prevHere=prev; setHere(li);
+    li.scrollIntoView({behavior:'smooth',block:'center'});
+    say((how||'You are at')+' '+li.dataset.name+'. '+(undo.length?undo.length+(undo.length===1?' earlier stop':' earlier stops')+' marked done.':'Earlier stops were already done.'),true);
+  }
+  document.getElementById('hundo').addEventListener('click',function(){ undo.forEach(function(b){ if(b.getAttribute('aria-pressed')==='true')b.click(); }); setHere(undo.prevHere||null); undo=[]; toast.classList.remove('on'); });
+  /* a manual button on every stop */
+  document.querySelectorAll('.day li[data-key] .pins').forEach(function(p){
+    var b=document.createElement('button'); b.type='button'; b.className='pin here'; b.textContent="I'm here";
+    b.addEventListener('click',function(e){ e.stopPropagation(); arrive(p.closest('li[data-key]'),'Marked: you are at'); });
+    var dn=p.querySelector('.pin.dn'); dn?p.insertBefore(b,dn):p.appendChild(b);
+  });
+  try{ var k=localStorage.getItem(HK); if(k){ var el=document.querySelector('li[data-key="'+k+'"]'); if(el)el.classList.add('here'); } }catch(e){}
+  /* which day are we on? today during the trip, otherwise the day on screen */
+  function dayNow(){
+    var ymd=''; try{ ymd=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kuala_Lumpur',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()); }catch(e){}
+    for(var n=24;n<=31;n++){ if(ymd==='2026-12-'+n) return document.getElementById('d'+n); }
+    var best=null,bd=1e9; document.querySelectorAll('.day').forEach(function(d){ var r=d.getBoundingClientRect(); var dist=(r.top<innerHeight*.5&&r.bottom>innerHeight*.2)?0:Math.min(Math.abs(r.top-innerHeight*.3),Math.abs(r.bottom-innerHeight*.3)); if(dist<bd){bd=dist;best=d;} }); return best;
+  }
+  btn.addEventListener('click',function(){
+    if(!navigator.geolocation){ say("This browser can't find your location. Tap I'm here on a stop instead.",false); return; }
+    var day=dayNow(); if(!day){ say('Scroll to a day first.',false); return; }
+    btn.classList.add('busy'); say('Finding you…',false);
+    navigator.geolocation.getCurrentPosition(function(pos){
+      btn.classList.remove('busy'); var me=[pos.coords.longitude,pos.coords.latitude], best=null, bd=1e9;
+      lisOf(day).forEach(function(li){ var c=coordOf(li.dataset.name); if(!c)return; var d=km(me,c); if(d<bd){bd=d;best=li;} });
+      if(!best){ say("No stop on this day has a pin position yet. Tap I'm here on a stop instead.",false); return; }
+      if(bd>5){ say('You are about '+Math.round(bd)+' km from this day’s stops, so nothing was changed. Tap I’m here on a stop to set it yourself.',false); return; }
+      arrive(best,'Nearest stop ('+(bd<1?Math.round(bd*1000)+' m':bd.toFixed(1)+' km')+'):');
+    },function(err){
+      btn.classList.remove('busy');
+      say(err&&err.code===1?"Location is turned off for this page. Turn it on, or tap I'm here on a stop instead.":"Couldn't get your location. Try again, or tap I'm here on a stop.",false);
+    },{enableHighAccuracy:true,timeout:12000,maximumAge:15000});
+  });
+  /* keep clear of the next-stop bar */
+  setInterval(function(){ var nb=document.getElementById('nextbar'); btn.classList.toggle('up',!!nb&&getComputedStyle(nb).display!=='none'); },600);
+})();
+</script>
+
+</body></html>
